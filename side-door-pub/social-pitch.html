@@ -86,12 +86,15 @@ main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:16px 0 48px}
 .ig-grid figure{margin:0;position:relative}
 .ig-grid img{width:100%;height:220px;object-fit:cover}
 .ig-grid figcaption{padding:6px 8px;font-size:12px;background:#111;color:#ddd}
-.story-view{display:none;position:fixed;inset:0;background:rgba(0,0,0,.82);z-index:20;align-items:center;justify-content:center;padding:16px}
+.story-view{display:none;position:fixed;inset:0;background:rgba(0,0,0,.86);z-index:50;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
 .story-view.on{display:flex}
-.story-card{width:min(380px,100%);background:#111;border-radius:18px;overflow:hidden;color:#fff}
-.story-card img{width:100%;height:520px;object-fit:cover}
+.story-card{width:min(390px,100%);max-height:92vh;overflow-y:auto;background:#161A24;border:1px solid rgba(245,166,35,.35);border-radius:18px;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+.story-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;background:#0D0F14;border-bottom:1px solid rgba(255,255,255,.1)}
+.story-top span{font-size:13px;font-weight:700;color:#f5a623}
+.story-x{border:0;border-radius:999px;padding:6px 12px;background:#e11d48;color:#fff;font-weight:800;font-size:13px;cursor:pointer}
+.story-card img{width:100%;height:min(420px,52vh);object-fit:cover;display:block}
 .story-card .sc{padding:12px 14px}
-.story-card button{margin:0 14px 14px;border:0;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer}
+.story-card #story-close{margin:0 14px 14px;border:0;border-radius:999px;padding:9px 16px;background:#f5a623;color:#0D0F14;font-weight:800;cursor:pointer}
 
 /* tiktok */
 .tt-wrap{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:22px;align-items:start}
@@ -407,13 +410,16 @@ main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:16px 0 48px}
 
 <div class="story-view" id="story-view" role="dialog" aria-modal="true">
   <div class="story-card">
+    <div class="story-top">
+      <span id="story-cap">Story highlight: Stage</span>
+      <button type="button" class="story-x" id="story-close-top" aria-label="Close story">✕ Close</button>
+    </div>
     <img class="photo" id="story-img" src="musician.jpg" alt="">
     <div class="sc">
       <b id="story-title">Stage nights</b>
       <p id="story-text">Live bands on the Side Door stage.</p>
-      <span id="story-cap">Story highlight: Stage</span>
     </div>
-    <button type="button" id="story-close">Close story</button>
+    <button type="button" id="story-close">Back to Instagram</button>
   </div>
 </div>
 
@@ -462,7 +468,11 @@ main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:16px 0 48px}
       sv.classList.add('on');
     });
   });
-  document.getElementById('story-close').addEventListener('click', ()=>sv.classList.remove('on'));
+  function closeStory(){ sv.classList.remove('on'); }
+  document.getElementById('story-close').addEventListener('click', closeStory);
+  document.getElementById('story-close-top').addEventListener('click', closeStory);
+  sv.addEventListener('click', (e)=>{ if(e.target===sv) closeStory(); });
+  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && sv.classList.contains('on')) closeStory(); });
   const igf=document.getElementById('ig-follow');
   igf.addEventListener('click', ()=>{ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
 

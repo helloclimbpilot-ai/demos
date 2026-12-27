@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free Estimate | Freedom Roofing LLC</title>
+<meta name="description" content="Freedom Roofing LLC — shingle and metal roof replacement, storm damage repairs, seamless gutters, siding, and windows for Mooresville, Morgan County, Hendricks County and Central Indiana.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo-avatar.jpg">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/theme.css">
+<link rel="stylesheet" href="assets/css/freedom.css">
+<link rel="preconnect" href="https://server.arcgisonline.com"><link rel="preconnect" href="https://nominatim.openstreetmap.org">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>&#9733; Roofing &middot; Siding &middot; Gutters</b> &middot; Satisfaction Guaranteed &middot; Mooresville, IN</span><span class="hide-sm">Call or email to set up an appointment</span></div></div>
+<header class="site-header"><div class="wrap nav">
+  <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Freedom Roofing LLC logo"><span>Freedom Roofing<small>Roofing · Siding · Gutters</small></span></a>
+  <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html" aria-current="page">Free Estimate</a></li></ul>
+  <div class="nav-cta"><a class="nav-phone" href="tel:+13178010595"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span>(317) 801-0595</span></a><a class="btn btn-primary btn-sm" href="contact.html">Free Estimate</a></div>
+</div></header>
+<main id="main">
+<section class="page-hero"><img class="hero-bg" src="assets/img/aerial-brick.jpg" alt="">
+  <div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Free Estimate</div><span class="eyebrow">Free Estimate</span><h1>Get your free roof estimate</h1><p>Trace your roof on the satellite map for an instant ballpark, talk through the details, add photos, and we&#x27;ll get back to you to schedule an appointment.</p></div></section>
+<section class="section est-section" id="instant-estimate"><div class="wrap">
+  <div class="center"><span class="eyebrow">Instant estimate tool</span><h2>Measure your roof from above, get a ballpark in seconds</h2><p class="lead">Search your address, tap the corners of your roof on the satellite view, and see an instant ballpark range. Talk through the details and add photos so we arrive prepared for your free on-site walkthrough.</p>
+    <ol class="est-steps"><li><span>1</span>Find your address</li><li><span>2</span>Trace your roof</li><li><span>3</span>See your ballpark</li><li><span>4</span>Send your request</li></ol></div>
+  <div class="est-tool" id="estimate-tool">
+    <div class="est-panel">
+      <div class="est-panel-head"><div><h3>Trace your roof</h3><p>Satellite view &middot; tap each corner, drag a numbered corner to fine-tune</p></div><span class="corner-count" id="corner-count">0 corners</span></div>
+      <form class="est-search" id="addr-form" role="search">
+        <input id="addr-input" type="text" placeholder="Enter your street address, e.g. 123 Main St, Plainfield, IN" aria-label="Property address" autocomplete="street-address">
+        <button class="btn btn-primary" type="submit">Find on map</button>
+      </form>
+      <div class="est-samples"><span>Just looking?</span><button type="button" class="sample-btn" data-sample="0">Sample Mooresville home</button><button type="button" class="sample-btn" data-sample="1">Sample Monrovia home</button></div>
+      <p class="addr-status" id="addr-status" aria-live="polite"></p>
+      <div class="sat-map-wrap"><div id="sat-map" role="application" aria-label="Satellite map. Click to add corners around your roof."></div>
+        <div class="map-hint" id="map-hint">Tap each corner of your roof on the satellite view</div>
+        <div class="map-fallback" id="map-fallback" hidden>The satellite map could not load. Enter your square footage below instead.</div></div>
+      <div class="est-toolbar">
+        <button type="button" class="tool-btn" id="undo-point" disabled>&#8630; Undo point</button>
+        <button type="button" class="tool-btn" id="clear-trace" disabled>&#10005; Clear trace</button>
+        <button type="button" class="tool-btn" id="toggle-labels" aria-pressed="false">Show street labels</button>
+        <span class="tool-tip">Tip: use + / &minus; to zoom in close</span>
+      </div>
+      <div class="manual-box">
+        <label for="manual-input">Already know your square footage? Enter it here instead</label>
+        <input type="range" id="manual-range" min="0" max="12000" step="50" value="0" aria-label="Square footage slider">
+        <input type="number" id="manual-input" min="0" step="10" placeholder="sq ft" aria-label="Square footage">
+      </div>
+    </div>
+    <div class="est-panel quote-panel">
+      <div class="est-panel-head"><div><h3>Your live ballpark</h3><p>Updates as you trace and choose options</p></div></div>
+      <div class="quote-body">
+        <div class="field"><label for="quote-service">Service</label><select id="quote-service"><option>Roof Replacement</option><option>Shingle Roofing</option><option>Metal Roofing</option><option>Storm Damage Repair</option><option>Gutter Installation</option><option>Siding Replacement</option><option>Windows</option><option>Other</option></select></div>
+        <div class="field"><label for="quote-pitch">Roof pitch</label><select id="quote-pitch"><option>Low 4/12</option><option selected>Standard 6/12</option><option>Steep 9/12</option></select></div>
+        <div class="field"><label for="quote-condition">Material / job type</label><select id="quote-condition"><option>Architectural Shingles</option><option>Metal</option><option>Storm Repair</option></select></div>
+        <div class="measure-grid"><div class="measure"><span>Roof footprint</span><b id="m-secondary">&mdash;</b></div><div class="measure"><span id="m-primary-label">Roof area (pitch adjusted)</span><b id="m-primary">&mdash;</b></div><div class="measure"><span>Roofing squares</span><b id="m-tertiary">&mdash;</b></div><div class="measure"><span>Rule of thumb</span><b style="font-size:1.05rem">1 square = 100 sq ft</b></div><p class="measure-source" id="m-source">Trace on the map or enter square footage</p></div>
+        <div class="quote-card" id="quote-card" aria-live="polite">
+          <span class="quote-kicker">Estimated Ballpark</span>
+          <div class="quote-range" id="quote-range">Trace your roof to see your range</div>
+          <p class="quote-basis" id="quote-basis">Your ballpark updates live as you trace, and changes with the service and condition you pick.</p>
+          <p class="quote-fine">Final price confirmed at your free on-site walkthrough.</p>
+          <a class="btn btn-accent" href="#estimate-form">Send this estimate request &darr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section class="section est-form-section"><div class="wrap"><div class="contact-grid">
+  <div class="form-card"><h2>Request your free estimate</h2><p class="lead">Your traced measurement and ballpark are attached automatically. Add details and photos, then send.</p>
+    <form id="estimate-form">
+      <div class="form-grid">
+        <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Your full name"></div>
+        <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(317) 555-0100"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="field"><label for="property-address">Property Address</label><input id="property-address" name="property_address" type="text" autocomplete="street-address" placeholder="Street, city"></div>
+        <div class="field full"><label for="service">Service Needed</label><select id="service" name="service" required><option value="">Choose a service&hellip;</option><option>Roof Replacement</option><option>Shingle Roofing</option><option>Metal Roofing</option><option>Storm Damage Repair</option><option>Gutter Installation</option><option>Siding Replacement</option><option>Windows</option><option>Other</option></select></div>
+        <div class="field full">
+          <div class="details-head"><label for="details">Talk Through Your Project</label>
+            <button type="button" class="mic-btn" id="mic-btn" aria-pressed="false"><span class="mic-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span><span class="mic-label">Tap to Speak</span></button></div>
+          <textarea id="details" name="details" placeholder="e.g. Missing shingles on the back slope after the last storm, gutters dented — or tap the mic and talk it through."></textarea>
+          <p class="voice-status" id="voice-status" aria-live="polite"></p>
+        </div>
+        <div class="field full">
+          <label>Add roof photos <span style="font-weight:500;color:var(--muted)">(optional, up to 5)</span></label>
+          <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Add photos">
+            <input id="photos" name="photos" type="file" accept="image/*" multiple>
+            <div class="dz-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></div><b>Drag photos here or tap to upload</b><span>Phone camera friendly &middot; JPG, PNG, HEIC</span>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+          <div class="photo-foot"><span id="photo-count">0 of 5 photos added</span><span id="photo-status" aria-live="polite"></span></div>
+          <p class="chip-label">Quick notes &mdash; tap any that apply:</p><div class="cond-chips" id="cond-chips"><button type="button" class="cond-chip" data-chip="Missing shingles" aria-pressed="false">Missing shingles</button><button type="button" class="cond-chip" data-chip="Hail/storm damage" aria-pressed="false">Hail/storm damage</button><button type="button" class="cond-chip" data-chip="Leak spot" aria-pressed="false">Leak spot</button><button type="button" class="cond-chip" data-chip="Damaged siding" aria-pressed="false">Damaged siding</button><button type="button" class="cond-chip" data-chip="Gutters / gutter guards" aria-pressed="false">Gutters / gutter guards</button></div>
+        </div>
+        <div class="field full"><p class="attach-summary" id="attach-summary" hidden></p></div>
+        <input type="hidden" id="measured_sqft" name="measured_sqft"><input type="hidden" id="ballpark_range" name="ballpark_range">
+        <div class="field full"><button class="btn btn-primary" type="submit">Send Estimate Request</button></div>
+      </div>
+      <p class="form-note">We respect your privacy. Your details are only used to respond to your request. Ballpark ranges are estimates only.</p>
+      <div class="form-success" role="status">Thanks! Your estimate request was received. We'll be in touch within one business day.</div>
+    </form></div>
+  <aside>
+    <div class="info-card"><h3>Prefer to talk?</h3><a class="big-phone" href="tel:+13178010595"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>(317) 801-0595</a>
+      <ul class="info-list"><li><b>Email</b><a href="mailto:cstevens@freedomroofingllc.net">cstevens@freedomroofingllc.net</a></li><li><b>Hours</b><span>Call or email to set up an appointment</span></li><li><b>Area</b><span>Mooresville, Monrovia, Morgan County, Hendricks County, Marion County, Monroe County, Johnson County, Hancock County, Putnam County</span></li></ul></div>
+    <div class="why-card"><h3>Why homeowners choose us</h3><ul class="checks"><li>Work directly with owner Cole Stevens</li><li>Satisfaction guaranteed</li><li>Help working with your insurance adjuster</li><li>Shingle, exposed fastener &amp; standing seam metal</li><li>Seamless 6 inch aluminum gutters</li><li>Local Morgan County roots</li></ul><a class="btn btn-outline btn-sm" href="projects.html">See Our Work</a></div>
+  </aside>
+</div></div></section>
+<script type="application/json" id="quote-config">{"kind": "roofing", "subject": "roof", "services": [{"label": "Roof Replacement", "low": 4.5, "high": 6.75}, {"label": "Shingle Roofing", "low": 4.25, "high": 6.25}, {"label": "Metal Roofing", "low": 9, "high": 14}, {"label": "Storm Damage Repair", "low": 2.75, "high": 5.25, "minLow": 450, "minHigh": 850}, {"label": "Gutter Installation", "low": 0.9, "high": 1.6, "minLow": 600, "minHigh": 1100}, {"label": "Siding Replacement", "low": 4, "high": 7.5, "minLow": 1500, "minHigh": 3000}, {"label": "Windows", "low": 1.5, "high": 3, "minLow": 500, "minHigh": 1200}, {"label": "Other", "low": 3.5, "high": 6.5, "minLow": 350, "minHigh": 600}], "conditions": [{"label": "Architectural Shingles", "mult": 1}, {"label": "Metal", "mult": 1.9}, {"label": "Storm Repair", "mult": 0.7}], "pitches": [{"label": "Low 4/12", "factor": 1.054}, {"label": "Standard 6/12", "factor": 1.118}, {"label": "Steep 9/12", "factor": 1.25}], "chips": ["Missing shingles", "Hail/storm damage", "Leak spot", "Damaged siding", "Gutters / gutter guards"], "conditionLabel": "Material / job type", "detailsPlaceholder": "e.g. Missing shingles on the back slope after the last storm, gutters dented \u2014 or tap the mic and talk it through.", "center": [39.6128, -86.3742], "zoom": 13, "samples": [{"label": "Sample Mooresville home", "lat": 39.62, "lng": -86.356, "zoom": 19}, {"label": "Sample Monrovia home", "lat": 39.5789, "lng": -86.4822, "zoom": 19}], "maxPhotos": 5}</script>
+</main>
+<footer class="site-footer"><div class="wrap">
+  <div class="foot-grid">
+    <div><div class="foot-brand"><img src="assets/img/logo.png" alt="Freedom Roofing LLC logo"><span>Freedom Roofing LLC</span></div><p>Shingle and metal roof replacement, storm damage repairs, seamless gutters, siding, and windows for Mooresville, Morgan County, Hendricks County and Central Indiana.</p></div>
+    <div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="projects.html">Projects</a></li><li><a href="contact.html">Free Estimate</a></li></ul></div>
+    <div><h4>Services</h4><ul><li><a href="services.html">Roof Replacement &amp; Repair</a></li><li><a href="services.html">Storm Damage &amp; Insurance Claims</a></li><li><a href="services.html">Gutter Installation</a></li><li><a href="services.html">Siding, Windows &amp; Exterior</a></li></ul></div>
+    <div><h4>Contact</h4><ul><li><a class="foot-phone" href="tel:+13178010595">(317) 801-0595</a></li><li><a href="mailto:cstevens@freedomroofingllc.net">cstevens@freedomroofingllc.net</a></li><li>Call or email to set up an appointment</li><li>Serving Mooresville, Monrovia, Morgan County, Hendricks County, Marion County, Monroe County &amp; nearby</li></ul></div>
+  </div>
+  <div class="foot-bottom"><span>&copy; <span data-year>2026</span> Freedom Roofing LLC. All rights reserved.</span><span>Roofing &middot; Siding &middot; Gutters &middot; Mooresville, IN</span></div>
+</div></footer>
+<script src="assets/js/site.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/js/estimate.js"></script>
+</body>
+</html>

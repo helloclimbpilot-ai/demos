@@ -1,0 +1,21 @@
+/* Freedom Roofing brand tweaks: real wide star logo */
+.brand img{width:auto;height:66px;border-radius:0}
+.brand>span{display:none}
+.foot-brand img{width:auto;height:92px;border-radius:12px;background:#fff;padding:8px 12px}
+.foot-brand span{font-size:1rem}
+.btn-accent{background:var(--brand);color:#fff}
+.btn-accent:hover{background:#fff;color:var(--brand)}
+.topbar{background:var(--brand-deep)}
+
+/* Projects page before/after */
+.ba-section .feature{grid-template-columns:1.15fr 1fr}
+.ba-hint{display:inline-flex;align-items:center;gap:8px;margin-top:6px;font-weight:700;color:var(--brand);font-size:.92rem}
+.ba-note{font-size:.82rem;color:var(--muted);margin-top:10px}
+.owner-card{display:grid;grid-template-columns:220px 1fr;gap:28px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;box-shadow:0 10px 30px rgba(20,22,27,.08)}
+.owner-card img{width:100%;aspect-ratio:1/1;object-fit:cover;object-position:center 20%;border-radius:16px}
+.owner-card h3{margin:0 0 8px}
+.owner-values{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.owner-values span{background:#fdecee;color:var(--brand-dark);font-weight:700;border-radius:999px;padding:6px 12px;font-size:.85rem}
+@media (max-width:860px){.ba-section .feature{grid-template-columns:1fr}.owner-card{grid-template-columns:1fr}.owner-card img{max-width:240px}}
+@media (max-width:640px){.brand img{height:50px}}
+.owner-card img.owner-logo{aspect-ratio:auto;object-fit:contain;background:#fff;border-radius:12px}

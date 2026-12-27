@@ -42,7 +42,52 @@
     <div class="wrap">
       <div class="eyebrow"><i></i> Showbill · Plainfield</div>
       <h1>The Stage Wall</h1>
-      <p>Live bands, karaoke, open mic, and the weekly nights the pub is known for. These are recurring and previously posted nights, not a dated calendar. Current bills live on the pub’s Facebook page.</p>
+      <p>Live bands, karaoke, open mic, and the weekly nights the pub is known for. Use the calendar to see what’s on each day and which nights are open to book.</p>
+    </div>
+  </section>
+
+
+  <section class="cal-section" id="calendar">
+    <div class="wrap">
+      <div class="cal-shell">
+        <div class="cal-top">
+          <div>
+            <div class="section-kicker">Live Stage &amp; Events Calendar</div>
+            <h2 id="cal-month-label">December 2026</h2>
+          </div>
+          <div class="month-switch" role="group" aria-label="Month">
+            <button type="button" data-month="2026-12" aria-pressed="true">December 2026</button>
+            <button type="button" data-month="2027-01" aria-pressed="false">January 2027</button>
+          </div>
+        </div>
+        <p class="cal-note">Sample weekly schedule nights are shown as a preview, ready for the pub’s live monthly lineup. Open dates can be requested for a band or a party.</p>
+        <div class="cal-filters" role="group" aria-label="Calendar categories">
+          <button type="button" data-cal="all" aria-pressed="true">All</button>
+          <button type="button" data-cal="live" aria-pressed="false">Live Bands</button>
+          <button type="button" data-cal="karaoke" aria-pressed="false">Karaoke</button>
+          <button type="button" data-cal="specials" aria-pressed="false">Weekly Specials</button>
+          <button type="button" data-cal="open" aria-pressed="false">Open for Booking</button>
+        </div>
+        <div class="cal-layout">
+          <div>
+            <div class="cal-grid" id="cal-grid" aria-label="Monthly events calendar"></div>
+            <div class="legend" aria-hidden="true">
+              <span class="badge-ev live">Live Bands</span>
+              <span class="badge-ev karaoke">Karaoke</span>
+              <span class="badge-ev specials">Thirsty Thursday</span>
+              <span class="badge-ev open">Open for Booking</span>
+            </div>
+          </div>
+          <aside class="night-panel" id="night-panel" aria-live="polite">
+            <div class="section-kicker">Selected Night Details</div>
+            <h3 id="night-date">Pick a night</h3>
+            <div class="when" id="night-type"></div>
+            <p id="night-time"></p>
+            <p id="night-details"></p>
+            <a class="btn btn-hot" id="night-book" href="visit.html#book">Book This Date / Inquire</a>
+          </aside>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -62,7 +107,7 @@
             <span class="datebadge">Bands</span>
             <h3>Live band nights</h3>
             <p>Local and regional acts on the stage. Guests mention catching live bands, including Penthouse Suite.</p>
-            <div class="showtime">Stage night · check the board</div>
+            <div class="showtime"><a class="inline-cal" href="#calendar">View the Event Calendar</a></div>
           </div>
         </article>
         <article class="poster" data-cat="live">
@@ -71,7 +116,7 @@
             <span class="datebadge">8 PM</span>
             <h3>Shawn Pike</h3>
             <p>A chalkboard bill posted by the pub: Shawn Pike, 8 PM.</p>
-            <div class="showtime">Posted chalkboard bill</div>
+            <div class="showtime"><a class="inline-cal" href="#calendar">View the Event Calendar</a></div>
           </div>
         </article>
         <article class="poster gold" data-cat="live">
@@ -79,7 +124,7 @@
           <div class="body">
             <span class="datebadge">Sat · 9</span>
             <h3>Kris Huntley</h3>
-            <p>Saturday board: live music at 9 with Kris Huntley.</p>
+            <p>Saturday live music at 9 with Kris Huntley. <a class="inline-cal" href="#calendar">View the Event Calendar</a></p>
             <div class="showtime">Saturday · 9 PM</div>
           </div>
         </article>
@@ -209,6 +254,99 @@
       });
     });
   });
+
+  const months = [
+    { key:'2026-12', label:'December 2026', year:2026, month:11 },
+    { key:'2027-01', label:'January 2027', year:2027, month:0 }
+  ];
+  let monthIndex = 0;
+  let calFilter = 'all';
+  let selected = null;
+
+  function eventFor(year, month, day){
+    const dow = new Date(year, month, day).getDay(); // 0 Sun
+    if (dow === 4) return { cat:'specials', label:'Thirsty Thursday', time:'Thursday special', details:'Sample weekly special night. A chalkboard previously listed tacos and domestic beer. Specials change, so confirm with the pub.', book:false };
+    if (dow === 5) return { cat:'live', label:'Live Bands', time:'Friday stage night', details:'Sample live-band night on the Side Door stage. Preview only, ready for the live monthly lineup.', book:false };
+    if (dow === 6) return { cat:'live', label:'Live Bands', time:'Saturday · often 9 PM', details:'Sample Saturday live-music night. Past Saturday bills have included Kris Huntley at 9.', book:false };
+    if (dow === 3) return { cat:'karaoke', label:'Karaoke', time:'Wednesday karaoke', details:'Sample karaoke night under the neon. Preview of the weekly rhythm, not a confirmed booking.', book:false };
+    return { cat:'open', label:'Open for Booking', time:'Open date', details:'No sample show is placed on this night. Use it to ask about booking the stage or hosting a party.', book:true };
+  }
+
+  function renderCal(){
+    const m = months[monthIndex];
+    document.getElementById('cal-month-label').textContent = m.label;
+    const grid = document.getElementById('cal-grid');
+    grid.innerHTML = '';
+    ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(d=>{
+      const el = document.createElement('div');
+      el.className = 'cal-dow';
+      el.textContent = d;
+      grid.appendChild(el);
+    });
+    const first = new Date(m.year, m.month, 1).getDay();
+    const days = new Date(m.year, m.month + 1, 0).getDate();
+    for (let i=0;i<first;i++){
+      const blank = document.createElement('div');
+      blank.className = 'cal-day empty';
+      grid.appendChild(blank);
+    }
+    if (!selected || selected.year !== m.year || selected.month !== m.month){
+      selected = { year:m.year, month:m.month, day:1 };
+    }
+    for (let day=1; day<=days; day++){
+      const ev = eventFor(m.year, m.month, day);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cal-day';
+      btn.dataset.day = String(day);
+      btn.dataset.cat = ev.cat;
+      const match = calFilter === 'all' || calFilter === ev.cat;
+      if (!match) btn.classList.add('dim');
+      if (selected.day === day) btn.classList.add('selected');
+      btn.setAttribute('aria-pressed', selected.day === day ? 'true' : 'false');
+      btn.innerHTML = '<span class="num">' + day + '</span><span class="badge-ev ' + ev.cat + '">' + ev.label + '</span>';
+      btn.addEventListener('click', ()=>{
+        selected = { year:m.year, month:m.month, day };
+        renderCal();
+        showNight();
+      });
+      grid.appendChild(btn);
+    }
+    showNight();
+  }
+
+  function showNight(){
+    const ev = eventFor(selected.year, selected.month, selected.day);
+    const dt = new Date(selected.year, selected.month, selected.day);
+    const label = dt.toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric', year:'numeric' });
+    document.getElementById('night-date').textContent = label;
+    document.getElementById('night-type').textContent = ev.label;
+    document.getElementById('night-time').textContent = ev.time;
+    document.getElementById('night-details').textContent = ev.details;
+    const book = document.getElementById('night-book');
+    book.href = 'visit.html#book';
+    book.textContent = ev.book ? 'Book This Date / Inquire' : 'Inquire About This Night';
+  }
+
+  document.querySelectorAll('.month-switch button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.month-switch button').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      monthIndex = months.findIndex(m => m.key === btn.dataset.month);
+      selected = null;
+      renderCal();
+    });
+  });
+  document.querySelectorAll('.cal-filters button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.cal-filters button').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      calFilter = btn.dataset.cal;
+      renderCal();
+    });
+  });
+  renderCal();
+
 </script>
 </body>
 </html>

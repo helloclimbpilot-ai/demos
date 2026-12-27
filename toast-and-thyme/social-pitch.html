@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Mockups | Toast &amp; Thyme Breakfast Cafe</title>
+<meta name="description" content="Interactive social media mockups for Toast &amp; Thyme Breakfast Cafe in Brownsburg, Indiana.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--olive:#463000;--olive-deep:#2e1f00;--pink:#f9b1b5;--pink-2:#f48f97;--pink-soft:#fde3e4;--cream:#fff8ec;--gold:#f2b441;--herb:#6f8f3e;--ink:#3a2a12;--muted:#7a6647}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--cream);color:var(--ink);font-family:"Nunito Sans",system-ui,sans-serif}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.demo-bar{background:var(--olive-deep);color:#f6e3c8;font-size:13px;text-align:center;padding:8px 14px;font-weight:700}
+.demo-bar b{color:var(--pink)}
+header.site{background:rgba(255,248,236,.95);border-bottom:1px solid rgba(70,48,0,.08)}
+.top{width:min(1180px,calc(100% - 32px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--olive)}
+.brand img{width:56px;height:56px;border-radius:50%;border:3px solid var(--pink)}
+.brand .name{font-family:"Caveat",cursive;font-size:2rem;line-height:1;font-weight:700}
+.brand small{display:block;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:800}
+.back{color:var(--olive);font-weight:800;border:2px solid var(--olive);border-radius:999px;padding:8px 16px;text-decoration:none}
+.stripe{height:6px;background:linear-gradient(90deg,var(--pink),var(--gold),var(--herb),var(--pink))}
+.pitch{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:26px 0 6px;display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap}
+.pitch h1{font-family:"Fraunces",serif;font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.02;margin:0 0 6px;color:var(--olive)}
+.pitch h1 em{font-family:"Caveat",cursive;font-style:normal;color:var(--pink-2);font-size:1.15em}
+.pitch p{margin:0;color:var(--muted);font-weight:700;font-size:1.05rem}
+.plats{width:min(1180px,calc(100% - 32px));margin:16px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+.plats button{border:2px solid var(--olive);background:#fff;color:var(--olive);border-radius:16px;padding:10px 16px;font-weight:900;cursor:pointer;text-align:left;transition:.15s}
+.plats button small{display:block;color:var(--pink-2);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.plats button:hover{background:var(--pink-soft)}
+.plats button[aria-selected="true"]{background:var(--olive);color:#fff}
+.plats button[aria-selected="true"] small{color:var(--pink)}
+main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:18px 0 56px}
+.view{display:none}
+.view.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.note{background:#fff;border-left:6px solid var(--pink-2);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-weight:700;color:var(--olive);box-shadow:0 6px 18px rgba(70,48,0,.07)}
+.suggested{display:inline-block;background:var(--gold);color:#4a2c00;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+
+/* Facebook */
+.fb{background:#f0f2f5;color:#050505;border-radius:18px;overflow:hidden;font-family:Helvetica,Arial,sans-serif;box-shadow:0 18px 44px rgba(70,48,0,.14)}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;line-height:1}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;flex:1;max-width:280px}
+.cover{position:relative}
+.cover img{width:100%;height:330px;object-fit:cover;object-position:center 45%}
+.cover .overlay{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;background:linear-gradient(transparent,rgba(46,31,0,.72));color:#fff}
+.cover .overlay .s{font-family:"Caveat",cursive;font-size:2.6rem;line-height:1;color:#ffd6d8}
+.cover .overlay .t{font-family:"Fraunces",serif;font-size:2rem;font-weight:700}
+.fb-id{background:#fff;padding:0 24px 14px;display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.fb-av{width:168px;height:168px;border-radius:50%;border:5px solid #fff;margin-top:-70px;object-fit:cover;background:var(--olive);box-shadow:0 2px 8px rgba(0,0,0,.2);position:relative;z-index:2}
+.fb-id h2{margin:10px 0 2px;font-size:30px}
+.fb-id p{margin:0;color:#65676b;font-weight:600}
+.fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px}
+.fb-actions button{border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:15px}
+.fb-actions .pri{background:#1877f2;color:#fff}
+.fb-actions .sec{background:#e4e6eb}
+.fbtabs{display:flex;gap:4px;background:#fff;padding:0 18px;border-top:1px solid #eee;flex-wrap:wrap}
+.fbtabs button{border:0;background:transparent;padding:14px 12px;font-weight:700;cursor:pointer;color:#65676b;border-bottom:3px solid transparent;font-size:15px}
+.fbtabs button.on{color:#1877f2;border-bottom-color:#1877f2}
+.fb-body{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px}
+.box{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.1);margin-bottom:14px}
+.box h3{margin:0 0 10px;font-size:19px}
+.box .line{display:flex;gap:10px;padding:6px 0;color:#050505}
+.box .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.box .grid3 img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.post{background:#fff;border-radius:10px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.post .ph{display:flex;gap:10px;align-items:center;padding:12px 14px}
+.post .ph img{width:42px;height:42px;border-radius:50%;object-fit:cover}
+.post .ph b{display:block}
+.post .ph small{color:#65676b}
+.post p{margin:0 14px 10px;font-size:15px;line-height:1.45}
+.post img.photo{width:100%;height:360px;object-fit:cover}
+.pin{display:inline-block;background:var(--pink-soft);color:#8a2f3a;font-weight:800;font-size:12px;border-radius:6px;padding:3px 8px;margin:10px 14px 0}
+.counts{display:flex;justify-content:space-between;color:#65676b;font-size:14px;padding:8px 14px}
+.react{display:flex;gap:8px;padding:4px 12px;border-top:1px solid #eee}
+.react button{flex:1;border:0;background:transparent;font-weight:700;color:#65676b;padding:9px;cursor:pointer;border-radius:6px;font-size:15px}
+.react button:hover{background:#f0f2f5}
+.react button.liked{color:#1877f2}
+.pane{display:none}.pane.on{display:block}
+.photogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.photogrid img{width:100%;height:190px;object-fit:cover;border-radius:8px}
+
+/* Instagram */
+.ig{background:#fff;color:#262626;border-radius:18px;overflow:hidden;max-width:975px;margin:0 auto;border:1px solid #dbdbdb;box-shadow:0 18px 44px rgba(70,48,0,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig-top{display:flex;gap:40px;padding:30px 40px 14px;align-items:center;flex-wrap:wrap}
+.ig-av-ring{padding:4px;border-radius:50%;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.ig-av{width:150px;height:150px;border-radius:50%;border:4px solid #fff;object-fit:cover}
+.ig h2{margin:0;font-size:22px;font-weight:400}
+.ig-namerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.ig-namerow button{border:0;border-radius:8px;padding:7px 16px;font-weight:700;cursor:pointer;background:#efefef}
+.ig-namerow button.pri{background:#0095f6;color:#fff}
+.ig-stats{display:flex;gap:28px;flex-wrap:wrap;margin:8px 0;font-size:16px}
+.ig-bio{font-size:14px;line-height:1.45}
+.ig-bio b{display:block}
+.stories{display:flex;gap:18px;padding:14px 40px 20px;overflow:auto}
+.story{background:transparent;border:0;color:#262626;cursor:pointer;width:84px;text-align:center;padding:0}
+.story .ring{display:block;width:76px;height:76px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);margin:0 auto 6px}
+.story .ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff}
+.story span{display:block;font-size:12px}
+.ig-tabs{display:flex;justify-content:center;gap:50px;border-top:1px solid #dbdbdb;font-size:12px;font-weight:700;letter-spacing:.1em;color:#8e8e8e}
+.ig-tabs span{padding:14px 0}
+.ig-tabs span.on{color:#262626;border-top:1px solid #262626;margin-top:-1px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.ig-grid figure{margin:0;position:relative;cursor:pointer}
+.ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.ig-grid figure:hover::after{content:attr(data-likes);position:absolute;inset:0;background:rgba(0,0,0,.35);color:#fff;display:grid;place-items:center;font-weight:800}
+.story-view{display:none;position:fixed;inset:0;background:rgba(20,12,0,.9);z-index:100;align-items:center;justify-content:center;padding:20px}
+.story-view.on{display:flex}
+.story-x-top{position:fixed;top:18px;right:22px;z-index:110;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:rgba(255,255,255,.15);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.story-x-top:hover{background:rgba(255,255,255,.3)}
+.story-card{position:relative;width:min(400px,100%);height:min(720px,88vh);background:#000;border-radius:16px;overflow:hidden;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.story-card img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-card::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),transparent 25%,transparent 60%,rgba(0,0,0,.65))}
+.story-prog{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:3}
+.story-prog i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.4)}
+.story-prog i.on{background:#fff}
+.story-head{position:absolute;top:22px;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:3;font-weight:700;font-size:14px}
+.story-head img{width:32px;height:32px;border-radius:50%}
+.story-head button{margin-left:auto;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.story-cap{position:absolute;left:18px;right:18px;bottom:70px;z-index:3}
+.story-cap .s{font-family:"Caveat",cursive;font-size:2.4rem;color:#ffd6d8;line-height:1}
+.story-cap h3{margin:4px 0;font-family:"Fraunces",serif;font-size:1.7rem}
+.story-nav{position:absolute;bottom:16px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:3}
+.story-nav button{border:0;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.9);color:#262626}
+
+/* TikTok */
+.tt-wrap{display:grid;grid-template-columns:minmax(280px,370px) 1fr;gap:26px;align-items:start}
+.phone{background:#000;border-radius:36px;padding:12px;border:2px solid #2a2a2a;box-shadow:0 0 0 6px #1a1a1a, 0 22px 50px rgba(70,48,0,.3);position:relative}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;background:#000;display:block}
+.tt-overlay{position:absolute;left:26px;right:70px;bottom:34px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
+.tt-overlay b{display:block;font-size:15px}
+.tt-overlay p{margin:4px 0;font-size:13.5px}
+.tt-overlay .music{font-size:13px;display:flex;gap:6px;align-items:center}
+.tt-rail{position:absolute;right:22px;bottom:40px;display:grid;gap:14px;color:#fff;text-align:center;font-size:12px;font-weight:800;text-shadow:0 1px 3px #000}
+.tt-rail span{display:block;font-size:26px;line-height:1}
+.tt-side{background:#fff;border:1px solid rgba(70,48,0,.1);border-radius:22px;padding:26px;box-shadow:0 12px 30px rgba(70,48,0,.08)}
+.tt-side h2{font-family:"Fraunces",serif;font-size:2.2rem;margin:0 0 8px;color:var(--olive)}
+.sound-title{display:inline-flex;align-items:center;gap:8px;background:var(--pink-soft);border:1px solid var(--pink);color:#8a2f3a;border-radius:999px;padding:7px 14px;font-weight:800;margin:8px 0 12px}
+.tt-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tt-controls button{border:2px solid var(--olive);background:#fff;color:var(--olive);border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer}
+.tt-controls button.sound{background:var(--pink-2);border-color:var(--pink-2);color:#3a1d12}
+.tt-controls button.sound.on{background:var(--herb);border-color:var(--herb);color:#fff}
+.clip-label{color:var(--muted);margin-top:12px;font-weight:700}
+.clip-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.clip-picker button{border:3px solid transparent;background:#fff;border-radius:16px;padding:0;overflow:hidden;cursor:pointer;text-align:left;box-shadow:0 6px 16px rgba(70,48,0,.1)}
+.clip-picker button img{width:100%;aspect-ratio:9/13;object-fit:cover}
+.clip-picker button span{display:block;padding:8px 10px;font-weight:800;font-size:13px;color:var(--olive)}
+.clip-picker button.on{border-color:var(--pink-2)}
+
+/* YouTube */
+.yt{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:22px}
+.yt-player{background:#0f0f0f;border-radius:20px;overflow:hidden;position:relative}
+.yt-player video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.yt-meta{padding:12px 16px;background:#0f0f0f;color:#fff}
+.yt-meta b{display:block;font-size:16px}
+.yt-meta small{color:#bbb}
+.shorts{display:grid;gap:12px;align-content:start}
+.short{display:grid;grid-template-columns:100px 1fr;gap:14px;background:#fff;border:2px solid rgba(70,48,0,.1);border-radius:16px;padding:10px;color:var(--ink);cursor:pointer;text-align:left}
+.short.on{border-color:#ff0033}
+.short img{width:100px;height:160px;object-fit:cover;border-radius:12px}
+.short b{display:block;font-family:"Fraunces",serif;font-size:1.25rem;color:var(--olive);margin-bottom:4px}
+.short .m{display:inline-block;margin-top:6px;background:var(--pink-soft);color:#8a2f3a;border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
+.yt-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.yt-controls button{border:0;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;background:#272727;color:#fff}
+.yt-controls button.sound.on{background:#ff0033}
+
+/* Google */
+.g{background:#fff;color:#202124;border-radius:18px;overflow:hidden;font-family:Arial,sans-serif;box-shadow:0 18px 44px rgba(70,48,0,.12)}
+.g-cover img{width:100%;height:280px;object-fit:cover;object-position:center 45%}
+.g-head{padding:18px 22px}
+.g-head h2{margin:0 0 4px;font-size:28px}
+.stars{color:#fbbc04;letter-spacing:2px}
+.g-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.g-actions span{border:1px solid #dadce0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;color:#1a73e8}
+.g-tabs{display:flex;gap:6px;padding:0 16px;border-bottom:1px solid #eee;flex-wrap:wrap}
+.g-tabs button{border:0;background:transparent;padding:13px;font-weight:700;cursor:pointer;color:#5f6368;border-bottom:3px solid transparent;font-size:15px}
+.g-tabs button.on{color:#1a73e8;border-bottom-color:#1a73e8}
+.g-body{padding:18px 22px}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g-photos img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.g-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:22px}
+.greview{border-top:1px solid #eee;padding:14px 0}
+.ginfo div{padding:8px 0;border-bottom:1px solid #f1f3f4}
+.gpost{display:grid;grid-template-columns:200px 1fr;gap:16px;border:1px solid #eee;border-radius:12px;overflow:hidden;margin-bottom:12px}
+.gpost img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.gpost div{padding:14px 14px 14px 0}
+
+/* Nextdoor */
+.nd{background:#fff;color:#1a1a1a;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(70,48,0,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.nd-cover img{width:100%;height:240px;object-fit:cover}
+.nd-top{display:flex;gap:16px;align-items:center;padding:16px 20px;flex-wrap:wrap}
+.nd-top img.av{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #8ed500}
+.nd-top h2{margin:0}
+.nd-badge{background:#eaf7d3;color:#3b6b00;border-radius:999px;padding:4px 10px;font-weight:800;font-size:13px}
+.nd-post{border-top:1px solid #eee;padding:16px 20px}
+.nd-post img{width:100%;height:300px;object-fit:cover;border-radius:12px;margin-top:8px}
+.nd-actions{display:flex;gap:18px;margin-top:10px;color:#3b6b00;font-weight:800}
+.nd-actions button{border:0;background:transparent;color:#3b6b00;font-weight:800;cursor:pointer;font-size:15px}
+.nd-comment{background:#f5f6f2;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}
+
+@media (max-width:900px){
+  .fb-body,.tt-wrap,.yt,.g-cols{grid-template-columns:1fr}
+  .cover img{height:220px}
+  .g-photos,.photogrid{grid-template-columns:1fr 1fr}
+  .ig-top,.stories{padding-left:18px;padding-right:18px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social mockup preview prepared for <b>Toast &amp; Thyme Breakfast Cafe</b> · Brownsburg, IN · click the platform tabs</div>
+<header class="site">
+  <div class="top">
+    <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="Toast &amp; Thyme logo"><span><span class="name">Toast &amp; Thyme</span><small>Breakfast Cafe · Brownsburg</small></span></a>
+    <a class="back" href="index.html">← Back to website</a>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<div class="pitch">
+  <div>
+    <h1>Bright mornings, <em>made for the feed.</em></h1>
+    <p>Click a platform to see how Toast &amp; Thyme could show up — using your real logo, real dishes, and real guest favorites.</p>
+  </div>
+</div>
+
+<div class="plats" role="tablist" aria-label="Platforms">
+  <button type="button" role="tab" data-view="facebook" aria-selected="true">Facebook<small>Upgraded page</small></button>
+  <button type="button" role="tab" data-view="instagram" aria-selected="false">Instagram<small>Grid + stories</small></button>
+  <button type="button" role="tab" data-view="tiktok" aria-selected="false">TikTok<small>Video + music</small></button>
+  <button type="button" role="tab" data-view="youtube" aria-selected="false">YouTube Shorts<small>Suggested new</small></button>
+  <button type="button" role="tab" data-view="google" aria-selected="false">Google Business<small>Suggested · local search</small></button>
+  <button type="button" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor<small>Suggested · neighbors</small></button>
+</div>
+
+<main>
+<!-- FACEBOOK -->
+<section class="view on" id="view-facebook">
+  <div class="note">📘 Facebook: a brighter cover, your real cat-in-a-cup logo, a pinned morning special, and fresh photo posts that make scrolling neighbors hungry.</div>
+  <div class="fb">
+    <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">🔍 Search Facebook</div></div>
+    <div class="cover">
+      <img src="assets/img/stock-brunch-table.jpg" alt="Bright brunch table cover photo">
+      <div class="overlay"><div class="s">a better breakfast</div><div class="t">Toast &amp; Thyme Breakfast Cafe</div></div>
+    </div>
+    <div class="fb-id">
+      <img class="fb-av" src="assets/img/logo.jpg" alt="Toast &amp; Thyme profile logo">
+      <div><h2>Toast &amp; Thyme Breakfast Cafe</h2><p>Breakfast &amp; brunch restaurant · 1.2K followers · Brownsburg, IN</p></div>
+      <div class="fb-actions"><button class="pri" type="button" id="fb-like">👍 Like</button><button class="sec" type="button">💬 Message</button></div>
+    </div>
+    <div class="fbtabs" role="tablist">
+      <button type="button" class="on" data-fb="posts">Posts</button>
+      <button type="button" data-fb="photos">Photos</button>
+      <button type="button" data-fb="about">About</button>
+    </div>
+    <div class="fb-body">
+      <aside>
+        <div class="box"><h3>Intro</h3>
+          <div class="line">☀️ <span>Family-run café serving elevated breakfast, lunch &amp; specialty coffee with house-made syrups.</span></div>
+          <div class="line">📍 <span>773 E Main St, Suite 4, Brownsburg, IN 46112</span></div>
+          <div class="line">🕖 <span>Tue–Sun 7:00 AM – 3:00 PM · Closed Mondays</span></div>
+          <div class="line">📞 <span>(317) 603-1101</span></div>
+          <div class="line">✉️ <span>toast.and.thyme1@gmail.com</span></div>
+        </div>
+        <div class="box"><h3>Photos</h3><div class="grid3">
+          <img src="assets/img/real-frenchtoast.jpg" alt="Peach french toast"><img src="assets/img/real-omelette.jpg" alt="Omelette"><img src="assets/img/real-coffee.jpg" alt="Coffee flight">
+          <img src="assets/img/real-wraps.jpg" alt="Wraps"><img src="assets/img/real-drinks.jpg" alt="Craft drinks"><img src="assets/img/stock-avocado-toast.jpg" alt="Avocado toast">
+        </div></div>
+      </aside>
+      <div>
+        <div class="pane on" id="fb-posts">
+          <article class="post">
+            <div class="pin">📌 Pinned post</div>
+            <div class="ph"><img src="assets/img/logo.jpg" alt=""><div><b>Toast &amp; Thyme Breakfast Cafe</b> <small>2h · 🌎</small></div></div>
+            <p>🍑 <b>Morning Special: Hey, Peach!</b> Fresh peaches, raspberry coulis, and whipped cream on fluffy pancakes or challah french toast, with our house-made brown sugar syrup. Bright, sweet, and only here for the season. See you Tuesday–Sunday, 7 AM – 3 PM! #BrownsburgIN #BrunchTime</p>
+            <img class="photo" src="assets/img/real-frenchtoast.jpg" alt="Hey Peach french toast">
+            <div class="counts"><span>❤️ 👍 😍 214</span><span>38 comments · 17 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo.jpg" alt=""><div><b>Toast &amp; Thyme Breakfast Cafe</b> <small>Yesterday · 🌎</small></div></div>
+            <p>☕ New seasonal latte just dropped! House-made syrups, silky foam, and beans dialed in fresh every morning. Ask your barista what’s pouring this week. 🌸</p>
+            <img class="photo" src="assets/img/real-coffee.jpg" alt="Specialty coffee flight">
+            <div class="counts"><span>❤️ 👍 156</span><span>21 comments · 9 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo.jpg" alt=""><div><b>Toast &amp; Thyme Breakfast Cafe</b> <small>3 days ago · 🌎</small></div></div>
+            <p>🥑 Avocado toast three ways: Sunny, Dill Weed, and Green Thumb. Vegetarian? We’ve got you — just ask! 🌱</p>
+            <img class="photo" src="assets/img/real-wraps.jpg" alt="Fresh wraps">
+            <div class="counts"><span>❤️ 👍 😋 132</span><span>14 comments · 6 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+        </div>
+        <div class="pane" id="fb-photos"><div class="box"><h3>Photos</h3><div class="photogrid">
+          <img src="assets/img/real-frenchtoast.jpg" alt=""><img src="assets/img/real-omelette.jpg" alt=""><img src="assets/img/real-coffee.jpg" alt="">
+          <img src="assets/img/real-drinks.jpg" alt=""><img src="assets/img/real-wraps.jpg" alt=""><img src="assets/img/stock-brunch-table.jpg" alt="">
+          <img src="assets/img/stock-pancakes-berries.jpg" alt=""><img src="assets/img/stock-latte-art.jpg" alt=""><img src="assets/img/stock-avocado-toast.jpg" alt="">
+        </div></div></div>
+        <div class="pane" id="fb-about"><div class="box"><h3>About Toast &amp; Thyme</h3>
+          <p>Toast &amp; Thyme is a neighborhood breakfast café serving well-made morning food in a relaxed, modern setting. Owned by Mikaella and Douglas, it’s a place where people feel comfortable and like they’re more than just a customer.</p>
+          <p><b>Hours:</b> Tuesday–Sunday 7:00 AM – 3:00 PM · Monday closed<br><b>Address:</b> 773 E Main St, Suite 4, Brownsburg, IN 46112<br><b>Features:</b> Outdoor seating · Dogs allowed · Validated parking · Vegetarian &amp; gluten-free options</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="view" id="view-instagram">
+  <div class="note">📸 Instagram: a bright, cohesive grid and tappable Story Highlights. Click a highlight circle to open it — close with the ✕ in the top-right, by clicking outside, or with the Esc key.</div>
+  <div class="ig">
+    <div class="ig-top">
+      <div class="ig-av-ring"><img class="ig-av" src="assets/img/logo.jpg" alt="Toast &amp; Thyme Instagram profile"></div>
+      <div>
+        <div class="ig-namerow"><h2>toastandthyme_cafe</h2><button class="pri" type="button" id="ig-follow">Follow</button><button type="button">Message</button></div>
+        <div class="ig-stats"><span><b>186</b> posts</span><span><b>2,340</b> followers</span><span><b>412</b> following</span></div>
+        <div class="ig-bio"><b>Toast &amp; Thyme Breakfast Cafe ☀️</b>Elevated breakfast, brunch &amp; lunch 🥞<br>House-made syrups · specialty coffee &amp; tea ☕<br>📍 773 E Main St, Brownsburg · Tue–Sun 7–3<br>🔗 helloclimbpilot-ai.github.io/demos/toast-and-thyme</div>
+      </div>
+    </div>
+    <div class="stories">
+      <button class="story" type="button" data-story="0"><span class="ring"><img src="assets/img/real-frenchtoast.jpg" alt=""></span><span>Specials</span></button>
+      <button class="story" type="button" data-story="1"><span class="ring"><img src="assets/img/real-coffee.jpg" alt=""></span><span>Coffee</span></button>
+      <button class="story" type="button" data-story="2"><span class="ring"><img src="assets/img/stock-avocado-toast.jpg" alt=""></span><span>Toasts</span></button>
+      <button class="story" type="button" data-story="3"><span class="ring"><img src="assets/img/real-omelette.jpg" alt=""></span><span>Brunch</span></button>
+      <button class="story" type="button" data-story="4"><span class="ring"><img src="assets/img/real-drinks.jpg" alt=""></span><span>Catering</span></button>
+    </div>
+    <div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>▣ TAGGED</span></div>
+    <div class="ig-grid">
+      <figure data-likes="♥ 312  💬 24"><img src="assets/img/real-frenchtoast.jpg" alt="Hey Peach french toast"></figure>
+      <figure data-likes="♥ 287  💬 19"><img src="assets/img/real-coffee.jpg" alt="Coffee flight"></figure>
+      <figure data-likes="♥ 265  💬 15"><img src="assets/img/real-drinks.jpg" alt="Craft drinks"></figure>
+      <figure data-likes="♥ 241  💬 12"><img src="assets/img/stock-avocado-toast.jpg" alt="Avocado toast"></figure>
+      <figure data-likes="♥ 233  💬 17"><img src="assets/img/real-omelette.jpg" alt="Omelette"></figure>
+      <figure data-likes="♥ 220  💬 9"><img src="assets/img/stock-brunch-table.jpg" alt="Brunch table"></figure>
+      <figure data-likes="♥ 198  💬 11"><img src="assets/img/stock-latte-art.jpg" alt="Latte art"></figure>
+      <figure data-likes="♥ 187  💬 8"><img src="assets/img/real-wraps.jpg" alt="Wraps"></figure>
+      <figure data-likes="♥ 176  💬 6"><img src="assets/img/stock-pancakes-berries.jpg" alt="Pancakes with berries"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="story-view" id="story-view" role="dialog" aria-modal="true" aria-label="Instagram story highlight">
+  <button class="story-x-top" type="button" id="story-close-top" aria-label="Close story">✕</button>
+  <div class="story-card">
+    <img class="bg" id="story-img" src="assets/img/real-frenchtoast.jpg" alt="">
+    <div class="story-prog" id="story-prog"></div>
+    <div class="story-head"><img src="assets/img/logo.jpg" alt=""><span id="story-title">toastandthyme_cafe</span><button type="button" id="story-close" aria-label="Close story">✕</button></div>
+    <div class="story-cap"><div class="s" id="story-script"></div><h3 id="story-head"></h3><div id="story-text"></div></div>
+    <div class="story-nav"><button type="button" id="story-prev">‹ Previous</button><button type="button" id="story-next">Next ›</button></div>
+  </div>
+</div>
+
+<!-- TIKTOK -->
+<section class="view" id="view-tiktok">
+  <div class="note">🎵 TikTok: three short vertical clips with real motion and a different upbeat royalty-free track on each. Tap <b>Sound OFF</b> to turn the music on, and switch clips to hear the music change.</div>
+  <div class="tt-wrap">
+    <div class="phone">
+      <video id="tt-video" playsinline loop muted poster="assets/video/tiktok-1-poster.jpg" src="assets/video/tiktok-1.mp4"></video>
+      <div class="tt-overlay"><b>toastandthyme_cafe</b><p id="tt-caption"></p><div class="music">♪ <span id="tt-music"></span></div></div>
+      <div class="tt-rail"><div><span>♥</span>1.8K</div><div><span>💬</span>96</div><div><span>↗</span>212</div></div>
+    </div>
+    <div class="tt-side">
+      <h2>TikTok mockups</h2>
+      <p>Quick, craveable morning clips built for the For You feed — peach french toast, latte pours, and brunch plates.</p>
+      <div class="sound-title" id="sound-title"></div>
+      <div class="tt-controls">
+        <button type="button" id="tt-prev">‹ Previous clip</button>
+        <button type="button" id="tt-play">❚❚ Pause</button>
+        <button type="button" id="tt-next">Next clip ›</button>
+        <button type="button" class="sound" id="sound-btn">🔇 Sound OFF</button>
+      </div>
+      <div class="clip-label" id="clip-label"></div>
+      <div class="clip-picker">
+        <button type="button" data-clip="0" class="on"><img src="assets/video/tiktok-1-poster.jpg" alt=""><span>1 · Hey, Peach</span></button>
+        <button type="button" data-clip="1"><img src="assets/video/tiktok-2-poster.jpg" alt=""><span>2 · Coffee flight</span></button>
+        <button type="button" data-clip="2"><img src="assets/video/tiktok-3-poster.jpg" alt=""><span>3 · Brunch plates</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section class="view" id="view-youtube">
+  <div class="note">▶️ YouTube Shorts <span class="suggested">Suggested new platform</span>: reuse the same vertical clips for search-friendly Shorts, each with its own distinct upbeat track.</div>
+  <div class="yt">
+    <div class="yt-player">
+      <video id="yt-video" playsinline loop muted poster="assets/video/shorts-1-poster.jpg" src="assets/video/shorts-1.mp4"></video>
+      <div class="yt-meta"><b id="yt-label">Short: Sweet stacks &amp; french toast</b><small>Toast &amp; Thyme Breakfast Cafe · Brownsburg, IN</small>
+        <div class="yt-controls"><button type="button" id="yt-play">❚❚ Pause</button><button type="button" class="sound" id="yt-sound">🔇 Sound OFF</button></div>
+        <div style="margin-top:8px;color:#ffd6d8;font-weight:700" id="yt-music"></div>
+      </div>
+    </div>
+    <div class="shorts">
+      <button class="short on" type="button" data-yt="0"><img src="assets/video/shorts-1-poster.jpg" alt=""><div><b>Sweet stacks &amp; french toast</b><div>Challah french toast, peaches, and house-made syrup. #Shorts #Brunch</div><span class="m">♪ Funky Energy Loop</span></div></button>
+      <button class="short" type="button" data-yt="1"><img src="assets/video/shorts-2-poster.jpg" alt=""><div><b>Latte art mornings</b><div>House-made syrups and silky foam in every cup. #Shorts #Coffee</div><span class="m">♪ Downtown Boogie</span></div></button>
+      <button class="short" type="button" data-yt="2"><img src="assets/video/shorts-3-poster.jpg" alt=""><div><b>Fresh bowls &amp; waffles</b><div>Berry bowls, waffles, and bright brunch bites. #Shorts #Breakfast</div><span class="m">♪ Trip Up North</span></div></button>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE -->
+<section class="view" id="view-google">
+  <div class="note">📍 Google Business Profile <span class="suggested">Suggested</span>: the first thing people see when they search “breakfast near me” in Brownsburg — photos, hours, menu, and reviews in one place.</div>
+  <div class="g">
+    <div class="g-cover"><img src="assets/img/stock-brunch-table.jpg" alt="Brunch table"></div>
+    <div class="g-head">
+      <h2>Toast &amp; Thyme Breakfast Cafe</h2>
+      <div><span class="stars">★★★★★</span> 5.0 · Breakfast restaurant</div>
+      <div class="g-actions"><span>🧭 Directions</span><span>📞 Call</span><span>🔗 Website</span><span>↗ Share</span></div>
+    </div>
+    <div class="g-tabs">
+      <button type="button" class="on" data-g="overview">Overview</button>
+      <button type="button" data-g="reviews">Reviews</button>
+      <button type="button" data-g="updates">Updates</button>
+    </div>
+    <div class="g-body">
+      <div class="pane on" id="g-overview">
+        <div class="g-photos"><img src="assets/img/real-frenchtoast.jpg" alt=""><img src="assets/img/real-omelette.jpg" alt=""><img src="assets/img/real-coffee.jpg" alt=""><img src="assets/img/real-drinks.jpg" alt=""></div>
+        <div class="g-cols" style="margin-top:16px">
+          <div><p>Family-run café in Brownsburg serving fresh, well-made breakfast and lunch, specialty coffee and tea, and craft beverages. Local products used and about 95% of syrups made in house.</p>
+            <p>🌱 Vegetarian &amp; gluten-free options · 🐶 Dogs allowed · ☀️ Outdoor seating · 🚗 Validated parking</p></div>
+          <div class="ginfo">
+            <div>📍 773 E Main St, Suite 4, Brownsburg, IN 46112</div>
+            <div>🕖 <b style="color:#188038">Open</b> · Tue–Sun 7 AM – 3 PM · Closed Mon</div>
+            <div>📞 (317) 603-1101</div>
+          </div>
+        </div>
+      </div>
+      <div class="pane" id="g-reviews">
+        <div class="greview"><b>Amanda G.</b> <span class="stars">★★★★★</span><p>“What a fun new brunch spot! They’re making almost everything on their menu from scratch… such a great community spot.”</p></div>
+        <div class="greview"><b>Hannah B.</b> <span class="stars">★★★★★</span><p>“My friends and I met up for coffee at this place and we all couldn’t stop talking about their coffee!”</p></div>
+        <div class="greview"><b>Local guest</b> <span class="stars">★★★★★</span><p>“The food and drinks were all fantastic! Fresh squeezed orange juice, Caramel Apple French toast, and the espresso drink. Absolutely will be back.”</p></div>
+      </div>
+      <div class="pane" id="g-updates">
+        <div class="gpost"><img src="assets/img/real-frenchtoast.jpg" alt=""><div><b>Seasonal favorite: Hey, Peach</b><p>Fresh peaches, raspberry coulis, and whipped cream on pancakes or challah french toast.</p></div></div>
+        <div class="gpost"><img src="assets/img/real-coffee.jpg" alt=""><div><b>Seasonal lattes are here</b><p>Ask about this week’s house-made syrup and cold foam flavors.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEXTDOOR -->
+<section class="view" id="view-nextdoor">
+  <div class="note">🏡 Nextdoor <span class="suggested">Suggested</span>: reach Brownsburg neighbors who ask “where should we go for brunch?” with friendly local posts and recommendations.</div>
+  <div class="nd">
+    <div class="nd-cover"><img src="assets/img/stock-brunch-table.jpg" alt="Bright brunch table" style="object-position:center 50%"></div>
+    <div class="nd-top"><img class="av" src="assets/img/logo.jpg" alt=""><div><h2>Toast &amp; Thyme Breakfast Cafe</h2><div>Breakfast &amp; brunch · Brownsburg, IN</div><span class="nd-badge">🏅 Neighborhood Favorite</span></div></div>
+    <div class="nd-post">
+      <b>Toast &amp; Thyme Breakfast Cafe</b> · Brownsburg
+      <p>Good morning, neighbors! ☀️ Weekend brunch plans? Come try our Hey, Peach pancakes and a seasonal latte with house-made syrup. We’re open Tuesday–Sunday, 7 AM – 3 PM at 773 E Main St, Suite 4.</p>
+      <img src="assets/img/real-frenchtoast.jpg" alt="Peach french toast">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (42)</button><span>💬 Reply (11)</span></div>
+      <div class="nd-comment"><b>Sarah M. · 0.8 mi</b><br>The jasmine apricot latte is amazing, and the home fries are the best in town! 😋</div>
+      <div class="nd-comment"><b>Mike R. · 1.4 mi</b><br>Took the kids Saturday — they loved the Mickey pancake. Great local spot!</div>
+    </div>
+    <div class="nd-post">
+      <b>Toast &amp; Thyme Breakfast Cafe</b> · Brownsburg
+      <p>Planning an office breakfast or a shower brunch? We’d love to help with shareable platters, sweet stacks, and coffee for your group. Send us a message! 🥐☕</p>
+      <img src="assets/img/stock-brunch-table.jpg" alt="Brunch spread">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (27)</button><span>💬 Reply (5)</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+  // platform tabs
+  const platBtns=[...document.querySelectorAll('.plats button')];
+  function stopAllMedia(){ document.querySelectorAll('video').forEach(v=>v.pause()); }
+  function showView(name){
+    platBtns.forEach(b=>b.setAttribute('aria-selected', b.dataset.view===name));
+    document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on', v.id==='view-'+name));
+    stopAllMedia();
+    if(name==='tiktok'){ tt.play().catch(()=>{}); setPlayLabel(tt, ttPlay); }
+    if(name==='youtube'){ yt.play().catch(()=>{}); setPlayLabel(yt, ytPlay); }
+  }
+  platBtns.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+
+  // facebook
+  document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('[data-fb]').forEach(x=>x.classList.toggle('on',x===b));
+    ['posts','photos','about'].forEach(k=>document.getElementById('fb-'+k).classList.toggle('on',k===b.dataset.fb));
+  }));
+  const fbLike=document.getElementById('fb-like');
+  fbLike.addEventListener('click',()=>{const on=fbLike.classList.toggle('on');fbLike.textContent=on?'👍 Liked':'👍 Like';fbLike.style.background=on?'#e7f3ff':'';fbLike.style.color=on?'#1877f2':'';});
+  document.querySelectorAll('.likebtn').forEach(b=>b.addEventListener('click',()=>{const on=b.classList.toggle('liked');b.textContent=on?'👍 Liked':'👍 Like';}));
+
+  // instagram stories
+  const stories=[
+    {img:'assets/img/real-frenchtoast.jpg', title:'Specials', script:'Hey, Peach!', head:'Seasonal favorite', text:'Fresh peaches, raspberry coulis & whipped cream.'},
+    {img:'assets/img/real-coffee.jpg', title:'Coffee', script:'House-made syrups', head:'Seasonal lattes', text:'Honey, citrus, even beet — ask your barista what’s new.'},
+    {img:'assets/img/stock-avocado-toast.jpg', title:'Toasts', script:'Avocado toast', head:'Sunny · Dill Weed · Green Thumb', text:'On sourdough with a side of herbed oil.'},
+    {img:'assets/img/real-omelette.jpg', title:'Brunch', script:'Omelettes', head:'Build your own', text:'Pick four favorites, served with toast & home fries.'},
+    {img:'assets/img/real-drinks.jpg', title:'Catering', script:'Gather around', head:'Catering & group mornings', text:'Shareables, sweet stacks & coffee for your event.'}
+  ];
+  const sv=document.getElementById('story-view');
+  let storyIdx=0;
+  function renderStory(){
+    const s=stories[storyIdx];
+    document.getElementById('story-img').src=s.img;
+    document.getElementById('story-title').textContent='toastandthyme_cafe · '+s.title;
+    document.getElementById('story-script').textContent=s.script;
+    document.getElementById('story-head').textContent=s.head;
+    document.getElementById('story-text').textContent=s.text;
+    document.getElementById('story-prog').innerHTML=stories.map((_,i)=>'<i class="'+(i<=storyIdx?'on':'')+'"></i>').join('');
+  }
+  function openStory(i){ storyIdx=i; renderStory(); sv.classList.add('on'); document.body.style.overflow='hidden'; document.getElementById('story-close-top').focus(); }
+  function closeStory(){ sv.classList.remove('on'); document.body.style.overflow=''; }
+  document.querySelectorAll('[data-story]').forEach(b=>b.addEventListener('click',()=>openStory(Number(b.dataset.story))));
+  document.getElementById('story-close').addEventListener('click', closeStory);
+  document.getElementById('story-close-top').addEventListener('click', closeStory);
+  sv.addEventListener('click',(e)=>{ if(e.target===sv) closeStory(); });
+  document.addEventListener('keydown',(e)=>{ if(e.key==='Escape' && sv.classList.contains('on')) closeStory(); });
+  document.getElementById('story-next').addEventListener('click',()=>{ storyIdx=(storyIdx+1)%stories.length; renderStory(); });
+  document.getElementById('story-prev').addEventListener('click',()=>{ storyIdx=(storyIdx+stories.length-1)%stories.length; renderStory(); });
+  const igf=document.getElementById('ig-follow');
+  igf.addEventListener('click',()=>{ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  // TikTok
+  const tt=document.getElementById('tt-video');
+  const ttPlay=document.getElementById('tt-play');
+  const sound=document.getElementById('sound-btn');
+  const clips=[
+    {src:'assets/video/tiktok-1.mp4', poster:'assets/video/tiktok-1-poster.jpg', cap:'Hey, Peach french toast — fresh peaches, raspberry coulis & whipped cream 🍑 #BrownsburgIN #Brunch', music:'Energizing · upbeat feel-good pop', label:'Clip 1 of 3: Hey, Peach'},
+    {src:'assets/video/tiktok-2.mp4', poster:'assets/video/tiktok-2-poster.jpg', cap:'Coffee flight with house-made syrups ☕ Which one are you trying? #SpecialtyCoffee', music:'Groovin · funky jazz groove', label:'Clip 2 of 3: Coffee flight'},
+    {src:'assets/video/tiktok-3.mp4', poster:'assets/video/tiktok-3-poster.jpg', cap:'Omelettes, avocado toast & wraps — breakfast served all day 🥑🍳 #BreakfastAllDay', music:"Gotta Keep On Movin' · bright upbeat groove", label:'Clip 3 of 3: Brunch plates'}
+  ];
+  let clipIndex=0;
+  function setPlayLabel(v, btn){ btn.textContent = v.paused ? '▶ Play' : '❚❚ Pause'; }
+  function showClip(i){
+    clipIndex=(i+clips.length)%clips.length;
+    const c=clips[clipIndex];
+    const wasMuted=tt.muted;
+    tt.pause(); tt.src=c.src; tt.poster=c.poster; tt.muted=wasMuted; tt.load();
+    document.getElementById('tt-caption').textContent=c.cap;
+    document.getElementById('tt-music').textContent=c.music;
+    document.getElementById('clip-label').textContent=c.label+' · distinct track: '+c.music;
+    document.getElementById('sound-title').textContent='♪ '+c.music;
+    document.querySelectorAll('[data-clip]').forEach(b=>b.classList.toggle('on', Number(b.dataset.clip)===clipIndex));
+    tt.play().then(()=>setPlayLabel(tt,ttPlay)).catch(()=>setPlayLabel(tt,ttPlay));
+  }
+  document.getElementById('tt-next').addEventListener('click',()=>showClip(clipIndex+1));
+  document.getElementById('tt-prev').addEventListener('click',()=>showClip(clipIndex-1));
+  document.querySelectorAll('[data-clip]').forEach(b=>b.addEventListener('click',()=>showClip(Number(b.dataset.clip))));
+  ttPlay.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  tt.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  function setSoundBtn(btn, v){ btn.textContent = v.muted ? '🔇 Sound OFF' : '🔊 Sound ON'; btn.classList.toggle('on', !v.muted); }
+  sound.addEventListener('click',()=>{ tt.muted=!tt.muted; setSoundBtn(sound, tt); if(!tt.muted) tt.play().catch(()=>{}); });
+  showClip(0); tt.pause();
+
+  // YouTube
+  const yt=document.getElementById('yt-video');
+  const ytPlay=document.getElementById('yt-play');
+  const ytSound=document.getElementById('yt-sound');
+  const shorts=[
+    {src:'assets/video/shorts-1.mp4', poster:'assets/video/shorts-1-poster.jpg', label:'Short: Sweet stacks & french toast', music:'♪ Funky Energy Loop · upbeat funk'},
+    {src:'assets/video/shorts-2.mp4', poster:'assets/video/shorts-2-poster.jpg', label:'Short: Latte art mornings', music:'♪ Downtown Boogie · bouncy boogie'},
+    {src:'assets/video/shorts-3.mp4', poster:'assets/video/shorts-3-poster.jpg', label:'Short: Fresh bowls & waffles', music:'♪ Trip Up North · driving upbeat rock'}
+  ];
+  document.querySelectorAll('.short').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const s=shorts[Number(btn.dataset.yt)];
+      const wasMuted=yt.muted;
+      yt.pause(); yt.src=s.src; yt.poster=s.poster; yt.muted=wasMuted; yt.load();
+      document.getElementById('yt-label').textContent=s.label;
+      document.getElementById('yt-music').textContent=s.music;
+      document.querySelectorAll('.short').forEach(x=>x.classList.toggle('on',x===btn));
+      yt.play().then(()=>setPlayLabel(yt,ytPlay)).catch(()=>setPlayLabel(yt,ytPlay));
+    });
+  });
+  document.getElementById('yt-music').textContent=shorts[0].music;
+  ytPlay.addEventListener('click',()=>{ if(yt.paused) yt.play().catch(()=>{}); else yt.pause(); setTimeout(()=>setPlayLabel(yt,ytPlay),50); });
+  ytSound.addEventListener('click',()=>{ yt.muted=!yt.muted; setSoundBtn(ytSound, yt); if(!yt.muted) yt.play().catch(()=>{}); });
+
+  // Google
+  document.querySelectorAll('[data-g]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on', b===btn));
+      ['overview','reviews','updates'].forEach(k=>document.getElementById('g-'+k).classList.toggle('on', k===btn.dataset.g));
+    });
+  });
+
+  // Nextdoor thanks
+  document.querySelectorAll('.nd-like').forEach(b=>b.addEventListener('click',()=>{ b.textContent = b.textContent.includes('✓') ? b.textContent.replace('✓ ','') : '✓ '+b.textContent; }));
+</script>
+</body>
+</html>

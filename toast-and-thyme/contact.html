@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit &amp; Hours | Toast &amp; Thyme Breakfast Cafe</title>
+<meta name="description" content="Address, hours, directions, and contact for Toast &amp; Thyme Breakfast Cafe, 773 E Main St, Brownsburg, IN.">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Nunito+Sans:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>☀️ Open Tuesday–Sunday · 7:00 AM – 3:00 PM <span class="dot">•</span> Closed Mondays</span>
+  <span>📍 773 E Main St, Suite 4, Brownsburg, IN <span class="dot">•</span> <a href="tel:+13176031101">📞 (317) 603-1101</a></span>
+</div></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="Toast &amp; Thyme Breakfast Cafe logo"><span><span class="name">Toast &amp; Thyme</span><span class="sub">Breakfast Cafe · Brownsburg</span></span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Menu</a></li>
+    <li><a href="gallery.html">Gallery &amp; Catering</a></li>
+    <li><a href="contact.html" class="active" aria-current="page">Visit &amp; Hours</a></li>
+    <li><a class="cta" href="contact.html#catering">Plan a Gathering</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section class="page-hero">
+  <img class="bg" src="assets/img/stock-latte-art.jpg" alt="Latte with heart-shaped art" style="object-position:center 55%">
+  <div class="wrap"><span class="eyebrow">Visit &amp; hours</span><h1>Come say good morning</h1><p>Find us on East Main Street in Brownsburg, Tuesday through Sunday from 7 AM to 3 PM.</p></div>
+</section>
+
+<section>
+  <div class="wrap visit-grid">
+    <div>
+      <div class="visit-card">
+        <h2>Hours</h2>
+        <table class="hours-table" id="hours">
+          <tr data-day="0"><td>Sunday</td><td>7:00 AM – 3:00 PM</td></tr>
+          <tr data-day="1" class="closed"><td>Monday</td><td>Closed</td></tr>
+          <tr data-day="2"><td>Tuesday</td><td>7:00 AM – 3:00 PM</td></tr>
+          <tr data-day="3"><td>Wednesday</td><td>7:00 AM – 3:00 PM</td></tr>
+          <tr data-day="4"><td>Thursday</td><td>7:00 AM – 3:00 PM</td></tr>
+          <tr data-day="5"><td>Friday</td><td>7:00 AM – 3:00 PM</td></tr>
+          <tr data-day="6"><td>Saturday</td><td>7:00 AM – 3:00 PM</td></tr>
+        </table>
+        <div class="detail"><div class="ico">📍</div><div><b>Address</b><a href="https://www.google.com/maps/search/?api=1&amp;query=Toast+%26+Thyme+Breakfast+Cafe+773+E+Main+St+Brownsburg+IN">773 E Main St, Suite 4, Brownsburg, IN 46112</a></div></div>
+        <div class="detail"><div class="ico">📞</div><div><b>Phone</b><a href="tel:+13176031101">(317) 603-1101</a></div></div>
+        <div class="detail"><div class="ico">✉️</div><div><b>Email</b><a href="mailto:toast.and.thyme1@gmail.com">toast.and.thyme1@gmail.com</a></div></div>
+        <div class="detail"><div class="ico">🚗</div><div><b>Parking &amp; directions</b><span>On E Main St (US 136) in Brownsburg, with validated parking in the plaza lot. Outdoor seating available, and dogs are welcome.</span></div></div>
+        <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=Toast+%26+Thyme+Breakfast+Cafe+773+E+Main+St+Brownsburg+IN+46112">Get Directions →</a>
+      </div>
+      <div class="map-box">
+        <iframe title="Map to Toast &amp; Thyme Breakfast Cafe" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Toast%20%26%20Thyme%20Breakfast%20Cafe%2C%20773%20E%20Main%20St%2C%20Brownsburg%2C%20IN%2046112&amp;output=embed"></iframe>
+      </div>
+    </div>
+    <div class="visit-card" id="catering">
+      <span class="eyebrow">Say hello</span>
+      <h2 style="margin-top:14px">Contact &amp; catering inquiries</h2>
+      <p style="color:var(--muted)">Questions, feedback, catering, or a group morning — send a note and we’ll be in touch shortly.</p>
+      <form class="form" id="contact-form" novalidate>
+        <div class="row">
+          <label>Name<input name="name" type="text" autocomplete="name" required placeholder="Your name"></label>
+          <label>Email<input name="email" type="email" autocomplete="email" required placeholder="you@example.com"></label>
+        </div>
+        <div class="row">
+          <label>Phone<input name="phone" type="tel" autocomplete="tel" placeholder="(317) 555-0123"></label>
+          <label>I’m reaching out about
+            <select name="topic"><option>General question</option><option>Catering</option><option>Private morning event / group</option><option>Feedback</option></select>
+          </label>
+        </div>
+        <div class="row">
+          <label>Preferred date<input name="date" type="date"></label>
+          <label>Group size<input name="size" type="number" min="1" placeholder="e.g. 12"></label>
+        </div>
+        <label>Message<textarea name="message" rows="5" placeholder="Tell us a little about what you have in mind…"></textarea></label>
+        <button class="btn btn-primary" type="submit" style="justify-self:start">Send Message</button>
+        <div class="form-ok" id="form-ok" role="status">Thank you! This demo form doesn’t send yet — once live, your note goes straight to toast.and.thyme1@gmail.com. You can also call (317) 603-1101.</div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<script>
+  const today=new Date().getDay();
+  const row=document.querySelector('#hours tr[data-day="'+today+'"]');
+  if(row) row.classList.add('today');
+  const f=document.getElementById('contact-form');
+  f.addEventListener('submit',(e)=>{e.preventDefault();document.getElementById('form-ok').classList.add('on');});
+</script>
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="brand" href="index.html"><img src="assets/img/logo.jpg" alt="Toast &amp; Thyme logo"><span><span class="name">Toast &amp; Thyme</span><span class="sub">Breakfast Cafe</span></span></a>
+      <p>A family-run neighborhood café in Brownsburg serving elevated breakfast, lunch, and specialty coffee with house-made syrups.</p>
+      <div class="social-row"><a href="https://www.facebook.com/profile.php?id=100070794204034" aria-label="Facebook">f</a><a href="https://www.instagram.com/toastandthyme_cafe" aria-label="Instagram">◎</a></div>
+    </div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Breakfast &amp; Lunch Menu</a><a href="gallery.html">Gallery &amp; Catering</a><a href="contact.html">Visit &amp; Hours</a></div>
+    <div><h4>Visit</h4><a href="https://www.google.com/maps/search/?api=1&amp;query=Toast+%26+Thyme+Breakfast+Cafe+773+E+Main+St+Brownsburg+IN">773 E Main St, Suite 4<br>Brownsburg, IN 46112</a><a href="tel:+13176031101">(317) 603-1101</a><a href="mailto:toast.and.thyme1@gmail.com">toast.and.thyme1@gmail.com</a></div>
+    <div><h4>Hours</h4><span>Tuesday – Sunday<br>7:00 AM – 3:00 PM</span><br><span>Monday: Closed</span></div>
+  </div>
+  <div class="foot-bottom">© 2026 Toast &amp; Thyme Breakfast Cafe · Brownsburg, Indiana · Demo concept by ClimbPilot</div>
+</footer>
+<script>
+  const t=document.querySelector('.nav-toggle'), l=document.getElementById('nav-links');
+  t.addEventListener('click',()=>{const o=l.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+</script>
+</body>
+</html>

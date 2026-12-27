@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClimbPilot — Local Web &amp; Social Demos</title>
+  <style>
+    :root { --ink: #0f172a; --muted: #475569; --line: #e2e8f0; --brand: #2563eb; --brand2: #7c3aed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f8fafc; color: var(--ink); }
+    header { background: linear-gradient(120deg, #1d4ed8, #7c3aed 55%, #db2777); color: #fff; padding: 48px 20px 40px; }
+    header .wrap, main { max-width: 980px; margin: 0 auto; }
+    .brand { font-weight: 800; letter-spacing: 0.04em; font-size: 14px; text-transform: uppercase; opacity: 0.9; }
+    h1 { margin: 10px 0 8px; font-size: 34px; line-height: 1.15; }
+    header p { margin: 0; max-width: 560px; font-size: 17px; opacity: 0.95; }
+    main { padding: 32px 20px 56px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 22px; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+    .card h2 { margin: 0 0 4px; font-size: 20px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 0 0 16px; }
+    .links { display: flex; flex-direction: column; gap: 10px; }
+    a.btn { display: block; text-decoration: none; text-align: center; padding: 11px 14px; border-radius: 10px; font-weight: 650; font-size: 15px; }
+    a.primary { background: var(--brand); color: #fff; }
+    a.secondary { background: #eef2ff; color: #312e81; }
+    a.btn:hover { filter: brightness(0.96); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; padding: 0 20px 36px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <div class="brand">ClimbPilot</div>
+      <h1>Local Web &amp; Social Demos</h1>
+      <p>Sample websites and social media mockups for local businesses.</p>
+    </div>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card">
+        <h2>Court House Grounds</h2>
+        <p class="meta">Danville, IN · Coffee, bistro &amp; high tea</p>
+        <div class="links">
+          <a class="btn primary" href="court-house-grounds/">Website</a>
+          <a class="btn secondary" href="court-house-grounds/social-pitch.html">Social mockups</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Flowered Occasions</h2>
+        <p class="meta">Plainfield, IN · Floral design, weddings &amp; events</p>
+        <div class="links">
+          <a class="btn primary" href="flowered-occasions/">Website</a>
+          <a class="btn secondary" href="flowered-occasions/social-pitch.html">Social mockups</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>The Side Door Pub &amp; Stage</h2>
+        <p class="meta">Plainfield, IN · Pub, live music &amp; events</p>
+        <div class="links">
+          <a class="btn primary" href="side-door-pub/">Website</a>
+          <a class="btn secondary" href="side-door-pub/social-pitch.html">Social mockups</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Frigid Frog &amp; More</h2>
+        <p class="meta">Plainfield, IN · Shaved ice, ice cream &amp; events</p>
+        <div class="links">
+          <a class="btn primary" href="frigid-frog/">Website</a>
+          <a class="btn secondary" href="frigid-frog/social-pitch.html">Social mockups</a>
+        </div>
+      </div>
+      <div class="card">
+        <h2>Jim's Custom Trim Shop</h2>
+        <p class="meta">Martinsville, IN · Auto, marine &amp; motorcycle upholstery</p>
+        <div class="links">
+          <a class="btn primary" href="jims-custom-trim/">Website</a>
+          <a class="btn secondary" href="jims-custom-trim/social-pitch.html">Social mockups</a>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer>ClimbPilot</footer>
+</body>
+</html>

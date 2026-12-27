@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About & Quote | Jim's Custom Trim Shop</title>
+<meta name="description" content="Visit Jim's Custom Trim Shop at 289 E Morgan St, Martinsville, IN, or request a quote.">
+<link rel="icon" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="demo-bar"><span>Demo preview prepared for Jim's Custom Trim Shop &middot; concept design, not the shop's live website</span><nav class="demo-switch" aria-label="Switch between demo website and social mockups"><a href="./" aria-current="page">Demo Website</a><a href="social-pitch.html">Social Media Mockups</a></nav></div>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="Jim's Custom Trim Shop home"><img src="logo.png" alt="Jim's Custom Trim Shop logo" width="335" height="171"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="quote.html" class="active" aria-current="page">About &amp; Quote</a>
+      <a class="btn-social" href="social-pitch.html">Social Media Mockups</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">About &amp; Quote</div>
+      <h1>Visit the Martinsville shop</h1>
+      <p>Jim's Custom Trim Shop Inc is at 289 E Morgan St, near E Morgan St and N Wayne St. Call ahead or send a quote request.</p>
+    </div>
+  </section>
+  <section style="padding-top:8px">
+    <div class="wrap about-grid">
+      <div>
+        <h2>Shop details</h2>
+        <div class="info">
+          <div class="row"><div><small>Address</small><b>289 E Morgan St<br>Martinsville, IN 46151</b><div style="color:#b7b1a8">Near E Morgan St &amp; N Wayne St</div></div></div>
+          <div class="row"><div><small>Phone</small><b><a href="tel:+17653427085">(765) 342-7085</a></b></div></div>
+          <div class="row"><div><small>Hours</small><div class="hours"><span>Monday &ndash; Friday</span><span>9:00 AM &ndash; 5:00 PM</span><span>Saturday &ndash; Sunday</span><span>Closed</span></div></div></div>
+        </div>
+        <div class="map" role="img" aria-label="Simple location graphic for 289 E Morgan St, near E Morgan St and N Wayne St, Martinsville">
+          <div class="road"></div><div class="road2"></div>
+          <div class="st">E Morgan St</div>
+          <div class="st2">N Wayne St</div>
+          <div class="pin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s-7-6.5-7-12a7 7 0 0 1 14 0c0 5.5-7 12-7 12z"/><circle cx="12" cy="10" r="2.6" fill="#fff"/></svg></div>
+        </div>
+        <p class="map-cap">Jim's Custom Trim Shop &middot; 289 E Morgan St, near E Morgan St &amp; N Wayne St</p>
+      </div>
+      <form class="quote" id="quoteForm" novalidate>
+        <h2>Request a quote</h2>
+        <p class="form-note">Demo form for the preview. It does not send anything.</p>
+        <div class="frow">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" autocomplete="name" placeholder="Your name"></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" autocomplete="tel" placeholder="(765) 555-0123"></div>
+        </div>
+        <div class="frow">
+          <div class="field"><label for="type">Vehicle or item type</label>
+            <select id="type" name="type">
+              <option value="auto">Car or truck</option>
+              <option value="boat">Boat</option>
+              <option value="moto">Motorcycle</option>
+              <option value="home">Home / furniture piece</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+          <div class="field"><label for="service">Service needed</label>
+            <select id="service" name="service">
+              <option value="auto">Auto upholstery &amp; repairs</option>
+              <option value="seats">Custom seat restyle</option>
+              <option value="headliner">Headliner replacement</option>
+              <option value="boat">Boat &amp; marine upholstery</option>
+              <option value="moto">Motorcycle seat</option>
+              <option value="home">Home / custom upholstery</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label for="item">Vehicle, boat or item</label><input id="item" name="item" placeholder="e.g. late-'70s truck bench seat"></div>
+        <div class="field"><label for="msg">Notes</label><textarea id="msg" name="msg" placeholder="Describe the work, materials or colors you have in mind."></textarea></div>
+        <button class="btn btn-red" type="submit" style="width:100%">Send Quote Request</button>
+        <div class="ok" id="ok">Thanks. This is a demo preview, so nothing was sent. On the live site, this request would go to the shop.</div>
+      </form>
+    </div>
+  </section>
+</main>
+<script>
+  const params = new URLSearchParams(location.search);
+  const svc = params.get('service');
+  if (svc) {
+    const sel = document.getElementById('service');
+    if ([...sel.options].some(o => o.value === svc)) sel.value = svc;
+    const type = document.getElementById('type');
+    if (svc === 'boat') type.value = 'boat';
+    if (svc === 'moto') type.value = 'moto';
+    if (svc === 'home') type.value = 'home';
+  }
+  document.getElementById('quoteForm').addEventListener('submit', e => {
+    e.preventDefault();
+    document.getElementById('ok').style.display = 'block';
+  });
+</script>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div class="foot-brand"><img src="logo.png" alt="Jim's Custom Trim Shop logo" width="335" height="171"><div>Jim's Custom Trim Shop Inc<br>289 E Morgan St, Martinsville, IN 46151 &middot; <a href="tel:+17653427085">(765) 342-7085</a><br>Mon&ndash;Fri 9:00 AM&ndash;5:00 PM &middot; Closed Sat&ndash;Sun</div></div>
+    <div>Demo preview prepared by Justin Posey, Plainfield &middot; photos are concept visuals &middot; <a href="social-pitch.html">Social Media Mockups &rarr;</a></div>
+  </div>
+</footer>
+<div class="brand-stripe" aria-hidden="true"></div>
+<script>
+  const mb = document.querySelector('.menu-btn');
+  const nav = document.getElementById('mainNav');
+  if (mb) mb.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    mb.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Work & Gallery | Jim's Custom Trim Shop</title>
+<meta name="description" content="Concept gallery of auto, marine, motorcycle and headliner upholstery for Jim's Custom Trim Shop.">
+<link rel="icon" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="demo-bar"><span>Demo preview prepared for Jim's Custom Trim Shop &middot; concept design, not the shop's live website</span><nav class="demo-switch" aria-label="Switch between demo website and social mockups"><a href="./" aria-current="page">Demo Website</a><a href="social-pitch.html">Social Media Mockups</a></nav></div>
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="index.html" aria-label="Jim's Custom Trim Shop home"><img src="logo.png" alt="Jim's Custom Trim Shop logo" width="335" height="171"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="gallery.html" class="active" aria-current="page">Gallery</a>
+      <a href="quote.html">About &amp; Quote</a>
+      <a class="btn-social" href="social-pitch.html">Social Media Mockups</a>
+    </nav>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">Work &amp; Gallery</div>
+      <h1>Builds worth a closer look</h1>
+      <p>Filter by category and click any image to open it full size. These are concept visuals for the demo, not photographs of Jim's own completed jobs.</p>
+    </div>
+  </section>
+  <section style="padding-top:8px">
+    <div class="wrap">
+      <div class="filters" role="group" aria-label="Gallery filters">
+        <button class="tab" data-filter="all" aria-pressed="true">All</button>
+        <button class="tab" data-filter="auto" aria-pressed="false">Auto &amp; Seats</button>
+        <button class="tab" data-filter="marine" aria-pressed="false">Marine</button>
+        <button class="tab" data-filter="moto" aria-pressed="false">Motorcycle</button>
+        <button class="tab" data-filter="head" aria-pressed="false">Headliners</button>
+      </div>
+      <div class="gallery" id="gallery">
+        <button class="gitem" data-cat="auto" data-full="hero-truck-seat.jpg" data-title="Custom bench seat restyle" data-note="Concept visual · Auto &amp; Seats">
+          <img src="hero-truck-seat.jpg" alt="Concept visual of a diamond-stitched bench seat with cup holders">
+          <span class="cap">Custom bench seat restyle<small>Auto &amp; Seats · Concept visual</small></span>
+        </button>
+        <button class="gitem" data-cat="auto" data-full="craft-sewing.jpg" data-title="Hand-guided stitching" data-note="Concept visual · Auto &amp; Seats">
+          <img src="craft-sewing.jpg" alt="Concept visual of leather being stitched">
+          <span class="cap">Hand-guided stitching<small>Auto &amp; Seats · Concept visual</small></span>
+        </button>
+        <button class="gitem" data-cat="marine" data-full="boat-cushions.jpg" data-title="Marine cushions with navy piping" data-note="Concept visual · Marine">
+          <img src="boat-cushions.jpg" alt="Concept visual of stacked boat cushions">
+          <span class="cap">Boat cushions<small>Marine · Concept visual</small></span>
+        </button>
+        <button class="gitem" data-cat="moto" data-full="moto-seat.jpg" data-title="Diamond-stitched motorcycle seat" data-note="Concept visual · Motorcycle">
+          <img src="moto-seat.jpg" alt="Concept visual of a black diamond-stitched motorcycle seat">
+          <span class="cap">Motorcycle seat<small>Motorcycle · Concept visual</small></span>
+        </button>
+        <button class="gitem" data-cat="head" data-full="headliner.jpg" data-title="Clean headliner replacement" data-note="Concept visual · Headliners">
+          <img src="headliner.jpg" alt="Concept visual of a light gray headliner">
+          <span class="cap">Headliner replacement<small>Headliners · Concept visual</small></span>
+        </button>
+      </div>
+      <p class="note">Demo concept photos will be swapped for Jim's own shop photos on launch.</p>
+    </div>
+  </section>
+</main>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+  <button class="x" type="button" aria-label="Close">&times;</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption><div><strong id="lbTitle"></strong><div id="lbNote" style="color:#b7b1a8;font-size:13px"></div></div><a class="btn btn-red" href="quote.html">Request a Quote</a></figcaption>
+  </figure>
+</div>
+<script>
+  const filters = [...document.querySelectorAll('.filters .tab')];
+  const items = [...document.querySelectorAll('.gitem')];
+  filters.forEach(btn => btn.addEventListener('click', () => {
+    filters.forEach(b => b.setAttribute('aria-pressed', b===btn ? 'true' : 'false'));
+    const f = btn.dataset.filter;
+    items.forEach(it => { it.style.display = (f==='all' || it.dataset.cat===f) ? '' : 'none'; });
+  }));
+  const lb = document.getElementById('lightbox');
+  const lbImg = document.getElementById('lbImg');
+  function openLb(it){
+    lbImg.src = it.dataset.full;
+    lbImg.alt = it.querySelector('img').alt;
+    document.getElementById('lbTitle').textContent = it.dataset.title;
+    document.getElementById('lbNote').textContent = it.dataset.note.replace(/&amp;/g,'&');
+    lb.hidden = false; lb.classList.add('open');
+  }
+  function closeLb(){ lb.classList.remove('open'); lb.hidden = true; }
+  items.forEach(it => it.addEventListener('click', () => openLb(it)));
+  lb.querySelector('.x').addEventListener('click', closeLb);
+  lb.addEventListener('click', e => { if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLb(); });
+</script>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div class="foot-brand"><img src="logo.png" alt="Jim's Custom Trim Shop logo" width="335" height="171"><div>Jim's Custom Trim Shop Inc<br>289 E Morgan St, Martinsville, IN 46151 &middot; <a href="tel:+17653427085">(765) 342-7085</a><br>Mon&ndash;Fri 9:00 AM&ndash;5:00 PM &middot; Closed Sat&ndash;Sun</div></div>
+    <div>Demo preview prepared by Justin Posey, Plainfield &middot; photos are concept visuals &middot; <a href="social-pitch.html">Social Media Mockups &rarr;</a></div>
+  </div>
+</footer>
+<div class="brand-stripe" aria-hidden="true"></div>
+<script>
+  const mb = document.querySelector('.menu-btn');
+  const nav = document.getElementById('mainNav');
+  if (mb) mb.addEventListener('click', () => {
+    const open = nav.classList.toggle('open');
+    mb.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+</script>
+</body>
+</html>

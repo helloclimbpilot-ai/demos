@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Mockups | Court House Grounds, Danville, IN</title>
+<meta name="description" content="Clickable social media mockups for Court House Grounds in Danville, Indiana: Facebook, Instagram, TikTok, Google, Nextdoor and Pinterest.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1f3a3d;--green-d:#14292b;--awning:#4c9f9e;--brick:#9c5446;--cream:#f8f3ea;--line:#e3d9c8;--muted:#5d6a68;--chg-y:#e3e8b4;--chg-b:#9ccbe6;--chg-g:#79bda6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;background:#ece5d8;color:#23302f;font-size:16px;line-height:1.5;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{font-family:"Libre Baskerville",Georgia,serif;margin:0 0 8px;line-height:1.25}
+.demo-bar{background:var(--green-d);color:#e9efe9;text-align:center;font-size:13.5px;padding:7px 14px}
+.demo-bar b{color:#fff}
+header.top{position:static;background:#fffdf9;border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top .logo{width:52px;border-radius:8px}
+.top .title{font-family:"Libre Baskerville",Georgia,serif;font-weight:700;font-size:20px;color:var(--green-d);flex:1;min-width:200px}
+.top .title small{display:block;font-family:"Source Sans 3",sans-serif;font-weight:600;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.back{text-decoration:none;background:var(--green);color:#fff;font-weight:700;border-radius:999px;padding:10px 18px}
+.plats{max-width:1180px;margin:0 auto;padding:0 20px 12px;display:flex;gap:8px;flex-wrap:wrap}
+.plat{border:2px solid var(--green);background:#fff;color:var(--green);border-radius:14px;padding:8px 14px;font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.plat .badge{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brick);margin-top:2px}
+.plat[aria-selected="true"]{background:var(--green);color:#fff}
+.plat[aria-selected="true"] .badge{color:var(--chg-y)}
+.stripe{height:8px;background:linear-gradient(90deg,var(--chg-y) 0 33.33%,var(--chg-b) 33.33% 66.66%,var(--chg-g) 66.66%)}
+.intro{max-width:1180px;margin:0 auto;padding:18px 20px 0;color:#3b4947}
+.intro p{margin:0}
+main.stage{max-width:1180px;margin:0 auto;padding:18px 20px 50px}
+.view{display:none}
+.view.on{display:block}
+.note{background:#fffdf9;border:1px solid var(--line);border-left:5px solid var(--awning);border-radius:12px;padding:12px 16px;margin:0 0 16px;color:#3b4947;font-size:15px}
+.note b{color:var(--green-d)}
+
+/* shared mock card */
+.mock{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(20,41,43,.12);overflow:hidden}
+.cap{display:block;padding:8px 14px;font-size:12.5px;font-weight:600;color:var(--muted);background:#faf7f1;border-top:1px solid #eee6d8}
+.avatar-img{object-fit:cover;background:#2a3a3a}
+
+/* FACEBOOK */
+.fb{max-width:980px;margin:0 auto;background:#f0f2f5;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:Helvetica,Arial,sans-serif}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;font-family:Arial}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 16px;color:#65676b;flex:1;max-width:260px}
+.fb .cover img{width:100%;height:330px;object-fit:cover;object-position:50% 55%}
+.fb .cover-copy{background:#fff;padding:12px 20px;border-bottom:1px solid #eee}
+.fb .cover-copy b{display:block;font-family:"Libre Baskerville",Georgia,serif;font-size:24px;color:var(--green-d)}
+.fb .cover-copy span{color:#65676b}
+.fb-id{background:#fff;display:flex;align-items:center;gap:16px;padding:0 20px 14px;flex-wrap:wrap}
+.fb-id .avatar{width:150px;height:150px;border-radius:50%;border:4px solid #fff;margin-top:-60px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.fb-id h1{font-family:Helvetica,Arial,sans-serif;font-size:30px;margin:6px 0 2px}
+.fb-id .meta{color:#65676b;font-size:14.5px}
+.fb-actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.fb-btn{border:0;border-radius:8px;padding:9px 14px;font-weight:700;font-size:15px;text-decoration:none;display:inline-block}
+.fb-btn.blue{background:#1877f2;color:#fff}
+.fb-btn.gray{background:#e4e6eb;color:#050505}
+.fb-tabs{background:#fff;display:flex;gap:4px;padding:0 20px;border-top:1px solid #dddfe2;overflow-x:auto}
+.fb-tabs span{padding:14px 12px;font-weight:600;color:#65676b;white-space:nowrap}
+.fb-tabs span.on{color:#1877f2;border-bottom:3px solid #1877f2}
+.fb-body{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:16px;padding:16px}
+.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.1);margin-bottom:16px}
+.card h2{font-family:Helvetica,Arial,sans-serif;font-size:20px}
+.card p{margin:6px 0}
+.intro-card a{color:#1877f2}
+.photos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.photos-grid figure{margin:0}
+.photos-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.photos-grid figcaption{font-size:11px;color:#65676b;padding:3px 2px}
+.composer{display:flex;gap:10px;align-items:center}
+.composer img{width:40px;height:40px;border-radius:50%}
+.composer div{flex:1;background:#f0f2f5;border-radius:999px;padding:10px 16px;color:#65676b}
+.post-h{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.post-h img{width:42px;height:42px;border-radius:50%}
+.post-h b{display:block}
+.post-h small{color:#65676b}
+.post p{margin:0 0 10px}
+.post figure{margin:0 -16px}
+.post figure img{width:100%;max-height:460px;object-fit:cover}
+.post-stats{display:flex;justify-content:space-between;color:#65676b;font-size:14px;padding:10px 0;border-bottom:1px solid #dddfe2}
+.post-act{display:flex;justify-content:space-around;padding-top:6px}
+.post-act button{border:0;background:none;color:#65676b;font-weight:700;font-size:15px;padding:8px 12px;border-radius:6px}
+.post-act button:hover{background:#f0f2f5}
+.post-act button.on{color:#1877f2}
+.comments{margin-top:8px}
+.comment{display:flex;gap:8px;margin-top:8px}
+.comment .bub{background:#f0f2f5;border-radius:16px;padding:8px 12px;font-size:14.5px}
+.comment .bub b{display:block;font-size:13.5px}
+
+/* INSTAGRAM */
+.ig{max-width:940px;margin:0 auto;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.12);overflow:hidden;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig-topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid #dbdbdb;font-weight:700;font-size:20px}
+.ig-head{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:26px 30px}
+.ig-av{width:150px;height:150px;border-radius:50%;padding:4px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.ig-av img{width:100%;height:100%;border-radius:50%;border:3px solid #fff}
+.ig-user{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.ig-user h1{font-family:inherit;font-weight:400;font-size:22px;margin:0}
+.ig-user button,.ig-user a{border:0;border-radius:8px;padding:7px 16px;font-weight:700;background:#0095f6;color:#fff;text-decoration:none;font-size:14px}
+.ig-user .gray{background:#efefef;color:#000}
+.ig-stats{display:flex;gap:28px;margin-bottom:12px;flex-wrap:wrap}
+.ig-bio b{display:block}
+.ig-bio p{margin:2px 0}
+.hls{display:flex;gap:22px;padding:6px 30px 22px;overflow-x:auto}
+.hl{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;flex:none}
+.hl .ring{width:78px;height:78px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.hl .ring img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;object-fit:cover}
+.ig-tabs{display:flex;justify-content:center;gap:50px;border-top:1px solid #dbdbdb}
+.ig-tabs span{padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.08em;color:#8e8e8e}
+.ig-tabs span.on{color:#000;border-top:1px solid #000}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 0 4px}
+.ig-grid button{border:0;padding:0;background:#fafafa;position:static;text-align:left}
+.ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.ig-grid .lbl{display:block;font-size:12px;color:#555;padding:5px 8px;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.story{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.story.open{display:flex}
+.story-frame{width:min(380px,92vw);display:flex;flex-direction:column;gap:8px}
+.story-bars{display:flex;gap:4px}
+.story-bars i{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden}
+.story-bars i.done{background:#fff}
+.story-head{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
+.story-head img{width:34px;height:34px;border-radius:50%}
+.story-head .close{margin-left:auto;border:0;background:none;color:#fff;font-size:28px;line-height:1}
+.story-media{border-radius:12px;overflow:hidden;background:#000}
+.story-media img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.story-media .cap{background:#111;color:#ddd;border:0}
+.story-nav{display:flex;gap:10px}
+.story-nav button{flex:1;border:0;border-radius:999px;padding:10px;font-weight:700;background:#fff;color:#111}
+.postm{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.postm.open{display:flex}
+.postm-in{background:#fff;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);width:min(900px,96vw);max-height:92vh}
+.postm-in .pm-img img{width:100%;height:100%;max-height:80vh;object-fit:cover}
+.postm-in .pm-img .cap{border-top:1px solid #eee}
+.postm-side{padding:18px;overflow:auto}
+.postm-side .close{float:right;border:0;background:none;font-size:26px;line-height:1}
+.pm-actions{display:flex;gap:14px;font-size:22px;margin-top:12px}
+.pm-actions button{border:0;background:none;font-size:22px}
+.pm-actions button.on{color:#ed4956}
+
+/* TIKTOK */
+.tiktok-stage{background:#0f0f10;border-radius:18px;padding:26px;color:#fff}
+.tt-wrap{display:flex;justify-content:center;gap:32px;align-items:flex-start;flex-wrap:wrap}
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:100%}
+.phone{height:min(660px,78vh);width:auto;aspect-ratio:9/16;max-width:100%;background:#000;border-radius:34px;border:9px solid #232326;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.phone video{width:100%;height:100%;object-fit:cover;background:#000}
+.phone-cap{font-size:12.5px;color:#bdbdbd;text-align:center}
+.tt-note{width:min(420px,100%);padding-top:6px}
+.tt-note h2{font-size:34px;color:#fff}
+.tt-note p{color:#d0d0d0}
+.tt-profile{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.tt-profile img{width:58px;height:58px;border-radius:50%;border:2px solid #fff}
+.tt-profile b{display:block;font-size:18px}
+.tt-profile small{color:#aaa}
+.tt-top{display:flex;gap:18px;font-weight:700;font-size:15px;margin:6px 0 10px}
+.tt-top span{opacity:.6}
+.tt-top span.on{opacity:1;border-bottom:2px solid #fff;padding-bottom:2px}
+.tt-side{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}
+.tt-side button{border:0;background:#1f1f22;color:#fff;border-radius:14px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:700;min-width:70px}
+.tt-side .ico{font-size:22px}
+.tt-side button.liked .ico{color:#fe2c55}
+.tt-cap{background:#1a1a1d;border-radius:12px;padding:12px 14px;margin:10px 0}
+.tt-cap b{display:block}
+.tt-cap p{margin:4px 0 0;font-size:14px;color:#e6e6e6}
+.tt-music{font-size:13.5px;color:#cfcfcf;margin-top:6px}
+.tt-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.soundbtn{border:0;border-radius:999px;background:#fe2c55;color:#fff;font-weight:800;padding:11px 18px;font-size:14px}
+.soundbtn.on{background:#fff;color:#111}
+.navbtn{border:1px solid #555;border-radius:999px;background:transparent;color:#fff;font-weight:700;padding:10px 16px}
+.clip-list{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.clip-list button{border:2px solid transparent;background:#1a1a1d;color:#fff;border-radius:12px;padding:6px;width:120px;text-align:left;font-size:12.5px}
+.clip-list button.on{border-color:#25f4ee}
+.clip-list img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;margin-bottom:6px}
+
+/* GOOGLE */
+.g{max-width:980px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:Roboto,Arial,sans-serif}
+.g-cover img{width:100%;height:280px;object-fit:cover}
+.g-body{padding:20px 24px 26px}
+.g h1{font-family:Roboto,Arial,sans-serif;font-size:28px;margin:0}
+.rating{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#5f6368}
+.rating b{color:#202124;font-size:18px}
+.stars{color:#fbbc04;letter-spacing:1px}
+.g-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.g-actions a,.g-actions button{border:1px solid #dadce0;border-radius:999px;padding:8px 16px;color:#1a73e8;font-weight:600;text-decoration:none;background:#fff;font-size:14.5px}
+.g-cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips span{background:#e8f0fe;color:#174ea6;border-radius:999px;padding:5px 10px;font-size:13px;font-weight:600}
+.g-info p{margin:6px 0}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.g-photos figure{margin:0}
+.g-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.g-photos figcaption{font-size:11.5px;color:#5f6368;padding-top:3px}
+.g-review{border-top:1px solid #eee;padding:12px 0}
+.g-update{background:#f8f9fa;border-radius:10px;padding:12px;margin-top:10px}
+.g-update img{width:100%;max-height:240px;object-fit:cover;border-radius:8px;margin-top:8px}
+
+/* NEXTDOOR */
+.nd{max-width:760px;margin:0 auto;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.nd-hero{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:16px}
+.nd-hero .cov img{width:100%;height:220px;object-fit:cover}
+.nd-top{display:flex;gap:14px;align-items:center;padding:14px 18px;flex-wrap:wrap}
+.nd-top img.av{width:84px;height:84px;border-radius:50%;margin-top:-50px;border:4px solid #fff;background:#fff}
+.nd-mark{background:#8ed500;color:#fff;font-weight:800;border-radius:8px;padding:4px 8px;font-size:13px}
+.nd-post{background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:14px}
+.nd-post .who{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.nd-post .who img{width:42px;height:42px;border-radius:50%}
+.nd-post .who small{display:block;color:#6b6b6b}
+.nd-post figure{margin:10px 0 0}
+.nd-post figure img{width:100%;max-height:380px;object-fit:cover;border-radius:8px}
+.nd-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.nd-actions button{border:0;background:#f1f1ee;border-radius:999px;padding:8px 12px;font-weight:700}
+.nd-actions button.on{background:#e5f6c8;color:#245c00}
+.rec{display:inline-block;background:#e5f6c8;color:#245c00;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700}
+
+/* PINTEREST */
+.pin{max-width:1000px;margin:0 auto;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.pin-head{background:#fff;border-radius:14px;padding:22px;display:flex;gap:18px;align-items:center;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:18px;flex-wrap:wrap}
+.pin-head img{width:96px;height:96px;border-radius:50%}
+.pin-head h1{font-family:inherit;font-size:28px;margin:0}
+.pin-follow{border:0;background:#e60023;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;margin-left:auto}
+.pin-follow.on{background:#111}
+.pin-grid{columns:4 200px;column-gap:16px}
+.pin-card{break-inside:avoid;margin:0 0 16px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.pin-card img{width:100%}
+.pin-card .t{padding:10px 12px 4px;font-weight:700}
+.pin-card .save{margin:4px 12px 12px;border:0;background:#e60023;color:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px}
+.pin-card .save.on{background:#111}
+.pin-card .cap{border-top:1px solid #f0ece4}
+
+footer.foot{background:var(--green-d);color:#c9d6d3;text-align:center;font-size:13.5px;padding:16px}
+footer.foot a{color:#fff}
+
+@media (max-width:860px){
+  .fb-body,.g-cols,.postm-in,.ig-head{grid-template-columns:1fr}
+  .fb .cover img{height:220px}
+  .fb-id .avatar{width:110px;height:110px;margin-top:-44px}
+  .fb-actions{margin-left:0}
+  .ig-head{justify-items:start;padding:20px}
+  .g-photos{grid-template-columns:repeat(2,1fr)}
+  .tt-wrap{flex-direction:column;align-items:center}
+  .phone{height:auto;width:min(340px,100%)}
+  .tt-note{width:100%}
+  .postm-in{grid-template-columns:1fr;overflow:auto}
+  .postm-in .pm-img img{max-height:46vh}
+}
+@media (max-width:520px){
+  .plats{gap:6px}
+  .plat{font-size:14px;padding:7px 10px}
+  .pin-grid{columns:2 140px}
+  .fb-id h1{font-size:24px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social media mockup preview for <b>Court House Grounds</b> · Prepared by Justin Posey · Not their live social pages</div>
+<header class="top">
+  <div class="top-in">
+    <img class="logo" src="logo.png" alt="Court House Grounds door lettering">
+    <div class="title">Social Media Preview<small>Court House Grounds · Danville, IN</small></div>
+    <a class="back" href="index.html">← Demo Website</a>
+  </div>
+  <div class="plats" role="tablist" aria-label="Platforms">
+    <button class="plat" role="tab" data-view="facebook" aria-selected="true">Facebook <span class="badge">Existing · 4,273 followers</span></button>
+    <button class="plat" role="tab" data-view="instagram" aria-selected="false">Instagram <span class="badge">Existing · @courthousegrounds</span></button>
+    <button class="plat" role="tab" data-view="tiktok" aria-selected="false">TikTok <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="google" aria-selected="false">Google <span class="badge">Business Profile</span></button>
+    <button class="plat" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="pinterest" aria-selected="false">Pinterest <span class="badge">Suggested New Platform</span></button>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+<div class="intro"><p>Tap a platform above to see how Court House Grounds could look. Likes, follows, highlights, stories, and the TikTok videos are clickable.</p></div>
+
+<main class="stage">
+  <!-- FACEBOOK -->
+  <section class="view on" id="facebook" role="tabpanel">
+    <p class="note"><b>Facebook today:</b> facebook.com/CourtHouseGrounds is active, with 4,273 followers and posts this month about fruitcake and Christmas high teas. This mockup links the page to the new website, since courthousegrounds.com currently shows “Squarespace – Website Expired.”</p>
+    <div class="fb">
+      <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">Search Facebook</div></div>
+      <div class="cover"><img src="storefront-patio.jpg" alt="Court House Grounds storefront with green awnings and patio"></div>
+      <div class="cover-copy"><b>Coffee, breakfast &amp; afternoon tea on the square</b><span>Café · Bistro · Tea room · Danville, Indiana · Since 1998</span></div>
+      <div class="fb-id">
+        <img class="avatar avatar-img" src="logo.png" alt="Court House Grounds door lettering used as profile picture">
+        <div>
+          <h1>Court House Grounds</h1>
+          <div class="meta">4,273 followers · 4.5 ★ (319 Facebook reviews) · Café</div>
+        </div>
+        <div class="fb-actions">
+          <a class="fb-btn blue" href="tel:+13177243818">Call Now</a>
+          <button class="fb-btn gray follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+          <button class="fb-btn gray" type="button">Message</button>
+        </div>
+      </div>
+      <div class="fb-tabs"><span class="on">Posts</span><span>About</span><span>Reviews</span><span>Photos</span><span>Menu</span></div>
+      <div class="fb-body">
+        <aside>
+          <div class="card intro-card">
+            <h2>Intro</h2>
+            <p>Coffee shop, bistro &amp; tea room on the Danville square since Christmas Eve 1998. Breakfast, lunch, high tea, and catering.</p>
+            <p>📍 65 S Washington St, Danville, IN 46122</p>
+            <p>📞 <a href="tel:+13177243818">(317) 724-3818</a></p>
+            <p>🕒 Mon–Fri 8 AM–2 PM · Sat 9 AM–2 PM · Closed Sun</p>
+            <p>✉️ <a href="mailto:tracyjones1963@yahoo.com">tracyjones1963@yahoo.com</a></p>
+            <p>🔗 Website: <a href="index.html">courthousegrounds.com (new site preview)</a></p>
+          </div>
+          <div class="card">
+            <h2>Photos</h2>
+            <div class="photos-grid">
+              <figure><img src="coffee-muffin.jpg" alt="Muffin and latte"><figcaption>Latte &amp; muffin</figcaption></figure>
+              <figure><img src="high-tea.jpg" alt="Afternoon tea"><figcaption>Afternoon tea</figcaption></figure>
+              <figure><img src="fruitcake-tin.jpg" alt="Fruitcake tin"><figcaption>Fruitcake</figcaption></figure>
+              <figure><img src="dining-room.jpg" alt="Dining room"><figcaption>Dining room</figcaption></figure>
+              <figure><img src="storefront-awnings.jpg" alt="Storefront"><figcaption>Storefront</figcaption></figure>
+              <figure><img src="owners.jpg" alt="Owners"><figcaption>Bill &amp; Tracy</figcaption></figure>
+            </div>
+          </div>
+        </aside>
+        <div>
+          <div class="card composer"><img class="avatar-img" src="logo.png" alt=""><div>What's on the menu today?</div></div>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Court House Grounds</b><small>December 7 · 🌎</small></div></div>
+            <p>“It's fruitcake weather!” 🎄 Grandma Pete's fruitcake is back for the holidays — a blonde cake with oranges, dates, pecans and a citrus glaze. Fresh batch this morning, ready for pick up!</p>
+            <figure><img src="fruitcake-tin.jpg" alt="Grandma Pete's fruitcake in a red plaid tin"><figcaption class="cap">Grandma Pete's fruitcake</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">86</span></span><span><span class="cmt-count">9</span> comments · 12 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Court House Grounds</b><small>December 2 · 🌎</small></div></div>
+            <p>🫖 Court House Grounds offers High Tea anytime on any day without reservations. Looking for a Christmas High Tea? Message us on Facebook to reserve a seat.</p>
+            <figure><img src="high-tea.jpg" alt="Guest enjoying afternoon tea"><figcaption class="cap">Afternoon tea at Court House Grounds</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">112</span></span><span><span class="cmt-count">14</span> comments · 21 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+            <div class="comments"><div class="comment"><div class="bub"><b>Megan S.</b>The coffee is superb, the best I've ever had!</div></div></div>
+          </article>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Court House Grounds</b><small>Soup-mercial · 🌎</small></div></div>
+            <p>🍲 Today's soup-mercial: Bill's Dill Pickle Soup and Baked Potato Soup. Pair a cup with a Reuben!</p>
+            <figure><img src="dining-room-art.jpg" alt="Dining room at Court House Grounds"><figcaption class="cap">Lunch in the dining room</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">64</span></span><span><span class="cmt-count">6</span> comments · 5 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="view" id="instagram" role="tabpanel">
+    <p class="note"><b>Instagram today:</b> @courthousegrounds already posts, including soup reels. This mockup adds story highlights for the Menu, High Tea, Fruitcake, and Our Story, and links the bio to the new website.</p>
+    <div class="ig">
+      <div class="ig-topbar"><span>📷 Instagram</span><span>♡ ✈</span></div>
+      <div class="ig-head">
+        <div class="ig-av"><img class="avatar-img" src="logo.png" alt="Court House Grounds door lettering"></div>
+        <div>
+          <div class="ig-user">
+            <h1>courthousegrounds</h1>
+            <button class="follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+            <button class="gray" type="button">Message</button>
+          </div>
+          <div class="ig-stats"><span><b>café · bistro</b></span><span><b>Danville</b> square</span><span><b>Since 1998</b></span></div>
+          <div class="ig-bio">
+            <b>Court House Grounds</b>
+            <p>☕ Coffee shop, bistro &amp; tea room</p>
+            <p>🫖 High tea any day of the week</p>
+            <p>🎄 Grandma Pete's fruitcake · Nov 1 – New Year's</p>
+            <p>📍 65 S Washington St, Danville, IN</p>
+            <p><a href="menu.html">courthousegrounds.com/menu</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="hls">
+        <button class="hl" type="button" data-story="0"><span class="ring"><img src="coffee-muffin.jpg" alt=""></span><span>Menu</span></button>
+        <button class="hl" type="button" data-story="1"><span class="ring"><img src="high-tea.jpg" alt=""></span><span>High Tea</span></button>
+        <button class="hl" type="button" data-story="2"><span class="ring"><img src="fruitcake-tin.jpg" alt=""></span><span>Fruitcake</span></button>
+        <button class="hl" type="button" data-story="3"><span class="ring"><img src="storefront-patio.jpg" alt=""></span><span>Our Story</span></button>
+        <button class="hl" type="button" data-story="4"><span class="ring"><img src="dining-room.jpg" alt=""></span><span>The Square</span></button>
+      </div>
+      <div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>▯ TAGGED</span></div>
+      <div class="ig-grid" id="igGrid"></div>
+    </div>
+  </section>
+
+  <!-- TIKTOK -->
+  <section class="view" id="tiktok" role="tabpanel">
+    <p class="note"><b>TikTok:</b> Court House Grounds doesn't appear to have its own TikTok yet (Visit Hendricks County has posted a video about the shop). These two looping vertical clips are made from the shop's own photos, with original warm coffeehouse music.</p>
+    <div class="tiktok-stage">
+      <div class="tt-wrap">
+        <div class="phone-col">
+          <div class="phone"><video id="ttVideo" autoplay loop muted playsinline poster="tiktok-coffee-poster.jpg" src="tiktok-coffee.mp4"></video></div>
+          <div class="phone-cap" id="ttPhoneCap">Clip from Court House Grounds photos · coffee, storefront &amp; dining room</div>
+        </div>
+        <div class="tt-note">
+          <div class="tt-profile"><img class="avatar-img" src="logo.png" alt=""><div><b>@courthousegrounds</b><small>Court House Grounds · Danville, IN</small></div></div>
+          <div class="tt-top"><span>Following</span><span class="on">For You</span></div>
+          <div class="tt-side">
+            <button type="button" id="ttLike"><span class="ico">♥</span><span class="cnt">248</span></button>
+            <button type="button"><span class="ico">💬</span><span>31</span></button>
+            <button type="button"><span class="ico">🔖</span><span>44</span></button>
+            <button type="button"><span class="ico">↗</span><span>Share</span></button>
+          </div>
+          <div class="tt-cap">
+            <b id="ttUser">@courthousegrounds</b>
+            <p id="ttCap">Morning latte and a muffin on the Danville square ☕ #danvilleindiana #coffeeshop #courthousegrounds</p>
+            <div class="tt-music">♫ Warm coffeehouse groove · original track</div>
+          </div>
+          <div class="tt-btns">
+            <button class="soundbtn" id="soundBtn" type="button">Sound OFF</button>
+            <button class="navbtn" id="prevClip" type="button">↑ Previous</button>
+            <button class="navbtn" id="nextClip" type="button">↓ Next</button>
+          </div>
+          <div class="clip-list">
+            <button type="button" class="on" data-i="0"><img src="tiktok-coffee-poster.jpg" alt="">Coffee on the square</button>
+            <button type="button" data-i="1"><img src="tiktok-tea-poster.jpg" alt="">High tea &amp; fruitcake</button>
+          </div>
+          <p style="margin-top:14px">Videos start muted so they can autoplay. Tap <b>Sound OFF</b> to turn the music on, and use the arrows or thumbnails to switch clips. Controls sit beside the phone so nothing covers the video.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE -->
+  <section class="view" id="google" role="tabpanel">
+    <p class="note"><b>Google Business Profile:</b> Google shows a 4.8 rating from 253 ratings. This mockup adds the new website link, menu link, photos, and regular updates so people searching “coffee Danville IN” land on current info.</p>
+    <div class="g">
+      <div class="g-cover"><img src="storefront-awnings.jpg" alt="Court House Grounds storefront"></div>
+      <div class="cap">Court House Grounds storefront, 65 S. Washington St.</div>
+      <div class="g-body">
+        <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+          <img class="avatar-img" src="logo.png" alt="" style="width:68px;border-radius:10px">
+          <div>
+            <h1>Court House Grounds</h1>
+            <div class="rating"><b>4.8</b><span class="stars">★★★★★</span><span>253 Google ratings · Café · $$</span></div>
+          </div>
+        </div>
+        <div class="g-actions">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=65+S+Washington+St,+Danville,+IN+46122" target="_blank" rel="noopener">Directions</a>
+          <a href="tel:+13177243818">Call</a>
+          <a href="index.html">Website</a>
+          <a href="menu.html">Menu</a>
+          <button type="button" class="follow" data-off="Save" data-on="Saved">Save</button>
+        </div>
+        <div class="g-cols">
+          <div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px">About</h2>
+            <p>Set inside a historic building on the Courthouse Square, this small, locally owned restaurant has a distinct coffee shop feel. Breakfast and lunch entrees include omelets, sandwiches, soups, salads and an extensive selection of coffee.</p>
+            <div class="chips"><span>Breakfast</span><span>Brunch</span><span>Lunch</span><span>High tea</span><span>Catering</span><span>Outdoor seating</span><span>Pet friendly</span><span>Free Wi-Fi</span><span>Takeout</span><span>Wheelchair accessible</span></div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">Photos</h2>
+            <div class="g-photos">
+              <figure><img src="coffee-muffin.jpg" alt=""><figcaption>Coffee &amp; muffin</figcaption></figure>
+              <figure><img src="high-tea.jpg" alt=""><figcaption>High tea</figcaption></figure>
+              <figure><img src="dining-room-art.jpg" alt=""><figcaption>Dining room</figcaption></figure>
+              <figure><img src="fruitcake-tin.jpg" alt=""><figcaption>Fruitcake</figcaption></figure>
+            </div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">Reviews</h2>
+            <div class="g-review"><b>Megan Snellenberger</b> <span class="stars">★★★★★</span><p>“The food is excellent and served on beautiful plates. The coffee is superb, the best I've ever had! The service is excellent and they will even tell you the history of the place!”</p></div>
+            <div class="g-review"><b>Sarah Fletcher</b> <span class="stars">★★★★★</span><p>“Cozy, warm and inviting. We love weekend breakfast here. From the moment you walk in you feel as though youre at a friends house.”</p></div>
+            <div class="g-review"><b>Pam Schmidt</b> <span class="stars">★★★★★</span><p>“Always good food and atmosphere.”</p></div>
+          </div>
+          <div>
+            <div class="g-info">
+              <p>📍 65 S Washington St, Danville, IN 46122</p>
+              <p>🕒 Mon–Fri 8 AM–2 PM · Sat 9 AM–2 PM · Sun Closed</p>
+              <p>📞 <a href="tel:+13177243818">(317) 724-3818</a></p>
+              <p>🔗 <a href="index.html">New website preview</a></p>
+            </div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">From the owner</h2>
+            <div class="g-update"><b>Holiday fruitcake is here</b><p style="margin:4px 0 0">Grandma Pete's fruitcake is available November 1st through New Year's Day.</p><img src="fruitcake-pans.jpg" alt="Fruitcakes"><div class="cap" style="padding-left:0">Grandma Pete's fruitcakes</div></div>
+            <div class="g-update"><b>High tea any day</b><p style="margin:4px 0 0">Afternoon tea is offered any day of the week without reservations.</p><img src="high-tea-table.jpg" alt="High tea table"><div class="cap" style="padding-left:0">Table set for high tea</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXTDOOR -->
+  <section class="view" id="nextdoor" role="tabpanel">
+    <p class="note"><b>Nextdoor (suggested):</b> A free business page lets neighbors in Danville, Avon, and Plainfield recommend the shop and see local updates like soup of the day and holiday fruitcake.</p>
+    <div class="nd">
+      <div class="nd-hero">
+        <div class="cov"><img src="storefront-patio.jpg" alt="Storefront and patio"></div>
+        <div class="cap">Court House Grounds patio on the square</div>
+        <div class="nd-top">
+          <img class="av avatar-img" src="logo.png" alt="">
+          <div style="flex:1;min-width:200px"><span class="nd-mark">nextdoor</span><h1 style="font-family:inherit;font-size:24px;margin:6px 0 2px">Court House Grounds</h1><div style="color:#6b6b6b">Café · Danville, IN · <span class="rec">Neighborhood favorite</span></div></div>
+          <button class="fb-btn" style="background:#8ed500;color:#123" type="button" id="ndRec">Recommend</button>
+        </div>
+      </div>
+      <article class="nd-post">
+        <div class="who"><img class="avatar-img" src="logo.png" alt=""><div><b>Court House Grounds</b><small>Danville · Local business</small></div></div>
+        <p>Good morning, neighbors! Today's soup-mercial is Bill's Dill Pickle Soup. Stop by the square for breakfast or lunch — we're open until 2.</p>
+        <figure><img src="dining-room-art.jpg" alt="Dining room"><figcaption class="cap">Inside the dining room</figcaption></figure>
+        <div class="nd-actions"><button type="button" class="ndlike">👍 Helpful</button><button type="button">💬 Reply</button></div>
+      </article>
+      <article class="nd-post">
+        <div class="who"><img class="avatar-img" src="owners.jpg" alt=""><div><b>Tracy Jones</b><small>Owner · Court House Grounds</small></div></div>
+        <p>🎄 Grandma Pete's fruitcake is ready for the holidays. Order in the shop or have one shipped. Thank you for supporting a downtown Danville business since 1998!</p>
+        <figure><img src="fruitcake-tin.jpg" alt="Fruitcake tin"><figcaption class="cap">Grandma Pete's fruitcake</figcaption></figure>
+        <div class="nd-actions"><button type="button" class="ndlike">👍 Helpful</button><button type="button">💬 Reply</button></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PINTEREST -->
+  <section class="view" id="pinterest" role="tabpanel">
+    <p class="note"><b>Pinterest (suggested):</b> High tea, vintage décor, and holiday fruitcake are very “save-worthy.” Pins can link back to the menu, high tea, and catering pages.</p>
+    <div class="pin">
+      <div class="pin-head">
+        <img class="avatar-img" src="logo.png" alt="">
+        <div><h1>Court House Grounds</h1><div style="color:#5d6a68">@courthousegrounds · Danville, Indiana · Coffee, high tea &amp; holiday baking</div></div>
+        <button class="pin-follow follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+      </div>
+      <div class="pin-grid" id="pinGrid"></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">Demo social mockups prepared by Justin Posey · <a href="index.html">Back to the Court House Grounds demo website</a></footer>
+
+<div class="story" id="story" role="dialog" aria-modal="true" aria-label="Instagram story viewer">
+  <div class="story-frame">
+    <div class="story-bars" id="storyBars"></div>
+    <div class="story-head"><img class="avatar-img" src="logo.png" alt=""><span id="storyTitle">Menu</span><button class="close" id="storyClose" type="button" aria-label="Close story">×</button></div>
+    <div class="story-media"><img id="storyImg" src="coffee-muffin.jpg" alt=""><div class="cap" id="storyCap"></div></div>
+    <div class="story-nav"><button type="button" id="storyPrev">‹ Back</button><button type="button" id="storyNext">Next ›</button></div>
+  </div>
+</div>
+
+<div class="postm" id="postm" role="dialog" aria-modal="true" aria-label="Instagram post">
+  <div class="postm-in">
+    <div class="pm-img"><img id="pmImg" src="coffee-muffin.jpg" alt=""><div class="cap" id="pmCap"></div></div>
+    <div class="pm-side">
+      <button class="close" id="pmClose" type="button" aria-label="Close post">×</button>
+      <div class="post-h"><img class="avatar-img" src="logo.png" alt="" style="width:36px;height:36px;border-radius:50%"><b>courthousegrounds</b></div>
+      <p id="pmText"></p>
+      <div class="pm-actions"><button type="button" id="pmLike" aria-label="Like">♡</button><span>💬</span><span>✈</span></div>
+      <p style="margin-top:8px"><b id="pmLikes">128</b> likes</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // platform tabs
+  var plats=[].slice.call(document.querySelectorAll('.plat'));
+  var views=[].slice.call(document.querySelectorAll('.view'));
+  var video=document.getElementById('ttVideo');
+  function showView(id){
+    if(!document.getElementById(id) || !document.getElementById(id).classList.contains('view')) id='facebook';
+    plats.forEach(function(p){p.setAttribute('aria-selected', p.dataset.view===id?'true':'false');});
+    views.forEach(function(v){v.classList.toggle('on', v.id===id);});
+    if(id==='tiktok'){ video.play().catch(function(){}); } else { video.pause(); }
+  }
+  plats.forEach(function(p){p.addEventListener('click',function(){showView(p.dataset.view);history.replaceState(null,'','#'+p.dataset.view);});});
+  showView((location.hash||'#facebook').slice(1));
+  window.addEventListener('hashchange',function(){showView(location.hash.slice(1));});
+
+  // follow buttons
+  document.querySelectorAll('.follow').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');
+      b.textContent=on?b.dataset.on:b.dataset.off;
+    });
+  });
+
+  // facebook likes
+  document.querySelectorAll('.post-act .like').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.closest('.post').querySelector('.like-count');
+      var on=b.classList.toggle('on');
+      c.textContent=parseInt(c.textContent,10)+(on?1:-1);
+      b.textContent=on?'👍 Liked':'👍 Like';
+    });
+  });
+
+  // instagram grid
+  var posts=[
+    {img:'coffee-muffin.jpg',cap:'Muffin and latte at Court House Grounds',text:'Morning latte and a fresh muffin. ☕ #danvilleindiana #coffeeshop',likes:142},
+    {img:'high-tea.jpg',cap:'Afternoon tea at Court House Grounds',text:'High tea anytime, any day of the week. 🫖',likes:188},
+    {img:'fruitcake-tin.jpg',cap:"Grandma Pete's fruitcake",text:"It's fruitcake weather! Grandma Pete's fruitcake is back. 🎄",likes:203},
+    {img:'storefront-patio.jpg',cap:'Storefront and patio on the square',text:'Patio season on the Danville square. 🌿',likes:121},
+    {img:'dining-room.jpg',cap:'Vintage dining room',text:'Pull up a chair. Breakfast served anytime.',likes:97},
+    {img:'owners.jpg',cap:'Owners Tracy Jones and Bill Franklin',text:'Bill & Tracy, serving the square since Christmas Eve 1998.',likes:230},
+    {img:'fruitcake-pans.jpg',cap:"Fresh-baked Grandma Pete's fruitcakes",text:'Fresh batch this morning… ready for pick up!',likes:156},
+    {img:'high-tea-table.jpg',cap:'Table set for high tea',text:'Love hosting high teas!! 🫖',likes:174},
+    {img:'storefront-awnings.jpg',cap:'Green awnings on South Washington Street',text:'Look for the green awnings at 65 S. Washington St.',likes:110}
+  ];
+  var grid=document.getElementById('igGrid');
+  posts.forEach(function(p,i){
+    var b=document.createElement('button');
+    b.type='button';
+    b.innerHTML='<img src="'+p.img+'" alt="'+p.cap+'"><span class="lbl">'+p.cap+'</span>';
+    b.addEventListener('click',function(){openPost(i);});
+    grid.appendChild(b);
+  });
+  var postm=document.getElementById('postm'), pmLike=document.getElementById('pmLike'), curPost=0;
+  function openPost(i){
+    curPost=i; var p=posts[i];
+    document.getElementById('pmImg').src=p.img;
+    document.getElementById('pmImg').alt=p.cap;
+    document.getElementById('pmCap').textContent=p.cap;
+    document.getElementById('pmText').textContent=p.text;
+    document.getElementById('pmLikes').textContent=p.likes;
+    pmLike.classList.remove('on'); pmLike.textContent='♡';
+    pmLike.dataset.base=p.likes;
+    postm.classList.add('open');
+  }
+  pmLike.addEventListener('click',function(){
+    var on=pmLike.classList.toggle('on');
+    pmLike.textContent=on?'♥':'♡';
+    document.getElementById('pmLikes').textContent=parseInt(pmLike.dataset.base,10)+(on?1:0);
+  });
+  document.getElementById('pmClose').addEventListener('click',function(){postm.classList.remove('open');});
+  postm.addEventListener('click',function(e){if(e.target===postm) postm.classList.remove('open');});
+
+  // stories
+  var stories=[
+    {title:'Menu',img:'coffee-muffin.jpg',cap:'Coffee & espresso — lattes, cappuccinos, chai, French press'},
+    {title:'Menu',img:'dining-room-art.jpg',cap:'Breakfast served anytime · lunch favorites'},
+    {title:'High Tea',img:'high-tea.jpg',cap:'High tea anytime, any day, without reservations'},
+    {title:'High Tea',img:'high-tea-table.jpg',cap:'Scones, finger sandwiches, quiche & a pot of tea'},
+    {title:'Fruitcake',img:'fruitcake-tin.jpg',cap:"Grandma Pete's fruitcake · Nov 1 – New Year's Day"},
+    {title:'Fruitcake',img:'fruitcake-pans.jpg',cap:'Fresh batch, ready for pick up'},
+    {title:'Our Story',img:'owners.jpg',cap:'Opened by Tracy Jones & Bill Franklin, Christmas Eve 1998'},
+    {title:'Our Story',img:'storefront-awnings.jpg',cap:'Inside an 1882 building built by James Beck'},
+    {title:'The Square',img:'storefront-patio.jpg',cap:'East side of the Danville courthouse square'},
+    {title:'The Square',img:'dining-room.jpg',cap:'Vintage décor and art-filled walls'}
+  ];
+  var starts=[0,2,4,6,8];
+  var story=document.getElementById('story'), si=0, timer=null;
+  var bars=document.getElementById('storyBars');
+  stories.forEach(function(){var i=document.createElement('i');bars.appendChild(i);});
+  function renderStory(){
+    var s=stories[si];
+    document.getElementById('storyImg').src=s.img;
+    document.getElementById('storyCap').textContent=s.cap;
+    document.getElementById('storyTitle').textContent=s.title;
+    [].slice.call(bars.children).forEach(function(b,k){b.classList.toggle('done',k<=si);});
+    clearTimeout(timer);
+    timer=setTimeout(function(){nextStory();},4000);
+  }
+  function openStory(h){si=starts[h]||0;story.classList.add('open');renderStory();}
+  function closeStory(){story.classList.remove('open');clearTimeout(timer);}
+  function nextStory(){if(si<stories.length-1){si++;renderStory();}else{closeStory();}}
+  function prevStory(){if(si>0){si--;renderStory();}}
+  document.querySelectorAll('.hl').forEach(function(b){b.addEventListener('click',function(){openStory(parseInt(b.dataset.story,10));});});
+  document.getElementById('storyClose').addEventListener('click',closeStory);
+  document.getElementById('storyNext').addEventListener('click',nextStory);
+  document.getElementById('storyPrev').addEventListener('click',prevStory);
+  story.addEventListener('click',function(e){if(e.target===story) closeStory();});
+
+  // tiktok
+  var clips=[
+    {src:'tiktok-coffee.mp4',poster:'tiktok-coffee-poster.jpg',cap:'Morning latte and a muffin on the Danville square ☕ #danvilleindiana #coffeeshop #courthousegrounds',phone:'Clip from Court House Grounds photos · coffee, storefront & dining room',likes:248},
+    {src:'tiktok-tea.mp4',poster:'tiktok-tea-poster.jpg',cap:"High tea any day, and it's fruitcake weather 🫖🎄 #hightea #fruitcake #danvilleindiana",phone:"Clip from Court House Grounds photos · afternoon tea, fruitcake & storefront",likes:312}
+  ];
+  var ci=0, soundOn=false;
+  var soundBtn=document.getElementById('soundBtn');
+  var likeBtn=document.getElementById('ttLike');
+  function loadClip(i){
+    ci=(i+clips.length)%clips.length;
+    var c=clips[ci];
+    video.poster=c.poster;
+    video.src=c.src;
+    video.muted=!soundOn;
+    video.play().catch(function(){});
+    document.getElementById('ttCap').textContent=c.cap;
+    document.getElementById('ttPhoneCap').textContent=c.phone;
+    likeBtn.querySelector('.cnt').textContent=c.likes;
+    likeBtn.classList.remove('liked');
+    document.querySelectorAll('.clip-list button').forEach(function(b){b.classList.toggle('on',parseInt(b.dataset.i,10)===ci);});
+  }
+  document.getElementById('nextClip').addEventListener('click',function(){loadClip(ci+1);});
+  document.getElementById('prevClip').addEventListener('click',function(){loadClip(ci-1);});
+  document.querySelectorAll('.clip-list button').forEach(function(b){b.addEventListener('click',function(){loadClip(parseInt(b.dataset.i,10));});});
+  soundBtn.addEventListener('click',function(){
+    soundOn=!soundOn;
+    video.muted=!soundOn;
+    soundBtn.classList.toggle('on',soundOn);
+    soundBtn.textContent=soundOn?'Sound ON':'Sound OFF';
+    if(soundOn) video.play().catch(function(){});
+  });
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('liked');
+    var c=likeBtn.querySelector('.cnt');
+    c.textContent=clips[ci].likes+(on?1:0);
+  });
+  video.addEventListener('click',function(){ if(video.paused) video.play().catch(function(){}); else video.pause(); });
+
+  // nextdoor
+  var rec=document.getElementById('ndRec');
+  rec.addEventListener('click',function(){var on=rec.classList.toggle('on');rec.textContent=on?'Recommended ✓':'Recommend';});
+  document.querySelectorAll('.ndlike').forEach(function(b){b.addEventListener('click',function(){var on=b.classList.toggle('on');b.textContent=on?'👍 Helpful ✓':'👍 Helpful';});});
+
+  // pinterest
+  var pins=[
+    {img:'high-tea.jpg',t:'Afternoon tea on the Danville square',cap:'Afternoon tea at Court House Grounds'},
+    {img:'fruitcake-tin.jpg',t:"Grandma Pete's holiday fruitcake",cap:"Grandma Pete's fruitcake in the red plaid tin"},
+    {img:'coffee-muffin.jpg',t:'Latte & muffin morning',cap:'Muffin and latte'},
+    {img:'storefront-patio.jpg',t:'Green awnings & patio seating',cap:'Storefront and patio'},
+    {img:'high-tea-table.jpg',t:'How to set a high tea table',cap:'Table set for high tea'},
+    {img:'dining-room.jpg',t:'Vintage café dining room ideas',cap:'Vintage dining room'},
+    {img:'fruitcake-pans.jpg',t:'Holiday baking day',cap:"Grandma Pete's fruitcakes"},
+    {img:'owners.jpg',t:'Meet Bill & Tracy',cap:'Owners of Court House Grounds'}
+  ];
+  var pg=document.getElementById('pinGrid');
+  pins.forEach(function(p){
+    var d=document.createElement('figure');
+    d.className='pin-card';
+    d.innerHTML='<img src="'+p.img+'" alt="'+p.cap+'"><div class="cap">'+p.cap+'</div><div class="t">'+p.t+'</div><button class="save" type="button">Save</button>';
+    d.querySelector('.save').addEventListener('click',function(){var on=this.classList.toggle('on');this.textContent=on?'Saved':'Save';});
+    pg.appendChild(d);
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){closeStory();postm.classList.remove('open');}
+    if(story.classList.contains('open') && e.key==='ArrowRight') nextStory();
+    if(story.classList.contains('open') && e.key==='ArrowLeft') prevStory();
+  });
+})();
+</script>
+</body>
+</html>

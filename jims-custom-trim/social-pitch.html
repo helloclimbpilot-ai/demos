@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Preview | Jim's Custom Trim Shop</title>
+<link rel="icon" href="logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{--red:#d21f2a;--red-deep:#9d2024;--char:#14161a;--char2:#1c1f26}
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:Inter,system-ui,sans-serif;background:#0e1013;color:#f6f1ea;overflow-x:hidden}
+  img,video{max-width:100%;display:block}
+  button{font-family:inherit;cursor:pointer}
+  .top{position:static;background:#14161a;border-bottom:1px solid #2c313a}
+  .top-in{display:flex;align-items:center;gap:12px;padding:10px 16px;flex-wrap:wrap}
+  .top img.logo{height:42px;width:auto}
+  .top .title{font-weight:800;font-size:14px;letter-spacing:.04em}
+  .top .title small{display:block;font-weight:500;color:#b7b1a8;letter-spacing:0}
+  .back{margin-left:auto;text-decoration:none;color:#fff;border:1.5px solid #d21f2a;border-radius:6px;padding:8px 12px;font-weight:700;font-size:13px;white-space:nowrap}
+  .plats{display:flex;gap:8px;overflow-x:auto;padding:0 16px 10px;scrollbar-width:thin}
+  .plat{flex:0 0 auto;border:1px solid #343a44;background:#1c1f26;color:#f6f1ea;border-radius:999px;padding:8px 14px;font-weight:700;font-size:13px;display:inline-flex;align-items:center;gap:8px}
+  .plat[aria-selected="true"]{background:#d21f2a;border-color:#d21f2a;color:#fff}
+  .badge{font-size:10px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;background:#f6f1ea;color:#9d2024;border-radius:999px;padding:2px 6px}
+  .plat[aria-selected="true"] .badge{background:#fff;color:#9d2024}
+  .stage{min-height:calc(100vh - 150px);padding:18px 12px 36px}
+  .view{display:none;scroll-margin-top:140px}
+  .view.on{display:block}
+  .price{position:static;background:#9d2024;color:#fff;text-align:center;font-size:13px;font-weight:700;padding:9px 12px}
+
+  /* Facebook */
+  .fb{background:#f0f2f5;color:#050505;border-radius:12px;overflow:hidden;max-width:1100px;margin:0 auto;box-shadow:0 16px 40px rgba(0,0,0,.35)}
+  .fb-top{background:#fff;display:flex;align-items:center;gap:12px;padding:8px 16px;border-bottom:1px solid #dddfe2}
+  .fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;display:grid;place-items:center;font-weight:800;font-size:26px}
+  .fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;font-size:14px;flex:1;max-width:280px}
+  .cover{height:280px;position:relative;background:#1c1f26}
+  .cover img{width:100%;height:100%;object-fit:cover;object-position:center 60%}
+  
+  .cover-copy{background:#1c1f26;color:#fff;padding:14px 24px 16px 196px}
+  .cover-copy b{font-family:"Bebas Neue",Impact,sans-serif;font-size:40px;letter-spacing:.03em;font-weight:400;display:block;line-height:.95}
+  .fb-id{background:#fff;padding:0 24px 12px;display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap;border-bottom:1px solid #dddfe2}
+  .avatar{width:148px;height:148px;border-radius:50%;border:4px solid #fff;background:#111;margin-top:-48px;object-fit:cover;box-shadow:0 0 0 1px #ddd}
+  .fb-id h1{margin:8px 0 2px;font-size:28px;font-family:Inter,sans-serif;font-weight:800;letter-spacing:0;line-height:1.15}
+  .meta{color:#65676b;font-size:14px}
+  .fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px;flex-wrap:wrap}
+  .fb-btn{border:0;border-radius:6px;padding:8px 14px;font-weight:700;font-size:14px}
+  .fb-btn.blue{background:#1877f2;color:#fff}
+  .fb-btn.gray{background:#e4e6eb;color:#050505}
+  .fb-tabs{background:#fff;display:flex;gap:4px;padding:0 16px;border-bottom:1px solid #dddfe2;overflow-x:auto}
+  .fb-tabs span{padding:14px 12px;font-weight:700;color:#65676b;font-size:14px;white-space:nowrap}
+  .fb-tabs span.on{color:#1877f2;box-shadow:inset 0 -3px 0 #1877f2}
+  .fb-body{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px}
+  .card{background:#fff;border-radius:8px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+  .card h2{font-size:18px;margin:0 0 10px;font-family:Inter,sans-serif;font-weight:800;letter-spacing:0}
+  .intro p{margin:6px 0;font-size:14px}
+  .intro a{color:#1877f2;text-decoration:none;font-weight:600}
+  .post{background:#fff;border-radius:8px;margin-bottom:14px;box-shadow:0 1px 2px rgba(0,0,0,.08);overflow:hidden}
+  .post-h{display:flex;gap:10px;align-items:center;padding:12px 14px}
+  .post-h img{width:40px;height:40px;border-radius:50%;background:#111}
+  .post-h b{display:block;font-size:14px}
+  .post-h small{color:#65676b}
+  .post p{margin:0;padding:0 14px 10px;font-size:15px}
+  .post img.pic{width:100%;max-height:460px;object-fit:cover}
+  .post-stats{display:flex;justify-content:space-between;padding:8px 14px;color:#65676b;font-size:13px;border-bottom:1px solid #eee}
+  .post-act{display:flex;border-top:1px solid #eee}
+  .post-act button{flex:1;border:0;background:#fff;padding:10px;font-weight:700;color:#65676b}
+  .post-act button.liked{color:#1877f2}
+  .comments{display:none;padding:8px 14px 12px;background:#f7f8fa}
+  .comments.open{display:block}
+  .cmt{background:#f0f2f5;border-radius:14px;padding:8px 10px;margin:6px 0;font-size:13px}
+  .composer{display:flex;gap:8px;margin-top:6px}
+  .composer input{flex:1;border:0;background:#f0f2f5;border-radius:999px;padding:8px 12px;font:inherit}
+
+  /* Instagram */
+  .ig{background:#fff;color:#111;max-width:935px;margin:0 auto;border-radius:12px;overflow:hidden}
+  .ig-head{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:28px 28px 10px}
+  .ig-av{width:150px;height:150px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+  .ig-av img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;background:#111;object-fit:cover}
+  .ig-user{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+  .ig-user h1{font-family:Inter,sans-serif;font-size:22px;font-weight:500;margin:0;letter-spacing:0}
+  .ig-stats{display:flex;gap:22px;margin:14px 0;font-size:15px}
+  .ig-bio{font-size:14px;line-height:1.45}
+  .ig-bio b{display:block}
+  .hls{display:flex;gap:18px;padding:12px 28px 18px;overflow-x:auto}
+  .hl{border:0;background:transparent;text-align:center;width:78px;flex:0 0 auto}
+  .hl .ring{width:72px;height:72px;border-radius:50%;padding:3px;background:#dbdbdb;display:block}
+  .hl img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff}
+  .hl span{display:block;font-size:12px;margin-top:6px}
+  .ig-tabs{display:flex;justify-content:center;gap:40px;border-top:1px solid #dbdbdb;color:#8e8e8e;font-size:12px;font-weight:700;letter-spacing:.08em}
+  .ig-tabs span{padding:14px 0}
+  .ig-tabs span.on{color:#111;box-shadow:inset 0 1px 0 #111}
+  .ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+  .ig-grid button{border:0;padding:0;overflow:hidden;background:#fff;position:relative;display:flex;flex-direction:column;text-align:left}
+  .ig-grid img{width:100%;aspect-ratio:1;height:auto;object-fit:cover}
+  .ig-grid .lbl{position:static;display:block;background:#f6f6f6;color:#333;font-size:11px;padding:6px 8px;border-radius:0}
+  .modal{position:fixed;inset:0;background:rgba(0,0,0,.72);display:none;align-items:center;justify-content:center;z-index:70;padding:16px}
+  .modal.open{display:flex}
+  .story{width:min(380px,100%);height:min(680px,88vh);border-radius:16px;overflow:hidden;position:relative;background:#111;color:#fff;display:flex;flex-direction:column}
+  .story img.bg{width:100%;flex:1;min-height:0;object-fit:cover}
+  .story-head{position:relative;flex:0 0 auto;background:#111;padding:18px 44px 10px 12px;min-height:58px}
+  .story .bar{position:absolute;top:8px;left:10px;right:10px;height:3px;background:rgba(255,255,255,.35);border-radius:3px}
+  .story .bar i{display:block;height:100%;width:100%;background:#fff;border-radius:3px;animation:fill 5s linear}
+  @keyframes fill{from{width:0}to{width:100%}}
+  .story .who{position:static;display:flex;align-items:center;gap:8px;font-weight:700;font-size:13px}
+  .story .who img{width:32px;height:32px;border-radius:50%;background:#111}
+  .story .cap{position:static;padding:14px 16px 18px;font-family:"Bebas Neue",Impact,sans-serif;font-size:36px;line-height:.95;background:#111}
+  .story .close,.postm .close{position:absolute;top:8px;right:10px;background:transparent;border:0;color:#fff;font-size:28px;z-index:2}
+  .postm{width:min(920px,100%);background:#fff;color:#111;border-radius:8px;overflow:hidden;display:grid;grid-template-columns:1.15fr .85fr;max-height:88vh}
+  .postm .pic{background:#000;display:grid;place-items:center}
+  .postm .pic img{width:100%;height:100%;object-fit:cover;max-height:88vh}
+  .postm .side{display:flex;flex-direction:column;min-width:0}
+  .postm .side header{display:flex;align-items:center;gap:8px;padding:12px;border-bottom:1px solid #eee;font-weight:700}
+  .postm .side header img{width:32px;height:32px;border-radius:50%;background:#111}
+  .postm .body{padding:12px;overflow:auto;font-size:14px;flex:1}
+  .postm .acts{border-top:1px solid #eee;padding:10px 12px}
+  .heart{border:0;background:transparent;font-size:26px;padding:0;line-height:1}
+  .heart.on{color:#ed4956}
+
+  /* TikTok */
+  .tt-wrap{display:flex;justify-content:center;gap:28px;align-items:flex-start;flex-wrap:wrap}
+  .phone{height:min(640px,calc(100vh - 280px));width:auto;aspect-ratio:9/16;max-width:100%;background:#000;border-radius:32px;border:8px solid #1b1d22;overflow:hidden;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+  .phone video{width:100%;height:100%;object-fit:contain;background:#000}
+  .tt-top{position:static;display:flex;justify-content:flex-start;gap:18px;color:#fff;font-weight:700;font-size:15px;margin:14px 0 8px}
+  .tt-top span{opacity:.7}
+  .tt-top span.on{opacity:1;border-bottom:2px solid #fff;padding-bottom:2px}
+  .tt-side{position:static;display:flex;flex-direction:row;align-items:center;gap:12px;color:#fff;flex-wrap:wrap;margin:8px 0}
+  .tt-side button{border:0;background:transparent;color:#fff;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:700}
+  .tt-side .ico{width:46px;height:46px;border-radius:50%;background:rgba(20,22,26,.35);display:grid;place-items:center;font-size:24px}
+  .tt-side button.liked .ico{color:#fe2c55}
+  .disc{width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at center,#d21f2a 0 18%,#111 19% 42%,#333 43% 48%,#111 49%);border:6px solid #222;animation:spin 4s linear infinite}
+  .disc.paused{animation-play-state:paused}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .tt-cap{position:static;color:#fff;margin:8px 0}
+  .tt-cap b{display:block;font-size:15px}
+  .tt-cap p{margin:4px 0;font-size:13px}
+  .soundbtn{position:static;border:0;border-radius:999px;background:#d21f2a;color:#fff;font-weight:800;padding:10px 14px;font-size:13px;box-shadow:0 6px 16px rgba(0,0,0,.35);margin-top:8px}
+  .soundbtn.on{background:#fff;color:#14161a}
+  .navclips{display:none}
+  .phone-col{display:flex;flex-direction:column;align-items:center;gap:10px}
+  .clipnav{display:flex;gap:8px}
+  .clipnav button{border:1px solid #555;background:#1c1f26;color:#fff;border-radius:999px;padding:8px 14px;font-weight:800}
+  .drawer{position:absolute;left:0;right:0;bottom:0;background:#fff;color:#111;border-radius:16px 16px 0 0;transform:translateY(110%);transition:.25s;max-height:62%;display:flex;flex-direction:column;z-index:3;visibility:hidden}
+  .drawer.open{transform:translateY(0);visibility:visible}
+  .drawer h3{margin:0;padding:12px;text-align:center;font-family:Inter,sans-serif;font-size:14px;border-bottom:1px solid #eee}
+  .drawer .list{padding:8px 12px;overflow:auto;font-size:13px}
+  .drawer .list div{padding:8px 0;border-bottom:1px solid #f2f2f2}
+  .drawer .close{position:absolute;right:10px;top:6px;border:0;background:transparent;font-size:22px}
+  .tt-controls{margin-top:8px}
+  .tt-note{max-width:360px;color:#d9d3cb;font-size:14px;padding-top:12px}
+  .tt-note h2{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;font-size:42px;margin:0 0 8px;letter-spacing:.02em}
+  .clipbtns{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+  .clipbtns button{border:1px solid #444;background:#1c1f26;color:#fff;border-radius:8px;padding:8px 10px;font-weight:700}
+
+  /* YouTube */
+  .yt{max-width:1080px;margin:0 auto;background:#0f0f0f;color:#fff;border-radius:12px;overflow:hidden}
+  .yt-head{display:flex;gap:16px;align-items:center;padding:18px;flex-wrap:wrap;background:#181818}
+  .yt-head img{width:84px;height:84px;border-radius:50%;background:#111}
+  .yt-head h1{margin:0;font-family:Inter,sans-serif;font-size:24px;letter-spacing:0}
+  .yt-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:16px}
+  .short{border:0;padding:0;background:#181818;border-radius:12px;overflow:hidden;color:#fff;text-align:left;position:relative}
+  .short img,.short video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+  .short .t{padding:10px;font-weight:700;font-size:14px}
+  .short .t small{display:block;color:#aaa;font-weight:500;margin-top:3px}
+  .yt-player{display:none;padding:16px;gap:16px;grid-template-columns:minmax(240px,360px) 1fr}
+  .yt-player.open{display:grid}
+  .yt-player video{width:100%;border-radius:16px;background:#000;aspect-ratio:9/16;object-fit:cover}
+  .yt-player h2{font-family:Inter,sans-serif;letter-spacing:0;font-size:22px}
+
+  /* Google */
+  .g{max-width:980px;margin:0 auto;background:#fff;color:#202124;border-radius:12px;overflow:hidden}
+  .g-cover{height:220px;position:relative}
+  .g-cover img{width:100%;height:100%;object-fit:cover}
+  .g-body{padding:18px 20px 24px}
+  .g h1{font-family:Inter,sans-serif;margin:0;font-size:28px;letter-spacing:0}
+  .rating{display:flex;gap:8px;align-items:center;margin:6px 0 12px;flex-wrap:wrap}
+  .rating b{font-size:18px}
+  .stars{color:#fbbc04;letter-spacing:1px}
+  .g-actions{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 16px}
+  .g-actions a,.g-actions button{border:1px solid #dadce0;background:#fff;border-radius:999px;padding:8px 14px;font-weight:700;color:#1a73e8;text-decoration:none;font-size:13px}
+  .g-cols{display:grid;grid-template-columns:1.2fr .8fr;gap:16px}
+  .g-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .g-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+  .svc-list{display:flex;flex-wrap:wrap;gap:8px}
+  .svc-list span{background:#f1f3f4;border-radius:999px;padding:6px 10px;font-size:13px}
+  .update{border:1px solid #e8eaed;border-radius:10px;overflow:hidden;margin-top:12px}
+  .update img{width:100%;height:180px;object-fit:cover}
+  .update div{padding:12px}
+
+  /* Nextdoor */
+  .nd{max-width:760px;margin:0 auto;background:#f7f7f5;color:#1a1a1a;border-radius:12px;overflow:hidden}
+  .nd-top{background:#fff;display:flex;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid #e6e6e2}
+  .nd-mark{width:36px;height:36px;border-radius:10px;background:#8ed500;display:grid;place-items:center;font-weight:900;color:#163300}
+  .nd-hero{background:#fff;padding:18px 16px;display:flex;gap:14px;align-items:center;border-bottom:1px solid #ecece8}
+  .nd-hero img{width:78px;height:78px;border-radius:50%;background:#111}
+  .nd-hero h1{margin:0;font-family:Inter,sans-serif;font-size:24px;letter-spacing:0}
+  .nd-post{background:#fff;margin:14px;border-radius:12px;padding:14px;border:1px solid #ecece8}
+  .nd-post img{width:100%;border-radius:8px;margin-top:8px;max-height:380px;object-fit:cover}
+  .nd-actions{display:flex;gap:8px;margin-top:10px}
+  .nd-actions button{border:0;background:#f1f1ee;border-radius:999px;padding:8px 12px;font-weight:700}
+  .nd-actions button.on{background:#e5f6c8;color:#245c00}
+  .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+  .chips span{background:#eef6df;color:#245c00;border-radius:999px;padding:4px 8px;font-size:12px;font-weight:700}
+
+  @media (max-width:800px){
+    .cover-copy{padding-left:140px}
+    .fb-body,.g-cols,.postm,.yt-player.open,.ig-head{grid-template-columns:1fr}
+    .yt-grid{grid-template-columns:1fr 1fr}
+    .cover{height:190px}
+    .cover .cover-copy b{font-size:34px}
+    .avatar{width:108px;height:108px}
+    .ig-av{width:96px;height:96px}
+    .postm{max-height:92vh;overflow:auto}
+    .back{margin-left:0}
+  }
+  @media (max-width:520px){
+    .yt-grid,.g-photos{grid-template-columns:1fr 1fr}
+    .fb-id h1{font-size:22px}
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <img class="logo" src="logo.png" alt="Jim's Custom Trim Shop logo" width="335" height="171">
+    <div class="title">Social Media Preview<small>Jim's Custom Trim Shop · Martinsville</small></div>
+    <a class="back" href="./">Demo Website</a>
+  </div>
+  <div class="plats" role="tablist" aria-label="Platforms">
+    <button class="plat" role="tab" data-view="facebook" aria-selected="true">Facebook</button>
+    <button class="plat" role="tab" data-view="instagram" aria-selected="false">Instagram <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="tiktok" aria-selected="false">TikTok <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="youtube" aria-selected="false">YouTube Shorts <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="google" aria-selected="false">Google</button>
+    <button class="plat" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor <span class="badge">Suggested New Platform</span></button>
+  </div>
+</header>
+
+<main class="stage">
+  <!-- FACEBOOK -->
+  <section class="view on" id="facebook" role="tabpanel">
+    <div class="fb">
+      <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">Search Facebook</div></div>
+      <div class="cover">
+        <img src="hero-truck-seat.jpg" alt="Concept visual used as Facebook cover">
+      </div>
+      <div class="cover-copy"><b>Hand-stitched interiors</b><span>Cars, boats &amp; bikes · Martinsville, IN</span></div>
+      <div class="fb-id">
+        <img class="avatar" src="logo-mark.png" alt="Jim's Custom Trim Shop logo">
+        <div>
+          <h1>Jim's Custom Trim Shop</h1>
+          <div class="meta">318 followers · 100% recommend (8 reviews) · Upholstery shop</div>
+        </div>
+        <div class="fb-actions">
+          <a class="fb-btn blue" href="tel:+17653427085" style="text-decoration:none">Call Now</a>
+          <button class="fb-btn gray" type="button">Message</button>
+        </div>
+      </div>
+      <div class="fb-tabs"><span class="on">Posts</span><span>About</span><span>Reviews</span><span>Photos</span></div>
+      <div class="fb-body">
+        <aside>
+          <div class="card intro">
+            <h2>Intro</h2>
+            <p>Custom automotive upholstery, seat restyles, headliners, boat cushions and motorcycle seats.</p>
+            <p>📍 289 E Morgan St, Martinsville, IN 46151</p>
+            <p>📞 <a href="tel:+17653427085">(765) 342-7085</a></p>
+            <p>🕒 Mon–Fri 9:00 AM–5:00 PM · Closed Sat–Sun</p>
+            <p>🔗 Website: <a href="index.html">Visit the new shop website</a></p>
+            <p class="meta">The website link currently listed on Facebook points to jimscustomtrimshop.com, which now opens an unrelated gambling site. This mockup replaces that link with the new site.</p>
+          </div>
+        </aside>
+        <div>
+          <article class="post" data-likes="46">
+            <div class="post-h"><img src="logo-mark.png" alt=""><div><b>Jim's Custom Trim Shop</b><small>Sample post · concept visual</small></div></div>
+            <p>A late-'70s flat bench seat, restyled with bolsters for comfort and cup holders. Bring us the seat and we'll talk through leather, color and stitching. Call (765) 342-7085.</p>
+            <img class="pic" src="hero-truck-seat.jpg" alt="Concept visual of a restyled bench seat">
+            <div class="post-stats"><span class="like-count">46 likes</span><span class="cmt-count">2 comments</span></div>
+            <div class="post-act"><button type="button" class="like">Like</button><button type="button" class="comment">Comment</button></div>
+            <div class="comments"><div class="cmt"><b>Sample comment</b> · Those bolsters look sharp.</div><div class="cmt"><b>Sample comment</b> · Do you do cup holders on other benches?</div><div class="composer"><input placeholder="Write a comment..." aria-label="Write a comment"><button type="button" class="fb-btn gray sendc">Post</button></div></div>
+          </article>
+          <article class="post" data-likes="31">
+            <div class="post-h"><img src="logo-mark.png" alt=""><div><b>Jim's Custom Trim Shop</b><small>Sample post · concept visual</small></div></div>
+            <p>Headliner sagging? We replace headliners so the top of the interior looks clean and tight again. Weekdays 9 to 5 at 289 E Morgan St.</p>
+            <img class="pic" src="headliner.jpg" alt="Concept visual of a headliner">
+            <div class="post-stats"><span class="like-count">31 likes</span><span class="cmt-count">1 comment</span></div>
+            <div class="post-act"><button type="button" class="like">Like</button><button type="button" class="comment">Comment</button></div>
+            <div class="comments"><div class="cmt"><b>Sample comment</b> · Needed this for my truck.</div><div class="composer"><input placeholder="Write a comment..." aria-label="Write a comment"><button type="button" class="fb-btn gray sendc">Post</button></div></div>
+          </article>
+          <article class="post" data-likes="28">
+            <div class="post-h"><img src="logo-mark.png" alt=""><div><b>Jim's Custom Trim Shop</b><small>Sample post · concept visual</small></div></div>
+            <p>Motorcycle seats, including Harley-Davidson Sportster seats customers have been happy with, plus boat cushions for the water.</p>
+            <img class="pic" src="moto-seat.jpg" alt="Concept visual of a motorcycle seat">
+            <div class="post-stats"><span class="like-count">28 likes</span><span class="cmt-count">1 comment</span></div>
+            <div class="post-act"><button type="button" class="like">Like</button><button type="button" class="comment">Comment</button></div>
+            <div class="comments"><div class="cmt"><b>Sample comment</b> · The diamond stitch is clean.</div><div class="composer"><input placeholder="Write a comment..." aria-label="Write a comment"><button type="button" class="fb-btn gray sendc">Post</button></div></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="view" id="instagram" role="tabpanel">
+    <div class="ig">
+      <div class="ig-head">
+        <div class="ig-av"><img src="logo-mark.png" alt="Jim's Custom Trim Shop logo"></div>
+        <div>
+          <div class="ig-user"><h1>@jimscustomtrim</h1><button class="fb-btn blue" type="button">Follow</button></div>
+          <div class="ig-stats"><span><b>5</b> posts</span><span><b>318</b> followers</span><span><b>42</b> following</span></div>
+          <div class="ig-bio"><b>Jim's Custom Trim Shop</b>Hand-stitched interiors for cars, boats &amp; bikes<br>📍 289 E Morgan St, Martinsville, IN<br>Mon–Fri 9–5 · (765) 342-7085</div>
+        </div>
+      </div>
+      <div class="hls">
+        <button class="hl" data-story="craft-sewing.jpg" data-cap="Auto upholstery"><span class="ring"><img src="craft-sewing.jpg" alt=""></span><span>Auto</span></button>
+        <button class="hl" data-story="boat-cushions.jpg" data-cap="Boat &amp; marine"><span class="ring"><img src="boat-cushions.jpg" alt=""></span><span>Marine</span></button>
+        <button class="hl" data-story="moto-seat.jpg" data-cap="Motorcycle seats"><span class="ring"><img src="moto-seat.jpg" alt=""></span><span>Bikes</span></button>
+        <button class="hl" data-story="headliner.jpg" data-cap="Headliners"><span class="ring"><img src="headliner.jpg" alt=""></span><span>Headliners</span></button>
+        <button class="hl" data-story="hero-truck-seat.jpg" data-cap="Inside the shop"><span class="ring"><img src="logo-mark.png" alt=""></span><span>Shop</span></button>
+      </div>
+      <div class="ig-tabs"><span class="on">POSTS</span><span>REELS</span><span>TAGGED</span></div>
+      <div class="ig-grid">
+        <button type="button" data-img="hero-truck-seat.jpg" data-cap="Late-'70s bench seat restyle with bolsters and cup holders. Concept visual."><img src="hero-truck-seat.jpg" alt="Concept bench seat"><span class="lbl">Concept</span></button>
+        <button type="button" data-img="craft-sewing.jpg" data-cap="Every seam guided by hand. Automotive upholstery and repairs. Concept visual."><img src="craft-sewing.jpg" alt="Concept stitching"><span class="lbl">Concept</span></button>
+        <button type="button" data-img="moto-seat.jpg" data-cap="Diamond-stitched motorcycle seat. Sportster seats are a customer favorite. Concept visual."><img src="moto-seat.jpg" alt="Concept motorcycle seat"><span class="lbl">Concept</span></button>
+        <button type="button" data-img="boat-cushions.jpg" data-cap="Boat cushions with navy piping. Marine upholstery. Concept visual."><img src="boat-cushions.jpg" alt="Concept boat cushions"><span class="lbl">Concept</span></button>
+        <button type="button" data-img="headliner.jpg" data-cap="Headliner replacement for a clean, tight ceiling. Concept visual."><img src="headliner.jpg" alt="Concept headliner"><span class="lbl">Concept</span></button>
+        <button type="button" data-img="craft-sewing.jpg" data-cap="Bar stools, armrests and custom home pieces. Concept visual."><img src="craft-sewing.jpg" alt="Concept custom upholstery"><span class="lbl">Concept</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIKTOK -->
+  <section class="view" id="tiktok" role="tabpanel">
+    <div class="tt-wrap">
+      <div class="phone-col"><div class="phone" id="ttPhone">
+        <video id="ttVideo" autoplay loop muted playsinline poster="tiktok-stitching-poster.jpg" src="tiktok-stitching.mp4"></video>
+        <div class="drawer" id="ttDrawer">
+          <button class="close" id="closeDrawer" type="button" aria-label="Close comments">×</button>
+          <h3>86 comments · sample</h3>
+          <div class="list">
+            <div><b>Sample</b> · The stitching close-up is so satisfying.</div>
+            <div><b>Sample</b> · Need my Sportster seat done.</div>
+            <div><b>Sample</b> · Martinsville shop?</div>
+          </div>
+        </div>
+      </div>
+      <div class="clipnav">
+        <button type="button" id="prevClip">‹ Previous clip</button>
+        <button type="button" id="nextClip">Next clip ›</button>
+      </div>
+      </div>
+      <div class="tt-note">
+        <div class="tt-controls">
+        <div class="tt-top"><span>Following</span><span class="on">For You</span></div>
+        <div class="tt-side">
+          <img src="logo-mark.png" alt="" style="width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:#111">
+          <button type="button" id="ttLike" aria-pressed="false"><span class="ico">♥</span><span id="ttLikeN">1,284</span></button>
+          <button type="button" id="ttComment"><span class="ico">💬</span><span>86</span></button>
+          <button type="button" id="ttShare"><span class="ico">↗</span><span>Share</span></button>
+          <div class="disc paused" id="disc" aria-hidden="true"></div>
+        </div>
+        <div class="tt-cap">
+          <b>@jimscustomtrim</b>
+          <p id="ttCaption">Every stitch by hand. Auto upholstery in Martinsville. #upholstery #martinsville</p>
+          <p>♫ Garage Groove · Jim's Custom Trim Shop</p>
+        </div>
+        <button class="soundbtn" id="soundBtn" type="button">Tap for Music</button>
+
+        </div>
+
+        <h2>TikTok preview</h2>
+        <p>Two looping vertical clips with an original garage-groove track. Video starts muted so it can autoplay. Use <b>Tap for Music</b> to turn sound on, and the arrows to move between clips.</p>
+        <div class="clipbtns">
+          <button type="button" data-clip="0">Clip 1 · Stitching</button>
+          <button type="button" data-clip="1">Clip 2 · Builds</button>
+        </div>
+        <p style="margin-top:12px;color:#b7b1a8">Clips use concept visuals labeled on screen, not footage from the shop.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- YOUTUBE -->
+  <section class="view" id="youtube" role="tabpanel">
+    <div class="yt">
+      <div class="yt-head">
+        <img src="logo-mark.png" alt="Jim's Custom Trim Shop logo">
+        <div>
+          <h1>Jim's Custom Trim Shop</h1>
+          <div style="color:#aaa">@jimscustomtrim · Shorts · Martinsville, IN</div>
+        </div>
+        <button class="fb-btn" style="background:#fff;color:#0f0f0f;margin-left:auto" type="button">Subscribe</button>
+      </div>
+      <div class="yt-grid" id="ytGrid">
+        <button class="short" type="button" data-src="tiktok-builds.mp4" data-title="Martinsville Headliner Replacement">
+          <img src="headliner.jpg" alt="Concept headliner"><div class="t">Martinsville Headliner Replacement<small>Searchable local Short · concept visual</small></div>
+        </button>
+        <button class="short" type="button" data-src="tiktok-stitching.mp4" data-title="Custom Bench Seat Restyle">
+          <img src="hero-truck-seat.jpg" alt="Concept bench seat"><div class="t">Custom Bench Seat Restyle<small>Bolsters and cup holders · concept visual</small></div>
+        </button>
+        <button class="short" type="button" data-src="tiktok-stitching.mp4" data-title="Motorcycle Seat Stitching in Martinsville">
+          <img src="moto-seat.jpg" alt="Concept motorcycle seat"><div class="t">Motorcycle Seat Stitching in Martinsville<small>Harley Sportster seats · concept visual</small></div>
+        </button>
+      </div>
+      <div class="yt-player" id="ytPlayer">
+        <video id="ytVideo" controls loop playsinline muted poster="tiktok-builds-poster.jpg"></video>
+        <div>
+          <h2 id="ytTitle">Short</h2>
+          <p style="color:#ccc">Vertical Short mockup. Press play if the clip is paused. Audio is the same garage-groove track used on TikTok.</p>
+          <button class="fb-btn gray" type="button" id="ytBack">Back to Shorts</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE -->
+  <section class="view" id="google" role="tabpanel">
+    <div class="g">
+      <div class="g-cover"><img src="craft-sewing.jpg" alt="Concept visual for Google Business Profile cover"></div>
+      <div class="g-body">
+        <div style="display:flex;gap:12px;align-items:center">
+          <img src="logo-mark.png" alt="" style="width:64px;height:64px;border-radius:50%;background:#111">
+          <div>
+            <h1>Jim's Custom Trim Shop Inc</h1>
+            <div class="rating"><b>4.9</b><span class="stars">★★★★★</span><span>55 ratings on LocalityBiz</span></div>
+          </div>
+        </div>
+        <div class="g-actions">
+          <a href="tel:+17653427085">Call (765) 342-7085</a>
+          <a href="quote.html">Website</a>
+          <button type="button">Directions</button>
+        </div>
+        <div class="g-cols">
+          <div>
+            <h2 style="font-family:Inter,sans-serif;font-size:18px;letter-spacing:0">Services</h2>
+            <div class="svc-list">
+              <span>Automotive upholstery &amp; repairs</span>
+              <span>Custom leather &amp; seat restyles</span>
+              <span>Headliner replacement</span>
+              <span>Boat &amp; marine upholstery</span>
+              <span>Motorcycle seats</span>
+              <span>Residential / custom upholstery</span>
+            </div>
+            <div class="update">
+              <img src="headliner.jpg" alt="Concept visual of a headliner">
+              <div><b>Weekly update · Headliner replacement</b><p style="margin:6px 0 0">Sagging headliner? Stop by 289 E Morgan St, Monday–Friday, 9:00 AM–5:00 PM. Concept visual for this demo.</p></div>
+            </div>
+          </div>
+          <div>
+            <p><b>289 E Morgan St</b><br>Martinsville, IN 46151<br>Near E Morgan St &amp; N Wayne St</p>
+            <p>Monday–Friday: 9:00 AM–5:00 PM<br>Saturday–Sunday: Closed</p>
+            <p>100% recommend on Facebook (8 reviews).</p>
+            <div class="g-photos">
+              <img src="hero-truck-seat.jpg" alt="Concept seat">
+              <img src="boat-cushions.jpg" alt="Concept boat cushions">
+              <img src="moto-seat.jpg" alt="Concept motorcycle seat">
+              <img src="headliner.jpg" alt="Concept headliner">
+              <img src="craft-sewing.jpg" alt="Concept stitching">
+              <img src="hero-truck-seat.jpg" alt="Concept seat">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXTDOOR -->
+  <section class="view" id="nextdoor" role="tabpanel">
+    <div class="nd">
+      <div class="nd-top"><div class="nd-mark">N</div><b>Nextdoor</b><span style="color:#666;margin-left:auto">Martinsville</span></div>
+      <div class="nd-hero">
+        <img src="logo-mark.png" alt="Jim's Custom Trim Shop logo">
+        <div>
+          <h1>Jim's Custom Trim Shop</h1>
+          <div>Upholstery · 289 E Morgan St, Martinsville</div>
+          <div class="chips"><span>Martinsville</span><span>Mooresville</span><span>Plainfield</span></div>
+        </div>
+      </div>
+      <article class="nd-post">
+        <b>Neighborhood recommendation</b>
+        <p>Looking for someone local to redo a bench seat, headliner or boat cushions? Jim's Custom Trim Shop on E Morgan St is rated 4.9 from 55 ratings. Call (765) 342-7085, weekdays 9 to 5.</p>
+        <img src="hero-truck-seat.jpg" alt="Concept visual of a bench seat">
+        <div class="nd-actions">
+          <button type="button" id="ndLike">Recommend</button>
+          <button type="button">Share</button>
+        </div>
+        <p style="color:#666;font-size:13px">Sample neighborhood post for the demo. Photo is a concept visual.</p>
+      </article>
+      <article class="nd-post">
+        <b>From the business</b>
+        <p>We work on auto upholstery, custom seat restyles, headliners, marine cushions, motorcycle seats and home pieces like bar stools. Neighbors in Martinsville, Mooresville and Plainfield are welcome to stop by.</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="storyModal" role="dialog" aria-modal="true">
+  <div class="story">
+    <div class="story-head">
+      <div class="bar"><i></i></div>
+      <div class="who"><img src="logo-mark.png" alt=""><span>jimscustomtrim</span></div>
+      <button class="close" type="button" aria-label="Close story">×</button>
+    </div>
+    <img class="bg" id="storyImg" alt="">
+    <div class="cap" id="storyCap"></div>
+  </div>
+</div>
+<div class="modal" id="postModal" role="dialog" aria-modal="true">
+  <div class="postm">
+    <div class="pic"><img id="postImg" alt=""></div>
+    <div class="side">
+      <header><img src="logo-mark.png" alt=""><span>jimscustomtrim</span><button class="close" type="button" aria-label="Close post" style="position:static;margin-left:auto;color:#111">×</button></header>
+      <div class="body" id="postCap"></div>
+      <div class="acts"><button class="heart" id="igHeart" type="button" aria-pressed="false">♡</button> <span id="igLikes">128 likes</span></div>
+    </div>
+  </div>
+</div>
+
+<footer class="price">$750 site live + $99/mo hosted &amp; updated, or $179/mo with social media management</footer>
+
+<script>
+  const views = [...document.querySelectorAll('.view')];
+  const plats = [...document.querySelectorAll('.plat')];
+  const video = document.getElementById('ttVideo');
+  function show(id){
+    views.forEach(v => v.classList.toggle('on', v.id === id));
+    plats.forEach(p => p.setAttribute('aria-selected', p.dataset.view === id ? 'true' : 'false'));
+    if (id === 'tiktok') { video.play().catch(()=>{}); }
+    else { video.pause(); }
+    history.replaceState(null, '', '#' + id); window.scrollTo(0,0);
+  }
+  plats.forEach(p => p.addEventListener('click', () => show(p.dataset.view)));
+  const start = (location.hash || '#facebook').slice(1);
+  if (document.getElementById(start)) show(start); window.scrollTo(0,0);
+
+  // Facebook like/comment
+  document.querySelectorAll('.post').forEach(post => {
+    const like = post.querySelector('.like');
+    const count = post.querySelector('.like-count');
+    let n = Number(post.dataset.likes);
+    let liked = false;
+    like.addEventListener('click', () => {
+      liked = !liked;
+      n += liked ? 1 : -1;
+      like.classList.toggle('liked', liked);
+      like.textContent = liked ? 'Liked' : 'Like';
+      count.textContent = n + ' likes';
+    });
+    const box = post.querySelector('.comments');
+    post.querySelector('.comment').addEventListener('click', () => box.classList.toggle('open'));
+    const input = box.querySelector('input');
+    box.querySelector('.sendc').addEventListener('click', () => {
+      const t = input.value.trim();
+      if (!t) return;
+      const d = document.createElement('div');
+      d.className = 'cmt';
+      d.innerHTML = '<b>You</b> · ';
+      d.append(t);
+      box.insertBefore(d, box.querySelector('.composer'));
+      input.value = '';
+      const cc = post.querySelector('.cmt-count');
+      const cur = parseInt(cc.textContent, 10) + 1;
+      cc.textContent = cur + (cur === 1 ? ' comment' : ' comments');
+    });
+  });
+
+  // stories
+  const storyModal = document.getElementById('storyModal');
+  document.querySelectorAll('.hl').forEach(h => h.addEventListener('click', () => {
+    document.getElementById('storyImg').src = h.dataset.story;
+    document.getElementById('storyCap').innerHTML = h.dataset.cap;
+    storyModal.classList.add('open');
+  }));
+  storyModal.querySelector('.close').addEventListener('click', () => storyModal.classList.remove('open'));
+  storyModal.addEventListener('click', e => { if (e.target === storyModal) storyModal.classList.remove('open'); });
+
+  // instagram posts
+  const postModal = document.getElementById('postModal');
+  const heart = document.getElementById('igHeart');
+  let igLiked = false;
+  document.querySelectorAll('.ig-grid button').forEach(b => b.addEventListener('click', () => {
+    document.getElementById('postImg').src = b.dataset.img;
+    document.getElementById('postCap').textContent = b.dataset.cap;
+    igLiked = false;
+    heart.classList.remove('on');
+    heart.textContent = '♡';
+    heart.setAttribute('aria-pressed','false');
+    document.getElementById('igLikes').textContent = '128 likes';
+    postModal.classList.add('open');
+  }));
+  heart.addEventListener('click', () => {
+    igLiked = !igLiked;
+    heart.classList.toggle('on', igLiked);
+    heart.textContent = igLiked ? '♥' : '♡';
+    heart.setAttribute('aria-pressed', igLiked ? 'true' : 'false');
+    document.getElementById('igLikes').textContent = (igLiked ? 129 : 128) + ' likes';
+  });
+  postModal.querySelector('.close').addEventListener('click', () => postModal.classList.remove('open'));
+  postModal.addEventListener('click', e => { if (e.target === postModal) postModal.classList.remove('open'); });
+
+  // tiktok
+  const clips = [
+    {src:'tiktok-stitching.mp4', poster:'tiktok-stitching-poster.jpg', cap:"Every stitch by hand. Auto upholstery in Martinsville. #upholstery #martinsville"},
+    {src:'tiktok-builds.mp4', poster:'tiktok-builds-poster.jpg', cap:"Headliners, boat cushions and custom seats. Jim's Custom Trim Shop. #martinsville"}
+  ];
+  let clip = 0;
+  let soundOn = false;
+  const soundBtn = document.getElementById('soundBtn');
+  const disc = document.getElementById('disc');
+  function loadClip(i){
+    clip = (i + clips.length) % clips.length;
+    video.src = clips[clip].src;
+    video.poster = clips[clip].poster;
+    video.muted = !soundOn;
+    document.getElementById('ttCaption').textContent = clips[clip].cap;
+    video.play().catch(()=>{});
+  }
+  document.getElementById('nextClip').addEventListener('click', () => loadClip(clip+1));
+  document.getElementById('prevClip').addEventListener('click', () => loadClip(clip-1));
+  document.querySelectorAll('[data-clip]').forEach(b => b.addEventListener('click', () => loadClip(Number(b.dataset.clip))));
+  soundBtn.addEventListener('click', () => {
+    soundOn = !soundOn;
+    video.muted = !soundOn;
+    soundBtn.classList.toggle('on', soundOn);
+    soundBtn.textContent = soundOn ? 'Sound ON' : 'Sound OFF';
+    disc.classList.toggle('paused', !soundOn);
+    video.play().catch(()=>{});
+  });
+  const likeBtn = document.getElementById('ttLike');
+  let ttLiked = false;
+  likeBtn.addEventListener('click', () => {
+    ttLiked = !ttLiked;
+    likeBtn.classList.toggle('liked', ttLiked);
+    likeBtn.setAttribute('aria-pressed', ttLiked ? 'true' : 'false');
+    document.getElementById('ttLikeN').textContent = ttLiked ? '1,285' : '1,284';
+  });
+  const drawer = document.getElementById('ttDrawer');
+  document.getElementById('ttComment').addEventListener('click', () => drawer.classList.toggle('open'));
+  document.getElementById('closeDrawer').addEventListener('click', () => drawer.classList.remove('open'));
+
+  // youtube
+  const ytPlayer = document.getElementById('ytPlayer');
+  const ytVideo = document.getElementById('ytVideo');
+  document.querySelectorAll('.short').forEach(s => s.addEventListener('click', () => {
+    document.getElementById('ytGrid').style.display = 'none';
+    ytPlayer.classList.add('open');
+    document.getElementById('ytTitle').textContent = s.dataset.title;
+    ytVideo.src = s.dataset.src;
+    ytVideo.muted = false;
+    ytVideo.play().catch(()=>{ ytVideo.muted = true; ytVideo.play().catch(()=>{}); });
+  }));
+  document.getElementById('ytBack').addEventListener('click', () => {
+    ytVideo.pause();
+    ytPlayer.classList.remove('open');
+    document.getElementById('ytGrid').style.display = '';
+  });
+
+  document.getElementById('ndLike').addEventListener('click', function(){
+    this.classList.toggle('on');
+    this.textContent = this.classList.contains('on') ? 'Recommended' : 'Recommend';
+  });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      storyModal.classList.remove('open');
+      postModal.classList.remove('open');
+    }
+  });
+</script>
+</body>
+</html>

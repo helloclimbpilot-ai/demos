@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events &amp; Mobile Trailer | Frigid Frog &amp; More, Plainfield</title>
+<meta name="description" content="Book the Frigid Frog &amp; More mobile shaved ice trailer for school, church, sports, birthday, and wedding events.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="demo-bar">Demo preview for <b>Frigid Frog &amp; More</b> · Prepared by Justin Posey · Not the live website · Photos are illustrative</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Frigid Frog &amp; More logo"><span><b>Frigid Frog &amp; More</b><small>Plainfield, Indiana</small></span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html" class="active" aria-current="page">Events &amp; Trailer</a>
+      <a href="visit.html">About &amp; Visit</a>
+      <a class="social-btn" href="social-pitch.html">Social Media Mockups →</a>
+    </nav>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Events &amp; Trailer</div>
+      <div class="kicker">Catering &amp; events</div>
+      <h1>Bring the Frog to your event</h1>
+      <p>The Frigid Frog mobile trailer shows up at school, church, and sporting events around Hendricks County — plus birthdays and backyard celebrations.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div class="photo"><img src="hero-treats.jpg" alt="Colorful shaved ice and treats served at events"></div>
+      <div>
+        <div class="kicker">The mobile trailer</div>
+        <h2>Shaved ice on wheels</h2>
+        <p class="sub">Keith &amp; Chrisy take the treats beyond Main Street. One customer review says it best: the trailer came out to a backyard summer wedding reception in Mooresville, “arrived early,” and “was a huge hit.”</p>
+        <ul class="checks">
+          <li>Shaved ice with a big selection of syrup flavors</li>
+          <li>Great for school field days, church events, and sports tournaments</li>
+          <li>Birthday parties, weddings, and backyard celebrations</li>
+          <li>Catering requests handled by email at frigidfrogandmore@gmail.com</li>
+        </ul>
+        <div class="cta-row" style="margin-top:24px"><a class="btn btn-red" href="#inquiry">Start an Inquiry</a><a class="btn btn-ghost" href="menu.html">See the Menu</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:var(--soft)">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker">Perfect for</div><h2>Events we can sweeten</h2></div></div>
+      <div class="event-types">
+        <div class="etype"><div class="icon-bubble">🏫</div><h3>Schools</h3><p>Field days, end-of-year parties, and fundraisers.</p></div>
+        <div class="etype"><div class="icon-bubble">⛪</div><h3>Churches</h3><p>Festivals, VBS, and community gatherings.</p></div>
+        <div class="etype"><div class="icon-bubble">🏆</div><h3>Sports</h3><p>Games, tournaments, and team celebrations.</p></div>
+        <div class="etype"><div class="icon-bubble">🎂</div><h3>Birthdays &amp; Weddings</h3><p>Backyard parties and receptions.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker">How it works</div><h2>Booking in four easy steps</h2></div></div>
+      <div class="steps">
+        <div class="step"><h3>Send an inquiry</h3><p>Share your date, location, guest count, and event type.</p></div>
+        <div class="step"><h3>Plan the details</h3><p>Talk through timing, flavors, and setup with the shop.</p></div>
+        <div class="step"><h3>We arrive early</h3><p>The trailer shows up ready to serve your guests.</p></div>
+        <div class="step"><h3>Enjoy!</h3><p>Cool treats for everyone — a hit with kids and grown-ups.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inquiry" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker">Catering inquiry</div><h2>Request the trailer</h2><p class="sub">Fill out the form and the shop can follow up with availability.</p></div></div>
+      <div class="split inquiry-split" style="align-items:start">
+        <form class="form-card" id="inquiryForm" novalidate>
+          <div class="form-grid">
+            <label>Name<input name="name" placeholder="Your name" required></label>
+            <label>Phone<input name="phone" type="tel" placeholder="(317) 555-0123"></label>
+            <label>Email<input name="email" type="email" placeholder="you@example.com" required></label>
+            <label>Event type
+              <select name="type">
+                <option>Birthday party</option>
+                <option>School event</option>
+                <option>Church event</option>
+                <option>Sporting event</option>
+                <option>Wedding or backyard celebration</option>
+                <option>Something else</option>
+              </select>
+            </label>
+            <label>Event date<input name="date" type="date"></label>
+            <label>Guest count<input name="guests" type="number" min="1" placeholder="Approx. guests"></label>
+            <label class="full">Event location<input name="location" placeholder="City or venue"></label>
+            <label class="full">Details<textarea name="details" placeholder="Tell us about the event, flavors, or trailer needs"></textarea></label>
+          </div>
+          <div class="form-foot">
+            <button class="btn btn-red" type="submit">Send Inquiry</button>
+            <span class="note">Demo preview — submissions are not delivered.</span>
+          </div>
+          <div class="ok" id="ok" role="status">Thanks<span id="okName"></span>! On the live site, this inquiry would go straight to frigidfrogandmore@gmail.com.</div>
+        </form>
+        <aside class="side-card">
+          <h3>Prefer to reach out directly?</h3>
+          <p>The shop’s menu page invites catering requests by email.</p>
+          <div class="side-row"><span>✉️</span><a href="mailto:frigidfrogandmore@gmail.com">frigidfrogandmore@gmail.com</a></div>
+          <div class="side-row"><span>📞</span><a href="tel:+13174092475">(317) 409-2475</a></div>
+          <div class="side-row"><span>📍</span><span style="font-size:16px">303 E. Main St., Plainfield, IN 46168</span></div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand"><img src="logo.png" alt="Frigid Frog &amp; More logo"><div><strong>Frigid Frog &amp; More</strong><div>Ice cream · Shaved ice · Cotton candy · Popcorn</div></div></div>
+      <p style="margin-top:14px">Family-owned by Keith &amp; Chrisy Frazier since 2022, inside a historic 1874 house on U.S. 40.</p>
+    </div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events &amp; Trailer</a><a href="visit.html">About &amp; Visit</a></div>
+    <div><h4>Visit</h4><a href="visit.html">303 E. Main St.<br>Plainfield, IN 46168</a><a href="tel:+13174092475">(317) 409-2475</a><a href="mailto:frigidfrogandmore@gmail.com">frigidfrogandmore@gmail.com</a></div>
+    <div><h4>Hours</h4><div>Monday · Closed</div><div>Tue–Thu &amp; Sun · 12–8 PM</div><div>Fri–Sat · 12–9 PM</div><a href="social-pitch.html" style="margin-top:10px;color:#ffc83d">See the Social Media Mockups →</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>Demo website preview prepared by Justin Posey · Not affiliated as the official live site</span><span>$750 site live · $99/mo hosted &amp; updated · $179/mo with social media management</span></div>
+</footer>
+<div class="stripe" aria-hidden="true"></div>
+<script>
+  (function(){
+    var b=document.getElementById('burger'), n=document.getElementById('links');
+    if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  })();
+</script>
+<script>
+(function(){
+  var f=document.getElementById('inquiryForm');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var name=(f.elements['name'].value||'').trim();
+    document.getElementById('okName').textContent = name ? ', '+name.split(' ')[0] : '';
+    var ok=document.getElementById('ok'); ok.style.display='block';
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Menu &amp; Flavor of the Month | Frigid Frog &amp; More, Plainfield</title>
+<meta name="description" content="Menu for Frigid Frog &amp; More: shaved ice, ice cream, shakes, açaí bowls, boba, popcorn, and cotton candy.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="demo-bar">Demo preview for <b>Frigid Frog &amp; More</b> · Prepared by Justin Posey · Not the live website · Photos are illustrative</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><img src="logo.png" alt="Frigid Frog &amp; More logo"><span><b>Frigid Frog &amp; More</b><small>Plainfield, Indiana</small></span></a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="menu.html" class="active" aria-current="page">Menu</a>
+      <a href="events.html">Events &amp; Trailer</a>
+      <a href="visit.html">About &amp; Visit</a>
+      <a class="social-btn" href="social-pitch.html">Social Media Mockups →</a>
+    </nav>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="crumbs"><a href="index.html">Home</a> / Menu</div>
+      <div class="kicker">Our menu</div>
+      <h1>Pick your flavor</h1>
+      <p>Shaved ice with 30+ flavors, ice cream, shakes, Dole pineapple, açaí bowls, boba, gourmet popcorn, cotton candy, and the Frog in a Blender.</p>
+    </div>
+  </section>
+
+  <section style="padding-bottom:40px">
+    <div class="wrap">
+      <div class="fotm">
+        <div class="img">
+          <img src="flavor-of-month.jpg" alt="Bird of Paradise shaved ice topped with mango and pineapple">
+          <div class="ribbon">★ Flavor of the Month</div>
+        </div>
+        <div class="txt">
+          <div class="kicker">This month’s spotlight</div>
+          <h2>Bird of Paradise</h2>
+          <p class="sub">A tropical shaved ice favorite: piña colada, mango, and banana syrups layered over fluffy shaved ice and finished with fresh mango chunks and a pineapple wedge.</p>
+          <div class="flavors"><span class="chip y">Piña colada</span><span class="chip y">Mango</span><span class="chip y">Banana</span><span class="chip">Fresh fruit topping</span></div>
+          <div class="cta-row"><a class="btn btn-blue" href="visit.html">Find Us on Main St.</a><a class="btn btn-ghost" href="events.html">Bring it to your event</a></div>
+          <span class="note">Illustrative preview image. Flavor name and description come from the shop’s published flavor list.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top:30px">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker">Full lineup</div><h2>Browse the menu</h2><p class="sub">Tap a category to filter.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab active" data-cat="all" role="tab" aria-selected="true">All</button>
+        <button class="tab" data-cat="shaved" role="tab" aria-selected="false">Shaved Ice</button>
+        <button class="tab" data-cat="cream" role="tab" aria-selected="false">Ice Cream &amp; Shakes</button>
+        <button class="tab" data-cat="acai" role="tab" aria-selected="false">Açaí &amp; Boba</button>
+        <button class="tab" data-cat="snacks" role="tab" aria-selected="false">Snacks &amp; Popcorn</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <article class="mcard" data-cat="shaved"><div class="top"><div class="icon-bubble" style="--tint:#e6f0fb">🍧</div><span class="cat">Shaved Ice</span></div><div class="body"><h3>Shaved Ice</h3><p>Fluffy shaved ice with a rainbow of syrups, in sizes from Tadpole to Bullfrog on published menus.</p><div class="chips"><span class="chip">30+ flavors</span><span class="chip">Tadpole → Bullfrog</span></div></div></article>
+        <article class="mcard" data-cat="shaved"><div class="top"><div class="icon-bubble" style="--tint:#fdeaf0">🍓</div><span class="cat">Shaved Ice</span></div><div class="body"><h3>Strawberry Mango Blueberry</h3><p>A customer favorite combination called out in local reviews.</p><div class="chips"><span class="chip r">Customer favorite</span></div></div></article>
+        <article class="mcard" data-cat="shaved"><div class="top"><div class="icon-bubble" style="--tint:#fff4d6">🦜</div><span class="cat">Shaved Ice</span></div><div class="body"><h3>Bird of Paradise</h3><p>Piña colada, mango &amp; banana. This month’s Flavor of the Month spotlight.</p><div class="chips"><span class="chip y">Flavor of the Month</span></div></div></article>
+        <article class="mcard" data-cat="shaved"><div class="top"><div class="icon-bubble" style="--tint:#e6f0fb">🐸</div><span class="cat">Signature</span></div><div class="body"><h3>Frog in a Blender</h3><p>A signature Frigid Frog treat named on the shop’s flavor lineup.</p><div class="chips"><span class="chip">Signature</span></div></div></article>
+        <article class="mcard" data-cat="cream"><div class="top"><div class="icon-bubble" style="--tint:#fdeaf0">🍦</div><span class="cat">Ice Cream</span></div><div class="body"><h3>Ice Cream</h3><p>Premium scoops, including Barbie and Strawberry Shortcake, with flavors that rotate regularly.</p><div class="chips"><span class="chip">Barbie</span><span class="chip">Strawberry Shortcake</span></div></div></article>
+        <article class="mcard" data-cat="cream"><div class="top"><div class="icon-bubble" style="--tint:#fff4d6">🥤</div><span class="cat">Shakes</span></div><div class="body"><h3>Shakes</h3><p>Creamy shakes, listed on the shop menu alongside the frozen treats.</p></div></article>
+        <article class="mcard" data-cat="cream"><div class="top"><div class="icon-bubble" style="--tint:#fff4d6">🍍</div><span class="cat">Dole</span></div><div class="body"><h3>Dole Pineapple</h3><p>Dole Pineapple soft serve, a refreshing non-dairy favorite on the menu.</p></div></article>
+        <article class="mcard" data-cat="cream"><div class="top"><div class="icon-bubble" style="--tint:#f1e9dc">🍺</div><span class="cat">Floats</span></div><div class="body"><h3>Root Beer Floats</h3><p>Classic root beer floats, mentioned by customers in reviews.</p></div></article>
+        <article class="mcard" data-cat="acai"><div class="top"><div class="icon-bubble" style="--tint:#efe8fb">🫐</div><span class="cat">Açaí</span></div><div class="body"><h3>Açaí Bowls</h3><p>Added to the lineup in March 2025, topped with fresh fruit and granola.</p><div class="chips"><span class="chip">New in 2025</span></div></div></article>
+        <article class="mcard" data-cat="acai"><div class="top"><div class="icon-bubble" style="--tint:#f1e9dc">🧋</div><span class="cat">Boba</span></div><div class="body"><h3>Boba</h3><p>Boba drinks, listed on the current menu next to the frozen treats.</p></div></article>
+        <article class="mcard" data-cat="snacks"><div class="top"><div class="icon-bubble" style="--tint:#fff4d6">🍿</div><span class="cat">Popcorn</span></div><div class="body"><h3>Gourmet Popcorn</h3><p>Pop! Gourmet Popcorn, including Chicago Mix and Caramel Chocolate Drizzle.</p><div class="chips"><span class="chip y">Chicago Mix</span><span class="chip">Caramel Chocolate Drizzle</span></div></div></article>
+        <article class="mcard" data-cat="snacks"><div class="top"><div class="icon-bubble" style="--tint:#fdeaf0">🍬</div><span class="cat">Cotton Candy</span></div><div class="body"><h3>Cotton Candy</h3><p>Gourmet cotton candy, part of the “&amp; More” families love.</p></div></article>
+      </div>
+      <p class="note" style="margin-top:18px">Offerings come from the shop’s own menu page, plus flavors and favorites named in local coverage and reviews. Prices are left off this preview so the shop can confirm current pricing.</p>
+    </div>
+  </section>
+
+  <section style="background:var(--soft)">
+    <div class="wrap">
+      <div class="sec-head"><div><div class="kicker">Flavor guide</div><h2>Named shaved ice flavors</h2><p class="sub">A few of the 30+ flavors from published menus and guest favorites.</p></div></div>
+      <div class="flavor-list">
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#f9a8d4,#fde68a)"></div><div><b>Barbie</b><span>Wedding cake &amp; cotton candy</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#fde68a,#fef3c7)"></div><div><b>Belle</b><span>Butter cream &amp; wedding cake</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#fbbf24,#fb923c)"></div><div><b>Bird of Paradise</b><span>Piña colada, mango &amp; banana</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#3b82f6,#ef4444)"></div><div><b>Captain America</b><span>Blue raspberry, cherry &amp; silver fox</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#a855f7,#84cc16)"></div><div><b>Dora the Explorer</b><span>Grape &amp; cherry limeade</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#f43f5e,#f59e0b,#3b82f6)"></div><div><b>Strawberry Mango Blueberry</b><span>Customer favorite</span></div></div>
+        <div class="fl"><div class="sw" style="--c:#4338ca"></div><div><b>Black Raspberry</b><span>Classic syrup flavor</span></div></div>
+        <div class="fl"><div class="sw" style="--c:#bef264"></div><div><b>Key Lime Pie</b><span>Tart and creamy</span></div></div>
+        <div class="fl"><div class="sw" style="--c:#e11d48"></div><div><b>Razzberry Rendezvous</b><span>Raspberry blend</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#22c55e,#92400e)"></div><div><b>Sea Turtle</b><span>Named flavor</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,#16a34a,#0249cf)"></div><div><b>Frog in a Blender</b><span>Signature treat</span></div></div>
+        <div class="fl"><div class="sw" style="--c:linear-gradient(135deg,var(--s1),var(--s2),var(--s3),var(--s4),var(--s5))"></div><div><b>…and many more</b><span>30+ flavors in the shop</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <div><h2>Planning a party?</h2><p>The menu page invites catering requests by email — the trailer comes to you.</p></div>
+        <div class="cta-row"><a class="btn btn-yellow" href="events.html">Events &amp; Trailer →</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site">
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand"><img src="logo.png" alt="Frigid Frog &amp; More logo"><div><strong>Frigid Frog &amp; More</strong><div>Ice cream · Shaved ice · Cotton candy · Popcorn</div></div></div>
+      <p style="margin-top:14px">Family-owned by Keith &amp; Chrisy Frazier since 2022, inside a historic 1874 house on U.S. 40.</p>
+    </div>
+    <div><h4>Explore</h4><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events &amp; Trailer</a><a href="visit.html">About &amp; Visit</a></div>
+    <div><h4>Visit</h4><a href="visit.html">303 E. Main St.<br>Plainfield, IN 46168</a><a href="tel:+13174092475">(317) 409-2475</a><a href="mailto:frigidfrogandmore@gmail.com">frigidfrogandmore@gmail.com</a></div>
+    <div><h4>Hours</h4><div>Monday · Closed</div><div>Tue–Thu &amp; Sun · 12–8 PM</div><div>Fri–Sat · 12–9 PM</div><a href="social-pitch.html" style="margin-top:10px;color:#ffc83d">See the Social Media Mockups →</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>Demo website preview prepared by Justin Posey · Not affiliated as the official live site</span><span>$750 site live · $99/mo hosted &amp; updated · $179/mo with social media management</span></div>
+</footer>
+<div class="stripe" aria-hidden="true"></div>
+<script>
+  (function(){
+    var b=document.getElementById('burger'), n=document.getElementById('links');
+    if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  })();
+</script>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  var cards=[].slice.call(document.querySelectorAll('#menuGrid .mcard'));
+  tabs.forEach(function(t){t.addEventListener('click',function(){
+    tabs.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+    t.classList.add('active');t.setAttribute('aria-selected','true');
+    var c=t.getAttribute('data-cat');
+    cards.forEach(function(card){card.hidden = !(c==='all' || card.getAttribute('data-cat')===c);});
+  });});
+})();
+</script>
+</body>
+</html>

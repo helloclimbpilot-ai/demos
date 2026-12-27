@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Mockups | The Side Door Pub &amp; Stage</title>
+<meta name="description" content="Clickable social media mockups for The Side Door Pub and Stage in Plainfield: Facebook, Instagram, TikTok, Google, YouTube Shorts, and Nextdoor.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#140e1c;--night:#0c0912;--purple:#6d2bd1;--neon:#ff3b4a;--amber:#f0b429;--cream:#f6f0e6;--line:#e4d9c8;--muted:#5e5568}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Source Sans 3","Segoe UI",Arial,sans-serif;background:#efe7db;color:#241c2c;font-size:16px;line-height:1.5;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.03em;margin:0 0 8px;line-height:1}
+.demo-bar{background:var(--night);color:#efe8f8;text-align:center;font-size:13.5px;padding:7px 14px}
+.demo-bar b{color:#fff}
+header.top{position:static;background:#fffdf9;border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top .logo{height:32px;width:auto;max-width:min(360px,70vw)}
+.top .title{font-weight:700;font-size:15px;color:var(--muted);flex:1;min-width:160px}
+.back{text-decoration:none;background:var(--ink);color:#fff;font-weight:800;border-radius:999px;padding:10px 18px}
+.plats{max-width:1180px;margin:0 auto;padding:14px 20px 8px;display:flex;gap:8px;flex-wrap:wrap}
+.plat{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:14px;padding:8px 14px;font-weight:800;font-size:15px;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.plat .badge{font-size:10.5px;font-weight:800;letter-spacing:.04em;text-transform:uppercase;color:#b42332;margin-top:2px}
+.plat[aria-selected="true"]{background:var(--ink);color:#fff}
+.plat[aria-selected="true"] .badge{color:var(--amber)}
+.neon-line{height:6px;background:linear-gradient(90deg,var(--purple) 0 38%,var(--neon) 38% 72%,var(--amber) 72%)}
+.intro{max-width:1180px;margin:0 auto;padding:16px 20px 0;color:#3d3448}
+.intro p{margin:0}
+main.stage{max-width:1180px;margin:0 auto;padding:16px 20px 50px}
+.view{display:none}
+.view.on{display:block}
+.note{background:#fffdf9;border:1px solid var(--line);border-left:5px solid var(--purple);border-radius:12px;padding:12px 16px;margin:0 0 16px;color:#3d3448;font-size:15px}
+.note b{color:var(--ink)}
+.cap{display:block;padding:8px 14px;font-size:12.5px;font-weight:700;color:var(--muted);background:#faf7f1;border-top:1px solid #eee6d8}
+
+/* facebook */
+.fb{max-width:980px;margin:0 auto;background:#f0f2f5;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:Helvetica,Arial,sans-serif}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;flex:1}
+.cover{background:#111}
+.cover img{width:100%;height:280px;object-fit:cover;object-position:center 40%}
+.fb-id{background:#fff;padding:0 22px 16px;display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.fb-av{width:360px;max-width:100%;height:auto;border-radius:12px;border:3px solid #fff;margin-top:-28px;object-fit:contain;background:#f6f0e6;padding:10px 12px;box-shadow:0 2px 8px rgba(0,0,0,.12)}
+.fb-id h2{font-family:Helvetica,Arial,sans-serif;font-size:28px;font-weight:800;letter-spacing:0;margin:12px 0 2px}
+.fb-id .meta{color:#65676b;font-size:14px}
+.fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px}
+.fb-actions button{border:0;border-radius:8px;padding:8px 14px;font-weight:700}
+.fb-actions .pri{background:#1877f2;color:#fff}
+.fb-actions .sec{background:#e4e6eb}
+.fb-tabs{background:#fff;border-top:1px solid #dddfe2;display:flex;gap:4px;padding:0 16px;flex-wrap:wrap}
+.fb-tabs button{border:0;background:none;padding:14px 12px;font-weight:700;color:#65676b;border-bottom:3px solid transparent}
+.fb-tabs button.on{color:#1877f2;border-bottom-color:#1877f2}
+.fb-body{display:grid;grid-template-columns:320px minmax(0,1fr);gap:16px;padding:16px}
+.fb-card,.post{background:#fff;border-radius:10px;box-shadow:0 1px 2px rgba(0,0,0,.1);padding:14px}
+.post{margin-bottom:14px}
+.post .who{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.post .who img{width:148px;height:auto;border-radius:8px;object-fit:contain;background:#f6f0e6;padding:6px}
+.post .who small{display:block;color:#65676b}
+.post figure{margin:10px -14px 0}
+.post figure img{width:100%;max-height:420px;object-fit:cover}
+.post figcaption{padding:8px 14px;font-size:12.5px;color:#65676b;background:#f7f8fa;border-top:1px solid #eee}
+.react{display:flex;gap:8px;margin-top:10px;border-top:1px solid #eee;padding-top:8px}
+.react button{flex:1;border:0;background:none;font-weight:700;color:#65676b;padding:8px;border-radius:6px}
+.react button.on{background:#e7f3ff;color:#1877f2}
+.fb-card h3{font-family:Helvetica,Arial,sans-serif;font-size:18px;font-weight:800;letter-spacing:0}
+.fb-card p{margin:6px 0;color:#333}
+.hidden{display:none}
+
+/* instagram */
+.ig{max-width:935px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.ig-head{display:flex;gap:28px;padding:28px 28px 10px;align-items:center;flex-wrap:wrap}
+.ig-av{width:320px;max-width:100%;height:auto;border-radius:14px;object-fit:contain;border:3px solid #fff;box-shadow:0 0 0 3px #d62976;background:#f6f0e6;padding:14px 12px}
+.ig-stats{display:flex;gap:22px;flex-wrap:wrap;margin:8px 0}
+.ig-stats b{font-weight:800}
+.ig-actions{display:flex;gap:8px;flex-wrap:wrap}
+.ig-actions button{border:0;border-radius:8px;padding:7px 14px;font-weight:700;background:#efefef}
+.ig-actions .pri{background:#0095f6;color:#fff}
+.stories{display:flex;gap:16px;padding:8px 28px 18px;overflow-x:auto;overflow-y:visible}
+.story{border:0;background:none;text-align:center;width:84px;flex:none}
+.story .ring{display:block;width:74px;height:74px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);margin:0 auto 6px}
+.story img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.story span:not(.ring){display:block;font-size:12px;font-weight:600;line-height:1.2}
+.story-view{display:none;margin:0 28px 16px;background:#111;border-radius:16px;overflow:hidden;color:#fff}
+.story-view.on{display:grid;grid-template-columns:minmax(0,280px) minmax(0,1fr);gap:0}
+.story-view .sv-img img{width:100%;height:420px;object-fit:cover}
+.story-view .sv-img .cap{background:#1a1a1a;color:#ddd;border-top:1px solid #333}
+.story-view .sv-copy{padding:28px;display:flex;flex-direction:column;justify-content:center}
+.story-view h3{color:#fff;font-size:36px}
+.ig-tabs{display:flex;justify-content:center;gap:28px;border-top:1px solid #dbdbdb}
+.ig-tabs button{border:0;background:none;padding:12px;font-weight:700;color:#8e8e8e;border-top:1px solid transparent}
+.ig-tabs button.on{color:#111;border-top-color:#111}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:4px}
+.grid figure{margin:0;background:#fafafa}
+.grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.grid figcaption{padding:6px 8px;font-size:12px;color:#555;font-weight:600}
+
+/* tiktok */
+.tt-wrap{display:grid;grid-template-columns:auto minmax(260px,420px);gap:28px;justify-content:center;align-items:start}
+.phone{width:340px;background:#000;border-radius:32px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#000}
+.tt-side{background:#fff;border-radius:18px;padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.08)}
+.tt-side h2{font-size:40px}
+.tt-controls{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+.tt-controls button{border:2px solid var(--ink);background:#fff;border-radius:999px;padding:9px 14px;font-weight:800}
+.tt-controls button.on{background:var(--ink);color:#fff}
+.tt-controls button.sound{background:var(--neon);color:#fff;border-color:var(--neon)}
+.sound{background:var(--neon);color:#fff;border-color:var(--neon)!important}
+.tt-meta{color:#444}
+.tt-caption{background:#f6f0e6;border-radius:12px;padding:12px 14px;margin-top:12px}
+.clip-label{font-size:13px;font-weight:700;color:var(--muted);margin-top:8px}
+
+/* google */
+.g{max-width:980px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.1);font-family:Arial,sans-serif}
+.g-cover img{width:100%;height:240px;object-fit:cover}
+.g-body{padding:18px 22px 24px}
+.g h2{font-family:Arial,sans-serif;font-size:28px;font-weight:700;letter-spacing:0}
+.g-rate{color:#e37400;font-weight:700}
+.g-actions{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}
+.g-actions button,.g-actions a{border:1px solid #dadce0;background:#fff;border-radius:999px;padding:8px 14px;font-weight:700;text-decoration:none;color:#1a73e8}
+.g-photos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:8px}
+.g-photos figure{margin:0}
+.g-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.g-photos figcaption{font-size:12px;color:#5f6368;padding-top:4px}
+.g-review{border-top:1px solid #eee;padding:12px 0}
+.g-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.g-tabs button{border:0;background:#f1f3f4;border-radius:999px;padding:8px 12px;font-weight:700}
+.g-tabs button.on{background:#e8f0fe;color:#1967d2}
+
+/* youtube */
+.yt{max-width:980px;margin:0 auto;font-family:Roboto,Arial,sans-serif}
+.yt-head{background:#fff;border-radius:16px;padding:18px;display:flex;gap:16px;align-items:center;box-shadow:0 8px 24px rgba(0,0,0,.08);margin-bottom:16px;flex-wrap:wrap}
+.yt-head img{width:280px;max-width:100%;height:auto;border-radius:12px;object-fit:contain;background:#f6f0e6;padding:10px}
+.yt-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.yt-card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08);border:0;padding:0;text-align:left;width:100%}
+.yt-card img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.yt-card .cap{border-top:1px solid #eee}
+.yt-play{display:none;margin-top:16px}
+.yt-play.on{display:grid;grid-template-columns:auto minmax(240px,1fr);gap:22px;justify-content:center;align-items:start}
+.yt-play video{width:300px;aspect-ratio:9/16;object-fit:cover;border-radius:18px;background:#000}
+
+/* nextdoor */
+.nd{max-width:760px;margin:0 auto}
+.nd-hero{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:16px}
+.nd-hero .cov img{width:100%;height:220px;object-fit:cover}
+.nd-top{display:flex;gap:14px;align-items:center;padding:14px 18px;flex-wrap:wrap}
+.nd-top img.av{width:280px;max-width:100%;height:auto;border-radius:12px;object-fit:contain;border:3px solid #fff;background:#f6f0e6;padding:10px}
+.nd-mark{background:#8ed500;color:#123;font-weight:800;border-radius:8px;padding:4px 8px;font-size:13px}
+.nd-post{background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:14px}
+.nd-post .who{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.nd-post .who img{width:148px;height:auto;border-radius:8px;object-fit:contain;background:#f6f0e6;padding:6px}
+.nd-post .who small{display:block;color:#6b6b6b}
+.nd-post figure{margin:10px 0 0}
+.nd-post figure img{width:100%;max-height:380px;object-fit:cover;border-radius:8px}
+.nd-post figcaption{padding-top:6px;font-size:12.5px;color:#666;font-weight:600}
+.nd-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.nd-actions button{border:0;background:#f1f1ee;border-radius:999px;padding:8px 12px;font-weight:700}
+.nd-actions button.on{background:#e5f6c8;color:#245c00}
+
+@media (max-width:860px){
+  .fb-body,.story-view.on,.tt-wrap,.yt-play.on{grid-template-columns:1fr}
+  .phone{width:min(340px,100%);margin:0 auto}
+  .yt-play video{margin:0 auto}
+  .cover img{height:190px}
+  .g-photos,.yt-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fb-av{width:min(320px,100%);height:auto;margin-top:12px}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social mockup preview prepared by Justin Posey · <b>The Side Door Pub &amp; Stage</b> · click the platform tabs</div>
+<header class="top">
+  <div class="top-in">
+    <img class="logo" src="logo.png" alt="The Side Door Pub &amp; Stage">
+    <div class="title">Interactive social media mockups</div>
+    <a class="back" href="index.html">Back to website demo</a>
+  </div>
+  <div class="plats" role="tablist" aria-label="Platforms">
+    <button class="plat" role="tab" aria-selected="true" data-view="facebook">Facebook<span class="badge">Current home online</span></button>
+    <button class="plat" role="tab" aria-selected="false" data-view="instagram">Instagram<span class="badge">Suggested</span></button>
+    <button class="plat" role="tab" aria-selected="false" data-view="tiktok">TikTok<span class="badge">Video + sound</span></button>
+    <button class="plat" role="tab" aria-selected="false" data-view="google">Google<span class="badge">Business profile</span></button>
+    <button class="plat" role="tab" aria-selected="false" data-view="youtube">YouTube Shorts<span class="badge">Suggested</span></button>
+    <button class="plat" role="tab" aria-selected="false" data-view="nextdoor">Nextdoor<span class="badge">Suggested</span></button>
+  </div>
+</header>
+<div class="neon-line" aria-hidden="true"></div>
+<div class="intro"><p>These are clickable mockups of how The Side Door Pub &amp; Stage could show up on each platform, built from the pub’s real photos, menu wordmark, stage, and posted nights. They are previews, not live accounts.</p></div>
+
+<main class="stage">
+  <section class="view on" id="facebook">
+    <p class="note"><b>Facebook is the pub’s website today</b> at facebook.com/TheSideDoorPub. This mockup gives the page a clear cover, hours, menu, and event posts so a visitor can find the stage without digging.</p>
+    <div class="fb">
+      <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">Search Facebook</div></div>
+      <div class="cover"><img src="pub-crowd.jpg" alt="Crowd at the bar on a live music night"></div>
+      <div class="fb-id">
+        <img class="fb-av" src="logo.png" alt="The Side Door Pub and Stage wordmark" style="object-fit:contain;background:#f6f0e6;padding:10px">
+        <div>
+          <h2>The Side Door Pub &amp; Stage</h2>
+          <div class="meta">Bar · Live music · 115 N. Center St., Plainfield, IN · (317) 742-5336</div>
+        </div>
+        <div class="fb-actions">
+          <button class="pri" type="button" id="fb-follow">Follow</button>
+          <button class="sec" type="button">Message</button>
+        </div>
+      </div>
+      <div class="cap">Cover photo: live-music night at the bar</div>
+      <div class="fb-tabs">
+        <button class="on" type="button" data-fb="posts">Posts</button>
+        <button type="button" data-fb="about">About</button>
+        <button type="button" data-fb="events">Events</button>
+        <button type="button" data-fb="photos">Photos</button>
+      </div>
+      <div class="fb-body">
+        <aside class="fb-card">
+          <h3>Intro</h3>
+          <p>Live music, karaoke, and dancing, plus drinks and American-style pub food.</p>
+          <p>📍 115 N. Center St., Plainfield</p>
+          <p>🕒 Sun–Thu 11 AM–1 AM<br>Fri–Sat 11 AM–3 AM</p>
+          <p>📞 (317) 742-5336</p>
+          <p>✉️ andrewruckus@gmail.com</p>
+        </aside>
+        <div>
+          <div class="fb-pane" id="fb-posts">
+            <article class="post">
+              <div class="who"><img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6"><div><b>The Side Door Pub &amp; Stage</b><small>Suggested post · Live music</small></div></div>
+              <p>Stage lights on. Live music, karaoke, and a full bar on Center Street. Check the board for who’s playing.</p>
+              <figure><img src="stage-lit.jpg" alt="Stage lit red and blue"><figcaption>The stage, ready for a band</figcaption></figure>
+              <div class="react"><button type="button">Like</button><button type="button">Comment</button><button type="button">Share</button></div>
+            </article>
+            <article class="post">
+              <div class="who"><img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6"><div><b>The Side Door Pub &amp; Stage</b><small>Suggested post · From the kitchen</small></div></div>
+              <p>Double cheeseburger and waffle fries, from the posted pub menu.</p>
+              <figure><img src="burger-vhc.jpg" alt="Cheeseburger and waffle fries"><figcaption>Burger and waffle fries</figcaption></figure>
+              <div class="react"><button type="button">Like</button><button type="button">Comment</button><button type="button">Share</button></div>
+            </article>
+          </div>
+          <div class="fb-pane hidden" id="fb-about">
+            <div class="post">
+              <h3>About</h3>
+              <p>The Side Door Pub &amp; Stage, 115 N. Center St., Plainfield, IN 46168.</p>
+              <p>Visit Hendricks County describes live music, karaoke, and dancing, with drinks and American-style cuisine.</p>
+              <p>Google rating shown on public listings: 4.2.</p>
+            </div>
+          </div>
+          <div class="fb-pane hidden" id="fb-events">
+            <article class="post">
+              <div class="who"><img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6"><div><b>The Side Door Pub &amp; Stage</b><small>Event mockup</small></div></div>
+              <p>Live band night on the stage. Past bills posted by the pub include Shawn Pike, Kris Huntley, and the Joe Johnson Band.</p>
+              <figure><img src="chalkboard-shawn-pike.jpg" alt="Chalkboard for Shawn Pike"><figcaption>Chalkboard: Shawn Pike, 8 PM</figcaption></figure>
+            </article>
+            <article class="post">
+              <p>Karaoke nights, open mic nights, Thirsty Thursday specials, and seasonal parties such as the Halloween dance party and New Year’s Eve.</p>
+              <figure><img src="karaoke-neon.jpg" alt="Karaoke neon"><figcaption>Karaoke neon in the pub</figcaption></figure>
+            </article>
+          </div>
+          <div class="fb-pane hidden" id="fb-photos">
+            <div class="grid">
+              <figure><img src="bar-backbar.jpg" alt="Back bar"><figcaption>Back bar</figcaption></figure>
+              <figure><img src="pizza.jpg" alt="Pizza"><figcaption>Pizza</figcaption></figure>
+              <figure><img src="musician.jpg" alt="Musician"><figcaption>Live set</figcaption></figure>
+              <figure><img src="loaded-fries.jpg" alt="Loaded fries"><figcaption>Pub plates</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="instagram">
+    <p class="note"><b>No public Instagram handle turned up</b> for The Side Door Pub &amp; Stage. This mockup shows a profile, clickable story highlights, and a photo grid built from the pub’s own pictures.</p>
+    <div class="ig">
+      <div class="ig-head">
+        <img class="ig-av" src="logo.png" alt="Wordmark" style="object-fit:contain;background:#f6f0e6;padding:12px">
+        <div>
+          <h2 style="font-family:inherit;font-size:24px;letter-spacing:0">thesidedoorpub</h2>
+          <div class="ig-stats"><span>Live music</span><span>Karaoke</span><span>Plainfield</span></div>
+          <p style="margin:0"><b>The Side Door Pub &amp; Stage</b><br>Live music · Karaoke · Pub food<br>115 N. Center St., Plainfield</p>
+          <div class="ig-actions" style="margin-top:10px">
+            <button class="pri" type="button" id="ig-follow">Follow</button>
+            <button type="button">Message</button>
+          </div>
+        </div>
+      </div>
+      <div class="stories">
+        <button class="story" type="button" data-story="stage"><span class="ring"><img src="stage-lit.jpg" alt=""></span><span>Stage</span></button>
+        <button class="story" type="button" data-story="karaoke"><span class="ring"><img src="karaoke-neon.jpg" alt=""></span><span>Karaoke</span></button>
+        <button class="story" type="button" data-story="menu"><span class="ring"><img src="burger-vhc.jpg" alt=""></span><span>Menu</span></button>
+        <button class="story" type="button" data-story="bar"><span class="ring"><img src="bar-backbar.jpg" alt=""></span><span>Bar</span></button>
+      </div>
+      <div class="story-view" id="story-view">
+        <div class="sv-img">
+          <img id="story-img" src="stage-lit.jpg" alt="Story photo">
+          <div class="cap" id="story-cap">Story highlight: Stage</div>
+        </div>
+        <div class="sv-copy">
+          <h3 id="story-title">Stage nights</h3>
+          <p id="story-text">Live bands on the Side Door stage.</p>
+          <button type="button" id="story-close" style="align-self:flex-start;border:0;background:#fff;border-radius:999px;padding:8px 14px;font-weight:800">Close story</button>
+        </div>
+      </div>
+      <div class="ig-tabs">
+        <button class="on" type="button">Posts</button>
+        <button type="button">Reels</button>
+      </div>
+      <div class="grid">
+        <figure><img src="stage-lit.jpg" alt="Stage"><figcaption>Stage lights</figcaption></figure>
+        <figure><img src="musician.jpg" alt="Guitarist"><figcaption>Live set</figcaption></figure>
+        <figure><img src="pub-crowd.jpg" alt="Crowd"><figcaption>Friday crowd</figcaption></figure>
+        <figure><img src="burger-vhc.jpg" alt="Burger"><figcaption>Burger &amp; waffle fries</figcaption></figure>
+        <figure><img src="karaoke-neon.jpg" alt="Karaoke"><figcaption>Karaoke</figcaption></figure>
+        <figure><img src="pizza.jpg" alt="Pizza"><figcaption>Hand-made pizza</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="tiktok">
+    <p class="note"><b>TikTok mockup with two looping vertical videos</b> cut from the pub’s real stage, musician, crowd, bar, and food photos, with an upbeat pub-rock backing track. Sound starts off. Use Sound ON/OFF beside the phone.</p>
+    <div class="tt-wrap">
+      <div class="phone">
+        <video id="tt-video" src="tiktok-stage.mp4" poster="tiktok-stage-poster.jpg" playsinline loop muted autoplay></video>
+      </div>
+      <div class="tt-side">
+        <div class="kicker" style="font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#b42332;font-size:12px">TikTok preview</div>
+        <h2>@thesidedoorpub</h2>
+        <p class="tt-meta">The Side Door Pub &amp; Stage · Plainfield</p>
+        <div class="tt-controls">
+          <button type="button" class="on" data-clip="stage">Stage night</button>
+          <button type="button" data-clip="pub">Bar &amp; plates</button>
+          <button type="button" class="sound" id="sound-btn" aria-pressed="false">Sound OFF</button>
+        </div>
+        <div class="tt-caption" id="tt-caption">Live music on the Side Door stage. Lights up, band on, Center Street. #PlainfieldIN #LiveMusic</div>
+        <p class="clip-label" id="clip-label">Now playing: stage night loop · 720×1280</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="google">
+    <p class="note"><b>Google Business Profile mockup.</b> Public listings show a 4.2 Google rating and list Facebook as the website. A profile with menu photos, hours, and event updates gives searchers a real page to land on.</p>
+    <div class="g">
+      <div class="g-cover"><img src="pub-crowd.jpg" alt="Inside the pub"></div>
+      <div class="cap">Profile photo: the bar on a live-music night</div>
+      <div class="g-body">
+        <h2>The Side Door Pub &amp; Stage</h2>
+        <div class="g-rate">4.2 ★★★★☆ · Bar · $</div>
+        <p>115 N. Center St., Plainfield, IN 46168 · (317) 742-5336</p>
+        <p>Open · Sun–Thu 11 AM–1 AM · Fri–Sat 11 AM–3 AM</p>
+        <div class="g-actions">
+          <a href="tel:+13177425336">Call</a>
+          <a href="visit.html">Directions</a>
+          <a href="menu.html">Menu</a>
+          <a href="https://www.facebook.com/TheSideDoorPub" target="_blank" rel="noopener">Facebook</a>
+        </div>
+        <div class="g-tabs">
+          <button class="on" type="button" data-g="overview">Overview</button>
+          <button type="button" data-g="reviews">Reviews</button>
+          <button type="button" data-g="updates">Updates</button>
+        </div>
+        <div id="g-overview">
+          <div class="g-photos">
+            <figure><img src="stage-lit.jpg" alt="Stage"><figcaption>Stage</figcaption></figure>
+            <figure><img src="bar-backbar.jpg" alt="Bar"><figcaption>Bar</figcaption></figure>
+            <figure><img src="burger-vhc.jpg" alt="Burger"><figcaption>Burger</figcaption></figure>
+            <figure><img src="pizza.jpg" alt="Pizza"><figcaption>Pizza</figcaption></figure>
+          </div>
+        </div>
+        <div id="g-reviews" class="hidden">
+          <div class="g-review"><b>Josh · public review · October 2025</b><p>“Great time, great atmosphere, food was perfect, had the double cheeseburger and fries… listened to the live band that was there, Penthouse suite.”</p></div>
+          <div class="g-review"><b>Gail Marsh</b><p>“Karaoke is fun. It’s never over crowded and people kept buying me beer last time I was there.”</p></div>
+          <div class="g-review"><b>Matt Collett</b><p>“The fried pickles and live music really made for a great night topped off with pool and a game of darts.”</p></div>
+        </div>
+        <div id="g-updates" class="hidden">
+          <div class="g-review"><b>Suggested update</b><p>Live music on the stage this weekend. Call (317) 742-5336 or check the board for the band.</p></div>
+          <figure><img src="saturday-board.jpg" alt="Saturday specials board" style="width:100%;max-height:360px;object-fit:contain;background:#111;border-radius:8px"><figcaption class="cap">Saturday board posted by the pub</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="youtube">
+    <p class="note"><b>YouTube Shorts is a suggested extra channel</b> for short clips of the stage, karaoke neon, and the kitchen. Click a short to play it.</p>
+    <div class="yt">
+      <div class="yt-head">
+        <img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6;padding:8px">
+        <div>
+          <h2 style="font-family:inherit;letter-spacing:0;font-size:24px">The Side Door Pub &amp; Stage</h2>
+          <p style="margin:0;color:#555">Shorts from the stage and the bar · Plainfield, IN</p>
+        </div>
+      </div>
+      <div class="yt-grid">
+        <button class="yt-card" type="button" data-yt="tiktok-stage.mp4" data-poster="tiktok-stage-poster.jpg"><img src="tiktok-stage-poster.jpg" alt="Stage short"><span class="cap">Short: stage night</span></button>
+        <button class="yt-card" type="button" data-yt="tiktok-pub.mp4" data-poster="tiktok-pub-poster.jpg"><img src="tiktok-pub-poster.jpg" alt="Bar short"><span class="cap">Short: bar and plates</span></button>
+        <button class="yt-card" type="button" data-yt="tiktok-stage.mp4" data-poster="musician.jpg"><img src="musician.jpg" alt="Live set"><span class="cap">Short: live set</span></button>
+      </div>
+      <div class="yt-play" id="yt-play">
+        <video id="yt-video" playsinline loop muted controls poster="tiktok-stage-poster.jpg"></video>
+        <div class="tt-side">
+          <h2>Shorts player</h2>
+          <p id="yt-label">Pick a short to play it here. The video stays clear of the controls.</p>
+          <button type="button" class="sound" id="yt-sound" style="border:0;border-radius:999px;padding:9px 14px;font-weight:800">Sound OFF</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="nextdoor">
+    <p class="note"><b>Nextdoor is a suggested local channel</b> for Plainfield neighbors looking for a band night, karaoke, or a place to eat before Hendricks Live.</p>
+    <div class="nd">
+      <div class="nd-hero">
+        <div class="cov"><img src="stage-lit.jpg" alt="Stage"></div>
+        <div class="cap">Neighborhood page cover: the stage</div>
+        <div class="nd-top">
+          <img class="av" src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6;padding:8px">
+          <div>
+            <span class="nd-mark">Nextdoor</span>
+            <h2 style="font-family:inherit;letter-spacing:0;font-size:24px;margin-top:6px">The Side Door Pub &amp; Stage</h2>
+            <div style="color:#555">Plainfield · Local business</div>
+          </div>
+        </div>
+      </div>
+      <article class="nd-post">
+        <div class="who"><img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6"><div><b>The Side Door Pub &amp; Stage</b><small>Plainfield · Suggested post</small></div></div>
+        <p>Neighbors, the stage is set for live music and karaoke on Center Street. Come grab a burger and stay for the band.</p>
+        <figure><img src="pub-crowd.jpg" alt="Crowd at the bar"><figcaption>A night at the bar</figcaption></figure>
+        <div class="nd-actions"><button type="button">Thank</button><button type="button">Reply</button></div>
+      </article>
+      <article class="nd-post">
+        <div class="who"><img src="logo.png" alt="" style="object-fit:contain;background:#f6f0e6"><div><b>The Side Door Pub &amp; Stage</b><small>Plainfield · Suggested post</small></div></div>
+        <p>Thirsty Thursday board special: $1.50 tacos and $1.50 domestic beer. Specials change, so check with the bar.</p>
+        <figure><img src="thirsty-thursday.jpg" alt="Thirsty Thursday chalkboard"><figcaption>Thirsty Thursday chalkboard</figcaption></figure>
+        <div class="nd-actions"><button type="button">Thank</button><button type="button">Reply</button></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script>
+(function(){
+  var plats=[].slice.call(document.querySelectorAll('.plat'));
+  plats.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      plats.forEach(function(b){ b.setAttribute('aria-selected','false'); });
+      btn.setAttribute('aria-selected','true');
+      document.querySelectorAll('.view').forEach(function(v){ v.classList.remove('on'); });
+      document.getElementById(btn.getAttribute('data-view')).classList.add('on');
+      var v=document.getElementById('tt-video');
+      if(btn.getAttribute('data-view')==='tiktok'){ v.play().catch(function(){}); }
+      else { v.pause(); }
+    });
+  });
+
+  document.querySelectorAll('.fb-tabs button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.fb-tabs button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      document.querySelectorAll('.fb-pane').forEach(function(p){ p.classList.add('hidden'); });
+      document.getElementById('fb-'+btn.getAttribute('data-fb')).classList.remove('hidden');
+    });
+  });
+  var follow=document.getElementById('fb-follow');
+  follow.addEventListener('click', function(){ follow.textContent = follow.textContent==='Follow' ? 'Following' : 'Follow'; });
+  document.querySelectorAll('.react button').forEach(function(b){
+    b.addEventListener('click', function(){ b.classList.toggle('on'); });
+  });
+
+  var stories={
+    stage:{img:'stage-lit.jpg', title:'Stage nights', text:'Live bands on the Side Door stage, under the disco ball.', cap:'Story highlight: Stage'},
+    karaoke:{img:'karaoke-neon.jpg', title:'Karaoke', text:'The red karaoke neon is part of the room.', cap:'Story highlight: Karaoke'},
+    menu:{img:'burger-vhc.jpg', title:'From the menu', text:'Double cheeseburger and waffle fries.', cap:'Story highlight: Menu'},
+    bar:{img:'bar-backbar.jpg', title:'At the bar', text:'Full bar, standard beers, and a deep liquor shelf.', cap:'Story highlight: Bar'}
+  };
+  var sv=document.getElementById('story-view');
+  document.querySelectorAll('.story').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var s=stories[btn.getAttribute('data-story')];
+      document.getElementById('story-img').src=s.img;
+      document.getElementById('story-title').textContent=s.title;
+      document.getElementById('story-text').textContent=s.text;
+      document.getElementById('story-cap').textContent=s.cap;
+      sv.classList.add('on');
+    });
+  });
+  document.getElementById('story-close').addEventListener('click', function(){ sv.classList.remove('on'); });
+  var igf=document.getElementById('ig-follow');
+  igf.addEventListener('click', function(){ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  var video=document.getElementById('tt-video');
+  var sound=document.getElementById('sound-btn');
+  var clips={
+    stage:{src:'tiktok-stage.mp4', poster:'tiktok-stage-poster.jpg', cap:'Live music on the Side Door stage. Lights up, band on, Center Street. #PlainfieldIN #LiveMusic', label:'Now playing: stage night loop · 720×1280'},
+    pub:{src:'tiktok-pub.mp4', poster:'tiktok-pub-poster.jpg', cap:'Back bar, burgers, and pizza from the pub. #PlainfieldIN #PubNight', label:'Now playing: bar and plates loop · 720×1280'}
+  };
+  document.querySelectorAll('[data-clip]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('[data-clip]').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      var c=clips[btn.getAttribute('data-clip')];
+      var wasMuted=video.muted;
+      video.src=c.src; video.poster=c.poster; video.muted=wasMuted;
+      document.getElementById('tt-caption').textContent=c.cap;
+      document.getElementById('clip-label').textContent=c.label;
+      video.play().catch(function(){});
+    });
+  });
+  sound.addEventListener('click', function(){
+    video.muted=!video.muted;
+    sound.textContent=video.muted ? 'Sound OFF' : 'Sound ON';
+    sound.setAttribute('aria-pressed', video.muted ? 'false' : 'true');
+    video.play().catch(function(){});
+  });
+
+  document.querySelectorAll('.g-tabs button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.querySelectorAll('.g-tabs button').forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      ['overview','reviews','updates'].forEach(function(k){ document.getElementById('g-'+k).classList.add('hidden'); });
+      document.getElementById('g-'+btn.getAttribute('data-g')).classList.remove('hidden');
+    });
+  });
+
+  var ytv=document.getElementById('yt-video');
+  document.querySelectorAll('.yt-card').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      ytv.src=btn.getAttribute('data-yt');
+      ytv.poster=btn.getAttribute('data-poster');
+      document.getElementById('yt-play').classList.add('on');
+      document.getElementById('yt-label').textContent=btn.querySelector('.cap').textContent;
+      ytv.play().catch(function(){});
+    });
+  });
+  document.getElementById('yt-sound').addEventListener('click', function(){
+    ytv.muted=!ytv.muted;
+    this.textContent=ytv.muted ? 'Sound OFF' : 'Sound ON';
+    ytv.play().catch(function(){});
+  });
+
+  document.querySelectorAll('.nd-actions button').forEach(function(b){
+    b.addEventListener('click', function(){ b.classList.toggle('on'); });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Mockups | Flowered Occasions, Plainfield, IN</title>
+<meta name="description" content="Clickable social media mockups for Flowered Occasions in Plainfield, Indiana: Facebook, Instagram, TikTok, Google, Nextdoor and Pinterest.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Nunito+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#1B7F4C;--green-d:#14663C;--awning:#D6336C;--brick:#D6336C;--cream:#FFF9FB;--line:#F4D6E2;--muted:#6A5560;--chg-y:#FFD0E2;--chg-b:#C8F3D8;--chg-g:#FFE08A}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:"Nunito Sans","Segoe UI",Arial,sans-serif;background:radial-gradient(900px 420px at 0% 0%,rgba(230,73,128,.16),transparent 60%),radial-gradient(800px 400px at 100% 0%,rgba(245,159,0,.16),transparent 55%),#FFF9FB;color:#2C2430;font-size:16px;line-height:1.5;overflow-x:hidden}
+img,video{max-width:100%;display:block}
+img:not([src="logo.png"]):not(.logo),video{filter:saturate(1.12) contrast(1.04)}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;margin:0 0 8px;line-height:1.25}
+.demo-bar{background:linear-gradient(90deg,#D6336C,#E64980 50%,#F59F00);color:#fff;text-align:center;font-size:13.5px;padding:7px 14px}
+.demo-bar b{color:#fff}
+header.top{position:static;background:#fff;border-bottom:1px solid var(--line)}
+.top-in{max-width:1180px;margin:0 auto;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top .logo{width:60px;height:60px;border-radius:50%;object-fit:cover}
+.top .title{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:24px;color:var(--green-d);flex:1;min-width:200px}
+.top .title small{display:block;font-family:"Nunito Sans",sans-serif;font-weight:600;font-size:13px;color:var(--muted);letter-spacing:.06em;text-transform:uppercase}
+.back{text-decoration:none;background:#1B7F4C;color:#fff;font-weight:700;border-radius:999px;padding:10px 18px}
+.plats{max-width:1180px;margin:0 auto;padding:0 20px 12px;display:flex;gap:8px;flex-wrap:wrap}
+.plat{border:2px solid #F4D6E2;background:#fff;color:#2C2430;border-radius:14px;padding:8px 14px;font-weight:700;font-size:15px;display:flex;flex-direction:column;align-items:flex-start;line-height:1.2}
+.plat .badge{font-size:10.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--brick);margin-top:2px}
+.plat[aria-selected="true"]{background:#D6336C;color:#fff;border-color:#D6336C}
+.plat[aria-selected="true"] .badge{color:var(--chg-y)}
+.stripe{height:10px;background:linear-gradient(90deg,#E64980 0 20%,#F59F00 20% 40%,#22995B 40% 60%,#845EF7 60% 80%,#1877F2 80%)}
+.intro{max-width:1180px;margin:0 auto;padding:18px 20px 0;color:#3b4947}
+.intro p{margin:0}
+main.stage{max-width:1180px;margin:0 auto;padding:18px 20px 50px}
+.view{display:none}
+.view.on{display:block}
+.note{background:#fffdf9;border:1px solid var(--line);border-left:5px solid var(--awning);border-radius:12px;padding:12px 16px;margin:0 0 16px;color:#3b4947;font-size:15px}
+.note b{color:var(--green-d)}
+
+/* shared mock card */
+.mock{background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(20,41,43,.12);overflow:hidden}
+.cap{display:block;padding:8px 14px;font-size:12.5px;font-weight:600;color:var(--muted);background:#faf7f1;border-top:1px solid #eee6d8}
+.avatar-img{object-fit:cover;background:#2a3a3a}
+
+/* FACEBOOK */
+.fb{max-width:980px;margin:0 auto;background:#f0f2f5;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:Helvetica,Arial,sans-serif}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;font-family:Arial}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 16px;color:#65676b;flex:1;max-width:260px}
+.fb .cover{position:relative}
+.fb .cover img{width:100%;height:330px;object-fit:cover;object-position:50% 40%}
+.fb .cover:after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:linear-gradient(90deg,#1877f2,#E64980,#F59F00,#22995B)}
+.fb .cover-copy{background:#fff;padding:12px 20px 12px 196px;border-bottom:1px solid #eee;min-height:96px}
+.fb .cover-copy b{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:24px;color:var(--green-d)}
+.fb .cover-copy span{color:#65676b}
+.fb-id{background:#fff;display:flex;align-items:center;gap:16px;padding:0 20px 14px;flex-wrap:wrap}
+.fb-id .avatar{width:150px;height:150px;border-radius:50%;border:4px solid #fff;margin-top:-60px;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2)}
+.fb-id h1{font-family:Helvetica,Arial,sans-serif;font-size:30px;margin:6px 0 2px}
+.fb-id .meta{color:#65676b;font-size:14.5px}
+.fb-actions{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}
+.fb-btn{border:0;border-radius:8px;padding:9px 14px;font-weight:700;font-size:15px;text-decoration:none;display:inline-block}
+.fb-btn.blue{background:#1877f2;color:#fff}
+.fb-btn.gray{background:#e4e6eb;color:#050505}
+.fb-tabs{background:#fff;display:flex;gap:4px;padding:0 20px;border-top:1px solid #dddfe2;overflow-x:auto}
+.fb-tabs span{padding:14px 12px;font-weight:600;color:#65676b;white-space:nowrap}
+.fb-tabs span.on{color:#1877f2;border-bottom:3px solid #1877f2}
+.fb-body{display:grid;grid-template-columns:minmax(0,360px) minmax(0,1fr);gap:16px;padding:16px}
+.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.1);margin-bottom:16px}
+.card h2{font-family:Helvetica,Arial,sans-serif;font-size:20px}
+.card p{margin:6px 0}
+.intro-card a{color:#1877f2}
+.photos-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.photos-grid figure{margin:0}
+.photos-grid img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.photos-grid figcaption{font-size:11px;color:#65676b;padding:3px 2px}
+.composer{display:flex;gap:10px;align-items:center}
+.composer img{width:40px;height:40px;border-radius:50%}
+.composer div{flex:1;background:#f0f2f5;border-radius:999px;padding:10px 16px;color:#65676b}
+.post-h{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.post-h img{width:42px;height:42px;border-radius:50%}
+.post-h b{display:block}
+.post-h small{color:#65676b}
+.post p{margin:0 0 10px}
+.post figure{margin:0 -16px}
+.post figure img{width:100%;max-height:460px;object-fit:cover}
+.post-stats{display:flex;justify-content:space-between;color:#65676b;font-size:14px;padding:10px 0;border-bottom:1px solid #dddfe2}
+.post-act{display:flex;justify-content:space-around;padding-top:6px}
+.post-act button{border:0;background:none;color:#65676b;font-weight:700;font-size:15px;padding:8px 12px;border-radius:6px}
+.post-act button:hover{background:#f0f2f5}
+.post-act button.on{color:#1877f2}
+.comments{margin-top:8px}
+.comment{display:flex;gap:8px;margin-top:8px}
+.comment .bub{background:#f0f2f5;border-radius:16px;padding:8px 12px;font-size:14.5px}
+.comment .bub b{display:block;font-size:13.5px}
+
+/* INSTAGRAM */
+.ig{max-width:940px;margin:0 auto;background:#fff;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.12);overflow:hidden;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig-topbar{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-bottom:1px solid #dbdbdb;font-weight:700;font-size:24px}
+.ig-head{display:grid;grid-template-columns:180px minmax(0,1fr);gap:24px;padding:26px 30px}
+.ig-av{width:150px;height:150px;border-radius:50%;padding:4px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.ig-av img{width:100%;height:100%;border-radius:50%;border:3px solid #fff}
+.ig-user{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.ig-user h1{font-family:inherit;font-weight:400;font-size:22px;margin:0}
+.ig-user button,.ig-user a{border:0;border-radius:8px;padding:7px 16px;font-weight:700;background:#0095f6;color:#fff;text-decoration:none;font-size:14px}
+.ig-user .gray{background:#efefef;color:#000}
+.ig-stats{display:flex;gap:28px;margin-bottom:12px;flex-wrap:wrap}
+.ig-bio b{display:block}
+.ig-bio p{margin:2px 0}
+.hls{display:flex;gap:22px;padding:6px 30px 22px;overflow-x:auto}
+.hl{border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;flex:none}
+.hl .ring{width:78px;height:78px;border-radius:50%;padding:4px;background:conic-gradient(from 200deg,#f9ce34,#ff7a18,#ee2a7b,#d6336c,#845ef7,#f9ce34);box-shadow:0 0 0 2px #fff,0 6px 14px rgba(214,51,108,.25)}
+.hl .ring img{width:100%;height:100%;border-radius:50%;border:3px solid #fff;object-fit:cover}
+.ig-tabs{display:flex;justify-content:center;gap:50px;border-top:1px solid #dbdbdb}
+.ig-tabs span{padding:14px 0;font-size:13px;font-weight:700;letter-spacing:.08em;color:#8e8e8e}
+.ig-tabs span.on{color:#000;border-top:1px solid #000}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;padding:0 0 4px}
+.ig-grid button{border:0;padding:0;background:#fafafa;position:static;text-align:left}
+.ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.ig-grid .lbl{display:block;font-size:12px;color:#555;padding:5px 8px;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.story{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.story.open{display:flex}
+.story-frame{width:min(380px,92vw);display:flex;flex-direction:column;gap:8px}
+.story-bars{display:flex;gap:4px}
+.story-bars i{flex:1;height:3px;background:rgba(255,255,255,.35);border-radius:2px;overflow:hidden}
+.story-bars i.done{background:#fff}
+.story-head{display:flex;align-items:center;gap:10px;color:#fff;font-weight:700}
+.story-head img{width:34px;height:34px;border-radius:50%}
+.story-head .close{margin-left:auto;border:0;background:none;color:#fff;font-size:28px;line-height:1}
+.story-media{border-radius:12px;overflow:hidden;background:#000}
+.story-media img{width:100%;aspect-ratio:9/14;object-fit:cover}
+.story-media .cap{background:#111;color:#ddd;border:0}
+.story-nav{display:flex;gap:10px}
+.story-nav button{flex:1;border:0;border-radius:999px;padding:10px;font-weight:700;background:#fff;color:#111}
+.postm{position:fixed;inset:0;background:rgba(0,0,0,.75);display:none;align-items:center;justify-content:center;z-index:100;padding:16px}
+.postm.open{display:flex}
+.postm-in{background:#fff;border-radius:12px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);width:min(900px,96vw);max-height:92vh}
+.postm-in .pm-img img{width:100%;height:100%;max-height:80vh;object-fit:cover}
+.postm-in .pm-img .cap{border-top:1px solid #eee}
+.postm-side{padding:18px;overflow:auto}
+.postm-side .close{float:right;border:0;background:none;font-size:26px;line-height:1}
+.pm-actions{display:flex;gap:14px;font-size:22px;margin-top:12px}
+.pm-actions button{border:0;background:none;font-size:22px}
+.pm-actions button.on{color:#ed4956}
+
+/* TIKTOK */
+.tiktok-stage{background:radial-gradient(700px 280px at 0% 0%,rgba(37,244,238,.28),transparent 55%),radial-gradient(640px 280px at 100% 100%,rgba(254,44,85,.32),transparent 55%),#0c0c0e;border-radius:18px;padding:26px;color:#fff;border:1px solid rgba(37,244,238,.35)}
+.tt-wrap{display:flex;justify-content:center;gap:32px;align-items:flex-start;flex-wrap:wrap}
+.phone-col{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:100%}
+.phone{height:min(660px,78vh);width:auto;aspect-ratio:9/16;max-width:100%;background:#000;border-radius:34px;border:9px solid #161618;overflow:hidden;box-shadow:0 0 0 2px #25f4ee,0 0 0 5px #fe2c55,0 20px 50px rgba(0,0,0,.5)}
+.phone video{width:100%;height:100%;object-fit:cover;background:#000}
+.phone-cap{font-size:12.5px;color:#bdbdbd;text-align:center}
+.tt-note{width:min(420px,100%);padding-top:6px}
+.tt-note h2{font-size:34px;color:#fff}
+.tt-note p{color:#d0d0d0}
+.tt-profile{display:flex;gap:12px;align-items:center;margin-bottom:14px}
+.tt-profile img{width:58px;height:58px;border-radius:50%;border:2px solid #fff}
+.tt-profile b{display:block;font-size:18px}
+.tt-profile small{color:#aaa}
+.tt-top{display:flex;gap:18px;font-weight:700;font-size:15px;margin:6px 0 10px}
+.tt-top span{opacity:.6}
+.tt-top span.on{opacity:1;border-bottom:2px solid #fff;padding-bottom:2px}
+.tt-side{display:flex;gap:12px;flex-wrap:wrap;margin:8px 0}
+.tt-side button{border:0;background:#1f1f22;color:#fff;border-radius:14px;padding:8px 12px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:12px;font-weight:700;min-width:70px}
+.tt-side .ico{font-size:22px}
+.tt-side button.liked .ico{color:#fe2c55}
+.tt-cap{background:#1a1a1d;border-radius:12px;padding:12px 14px;margin:10px 0}
+.tt-cap b{display:block}
+.tt-cap p{margin:4px 0 0;font-size:14px;color:#e6e6e6}
+.tt-music{font-size:13.5px;color:#cfcfcf;margin-top:6px}
+.tt-btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.soundbtn{border:0;border-radius:999px;background:#fe2c55;color:#fff;font-weight:800;padding:11px 18px;font-size:14px}
+.soundbtn.on{background:#fff;color:#111}
+.navbtn{border:1px solid #555;border-radius:999px;background:transparent;color:#fff;font-weight:700;padding:10px 16px}
+.clip-list{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.clip-list button{border:2px solid transparent;background:#1a1a1d;color:#fff;border-radius:12px;padding:6px;width:120px;text-align:left;font-size:12.5px}
+.clip-list button.on{border-color:#25f4ee}
+.clip-list img{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:8px;margin-bottom:6px}
+
+/* GOOGLE */
+.g{max-width:980px;margin:0 auto;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.12);font-family:Roboto,Arial,sans-serif}
+.g-cover img{width:100%;height:280px;object-fit:cover}
+.g-body{padding:20px 24px 26px}
+.g h1{font-family:Roboto,Arial,sans-serif;font-size:28px;margin:0}
+.rating{display:flex;gap:8px;align-items:center;flex-wrap:wrap;color:#5f6368}
+.rating b{color:#202124;font-size:18px}
+.stars{color:#fbbc04;letter-spacing:1px}
+.g-actions{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0}
+.g-actions a,.g-actions button{border:1px solid #dadce0;border-radius:999px;padding:8px 16px;color:#1a73e8;font-weight:600;text-decoration:none;background:#fff;font-size:14.5px}
+.g-cols{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:22px}
+.chips{display:flex;gap:6px;flex-wrap:wrap}
+.chips span{background:#e8f0fe;color:#174ea6;border-radius:999px;padding:5px 10px;font-size:13px;font-weight:600}
+.g-info p{margin:6px 0}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
+.g-photos figure{margin:0}
+.g-photos img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px}
+.g-photos figcaption{font-size:11.5px;color:#5f6368;padding-top:3px}
+.g-review{border-top:1px solid #eee;padding:12px 0}
+.g-update{background:#f8f9fa;border-radius:10px;padding:12px;margin-top:10px}
+.g-update img{width:100%;max-height:240px;object-fit:cover;border-radius:8px;margin-top:8px}
+
+/* NEXTDOOR */
+.nd{max-width:760px;margin:0 auto;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.nd-hero{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:16px}
+.nd-hero .cov img{width:100%;height:220px;object-fit:cover}
+.nd-top{display:flex;gap:14px;align-items:center;padding:14px 18px;flex-wrap:wrap}
+.nd-top img.av{width:84px;height:84px;border-radius:50%;margin-top:-50px;border:4px solid #fff;background:#fff}
+.nd-mark{background:#8ed500;color:#fff;font-weight:800;border-radius:8px;padding:4px 8px;font-size:13px}
+.nd-post{background:#fff;border-radius:14px;padding:16px 18px;box-shadow:0 6px 20px rgba(0,0,0,.08);margin-bottom:14px}
+.nd-post .who{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.nd-post .who img{width:42px;height:42px;border-radius:50%}
+.nd-post .who small{display:block;color:#6b6b6b}
+.nd-post figure{margin:10px 0 0}
+.nd-post figure img{width:100%;max-height:380px;object-fit:cover;border-radius:8px}
+.nd-actions{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.nd-actions button{border:0;background:#f1f1ee;border-radius:999px;padding:8px 12px;font-weight:700}
+.nd-actions button.on{background:#e5f6c8;color:#245c00}
+.rec{display:inline-block;background:#e5f6c8;color:#245c00;border-radius:999px;padding:3px 10px;font-size:12.5px;font-weight:700}
+
+/* PINTEREST */
+.pin{max-width:1000px;margin:0 auto;font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.pin-head{background:linear-gradient(120deg,#fff,#fff5f6);border-radius:14px;padding:22px;display:flex;gap:18px;align-items:center;box-shadow:0 6px 20px rgba(230,0,35,.12);margin-bottom:18px;flex-wrap:wrap;border-top:6px solid #e60023}
+.pin-head img{width:96px;height:96px;border-radius:50%}
+.pin-head h1{font-family:inherit;font-size:28px;margin:0}
+.pin-follow{border:0;background:#e60023;color:#fff;border-radius:999px;padding:10px 18px;font-weight:700;margin-left:auto}
+.pin-follow.on{background:#111}
+.pin-grid{columns:4 200px;column-gap:16px}
+.pin-card{break-inside:avoid;margin:0 0 16px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.pin-card img{width:100%}
+.pin-card .t{padding:10px 12px 4px;font-weight:700}
+.pin-card .save{margin:4px 12px 12px;border:0;background:#e60023;color:#fff;border-radius:999px;padding:6px 12px;font-weight:700;font-size:13px}
+.pin-card .save.on{background:#111}
+.pin-card .cap{border-top:1px solid #f0ece4}
+
+footer.foot{background:var(--green-d);color:#c9d6d3;text-align:center;font-size:13.5px;padding:16px}
+footer.foot a{color:#fff}
+
+@media (max-width:860px){
+  .fb-body,.g-cols,.postm-in,.ig-head{grid-template-columns:1fr}
+  .fb .cover img{height:220px}
+  .fb-id .avatar{width:110px;height:110px;margin-top:-44px}
+  .fb-actions{margin-left:0}
+  .ig-head{justify-items:start;padding:20px}
+  .g-photos{grid-template-columns:repeat(2,1fr)}
+  .tt-wrap{flex-direction:column;align-items:center}
+  .phone{height:auto;width:min(340px,100%)}
+  .tt-note{width:100%}
+  .postm-in{grid-template-columns:1fr;overflow:auto}
+  .postm-in .pm-img img{max-height:46vh}
+}
+@media (max-width:520px){
+  .plats{gap:6px}
+  .plat{font-size:14px;padding:7px 10px}
+  .pin-grid{columns:2 140px}
+  .fb-id h1{font-size:24px}
+}
+.pm-img{display:flex;flex-direction:column;background:#faf7f5}
+.postm-in .pm-img img{flex:1;min-height:0}
+.avatar-img{background:#f6efe6}
+.fb .cover img{object-position:50% 45%}
+@media (max-width:860px){.fb .cover-copy{padding-left:146px;min-height:76px}}
+@media (max-width:520px){.fb .cover-copy{padding:10px 16px;min-height:0}.fb-id .avatar{margin-top:10px}}
+
+.plat[data-plat="facebook"], .plat[data-p="facebook"]{border-color:#1877f2}
+.plats .plat:nth-child(1){border-color:#1877f2;color:#1877f2}
+.plats .plat:nth-child(2){border-color:#E64980;color:#C2255C}
+.plats .plat:nth-child(3){border-color:#111;color:#111}
+.plats .plat:nth-child(4){border-color:#1a73e8;color:#1a73e8}
+.plats .plat:nth-child(5){border-color:#8ed500;color:#3d7a00}
+.plats .plat:nth-child(6){border-color:#e60023;color:#e60023}
+.plats .plat[aria-selected="true"]{color:#fff}
+.ig-topbar{background:linear-gradient(90deg,#fff7fb,#fff);border-bottom:3px solid transparent;border-image:linear-gradient(90deg,#f9ce34,#ee2a7b,#6228d7) 1}
+.note{border-left-color:#E64980;background:#fff}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social media mockup preview for <b>Flowered Occasions</b> · Prepared by Justin Posey · Not their live social pages</div>
+<header class="top">
+  <div class="top-in">
+    <img class="logo" src="logo.png" alt="Flowered Occasions round floral door sign">
+    <div class="title">Social Media Preview<small>Flowered Occasions · Plainfield, IN</small></div>
+    <a class="back" href="index.html">← Demo Website</a>
+  </div>
+  <div class="plats" role="tablist" aria-label="Platforms">
+    <button class="plat" role="tab" data-view="facebook" aria-selected="true">Facebook <span class="badge">Existing · 3,025 followers</span></button>
+    <button class="plat" role="tab" data-view="instagram" aria-selected="false">Instagram <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="tiktok" aria-selected="false">TikTok <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="google" aria-selected="false">Google <span class="badge">Business Profile</span></button>
+    <button class="plat" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor <span class="badge">Suggested New Platform</span></button>
+    <button class="plat" role="tab" data-view="pinterest" aria-selected="false">Pinterest <span class="badge">Existing · flowers3333</span></button>
+  </div>
+  <div class="stripe" aria-hidden="true"></div>
+</header>
+<div class="intro"><p>Tap a platform above to see how Flowered Occasions could look. Likes, follows, highlights, stories, pins, and the TikTok videos are clickable.</p></div>
+
+<main class="stage">
+  <!-- FACEBOOK -->
+  <section class="view on" id="facebook" role="tabpanel">
+    <p class="note"><b>Facebook today:</b> facebook.com/floweredoccas has 3,025 followers and is the shop's main social page. This mockup updates the address to 110 W. Main St., links to the new website, and shows regular posts of real arrangements, weddings, and sympathy work.</p>
+    <div class="fb">
+      <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">Search Facebook</div></div>
+      <div class="cover"><img src="everyday-bright-mix.jpg" alt="Bright mixed bouquet by Flowered Occasions"></div>
+      <div class="cover-copy"><b>Flowers for every occasion, designed by Kelly</b><span>Weddings · Sympathy · Everyday flowers · Special events · Main Street, Plainfield</span></div>
+      <div class="fb-id">
+        <img class="avatar avatar-img" src="logo.png" alt="Flowered Occasions door sign used as profile picture">
+        <div>
+          <h1>Flowered Occasions</h1>
+          <div class="meta">3,025 followers · Florist · Plainfield, IN</div>
+        </div>
+        <div class="fb-actions">
+          <a class="fb-btn blue" href="tel:+13178397331">Call Now</a>
+          <button class="fb-btn gray follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+          <button class="fb-btn gray" type="button">Message</button>
+        </div>
+      </div>
+      <div class="fb-tabs"><span class="on">Posts</span><span>About</span><span>Reviews</span><span>Photos</span><span>Weddings</span></div>
+      <div class="fb-body">
+        <aside>
+          <div class="card intro-card">
+            <h2>Intro</h2>
+            <p>Flowered Occasions can help you with all of your wedding, everyday flowers, special events and sympathy flowers.</p>
+            <p>📍 110 W Main St, Plainfield, IN 46168</p>
+            <p>📞 <a href="tel:+13178397331">(317) 839-7331</a></p>
+            <p>🕒 Mon, Wed &amp; Fri 9 AM–4 PM (per Yelp) · call to confirm</p>
+            <p>✉️ <a href="mailto:floweredoccasions@hotmail.com">floweredoccasions@hotmail.com</a></p>
+            <p>🔗 Website: <a href="index.html">floweredoccasions.net (new site preview)</a></p>
+          </div>
+          <div class="card">
+            <h2>Photos</h2>
+            <div class="photos-grid">
+              <figure><img src="everyday-pink-roses.jpg" alt="Pink rose bouquet"><figcaption>Everyday bouquet</figcaption></figure>
+              <figure><img src="bride-colorful.jpg" alt="Colorful bridal bouquet"><figcaption>Bridal bouquet</figcaption></figure>
+              <figure><img src="sympathy-heart-sunflower.jpg" alt="Sunflower sympathy heart"><figcaption>Sympathy heart</figcaption></figure>
+              <figure><img src="corsage-peacock.jpg" alt="Peacock feather corsage"><figcaption>Corsage</figcaption></figure>
+              <figure><img src="wreath-poinsettia.jpg" alt="Poinsettia wreath"><figcaption>Holiday wreath</figcaption></figure>
+              <figure><img src="plant-basket.jpg" alt="Plant basket"><figcaption>Plants</figcaption></figure>
+            </div>
+          </div>
+        </aside>
+        <div>
+          <div class="card composer"><img class="avatar-img" src="logo.png" alt=""><div>What's blooming in the shop today?</div></div>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Flowered Occasions</b><small>December · 🌎</small></div></div>
+            <p>🌻 Bouquet of the Month: our Sunny Winter Bouquet! Bright sunflowers and a red bow to chase away the gray. Call (317) 839-7331 to order.</p>
+            <figure><img src="bouquet-sunflowers.jpg" alt="Bright sunflower bouquet"><figcaption class="cap">Sunflower bouquet with white daisies</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">94</span></span><span><span class="cmt-count">11</span> comments · 8 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Flowered Occasions</b><small>Wedding season planning · 🌎</small></div></div>
+            <p>💍 Planning a 2027 wedding? Kelly designs bridal bouquets, ceremony arches, reception centerpieces, and cake flowers around the colors you love. Message us to set up a consultation.</p>
+            <figure><img src="bride-colorful.jpg" alt="Bride holding a bright pink, purple and blue bouquet"><figcaption class="cap">Bright pink, purple, and blue bridal bouquet</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">138</span></span><span><span class="cmt-count">16</span> comments · 19 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+            <div class="comments"><div class="comment"><div class="bub"><b>Valerie B.</b>She created my wedding bouquet, and it was more beautiful than I could have even imagined.</div></div></div>
+          </article>
+          <article class="card post">
+            <div class="post-h"><img class="avatar-img" src="logo.png" alt=""><div><b>Flowered Occasions</b><small>Sympathy flowers · 🌎</small></div></div>
+            <p>🤍 When a family needs sympathy flowers, we take the time to listen and create a tribute that feels personal — casket sprays, standing sprays, wreaths, and headstone saddles.</p>
+            <figure><img src="sympathy-heart-sunflower.jpg" alt="Heart-shaped sunflower sympathy wreath"><figcaption class="cap">Heart-shaped sunflower sympathy wreath</figcaption></figure>
+            <div class="post-stats"><span>👍❤️ <span class="like-count">71</span></span><span><span class="cmt-count">6</span> comments · 4 shares</span></div>
+            <div class="post-act"><button class="like" type="button">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM -->
+  <section class="view" id="instagram" role="tabpanel">
+    <p class="note"><b>Instagram (suggested):</b> Flowered Occasions' website links to Facebook, Pinterest, and X, but not Instagram. Florals are made for Instagram — this mockup adds story highlights for Weddings, Sympathy, Everyday, Corsages, and the Shop. Tap a highlight or a post.</p>
+    <div class="ig">
+      <div class="ig-topbar"><span>📷 Instagram</span><span>♡ ✈</span></div>
+      <div class="ig-head">
+        <div class="ig-av"><img class="avatar-img" src="logo.png" alt="Flowered Occasions door sign"></div>
+        <div>
+          <div class="ig-user">
+            <h1>floweredoccasions</h1>
+            <button class="follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+            <button class="gray" type="button">Message</button>
+          </div>
+          <div class="ig-stats"><span><b>florist</b></span><span><b>Plainfield</b> IN</span><span><b>25 yrs</b> design</span></div>
+          <div class="ig-bio">
+            <b>Flowered Occasions</b>
+            <p>💐 Weddings · sympathy · everyday flowers</p>
+            <p>🌸 Corsages, plants, silks &amp; home décor</p>
+            <p>📍 110 W Main St, Plainfield, IN</p>
+            <p>📞 (317) 839-7331</p>
+            <p><a href="arrangements.html">floweredoccasions.net/arrangements</a></p>
+          </div>
+        </div>
+      </div>
+      <div class="hls">
+        <button class="hl" type="button" data-story="0"><span class="ring"><img src="bride-colorful.jpg" alt=""></span><span>Weddings</span></button>
+        <button class="hl" type="button" data-story="1"><span class="ring"><img src="sympathy-heart-sunflower.jpg" alt=""></span><span>Sympathy</span></button>
+        <button class="hl" type="button" data-story="2"><span class="ring"><img src="everyday-bright-mix.jpg" alt=""></span><span>Everyday</span></button>
+        <button class="hl" type="button" data-story="3"><span class="ring"><img src="corsage-pink-gerbera.jpg" alt=""></span><span>Corsages</span></button>
+        <button class="hl" type="button" data-story="4"><span class="ring"><img src="logo.png" alt=""></span><span>The Shop</span></button>
+      </div>
+      <div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>▯ TAGGED</span></div>
+      <div class="ig-grid" id="igGrid"></div>
+    </div>
+  </section>
+
+  <!-- TIKTOK -->
+  <section class="view" id="tiktok" role="tabpanel">
+    <p class="note"><b>TikTok (suggested):</b> Short videos of bouquets, wedding flowers, and corsages travel well on TikTok. These two looping vertical clips are made from Flowered Occasions' own arrangement photos, with an original upbeat pop groove.</p>
+    <div class="tiktok-stage">
+      <div class="tt-wrap">
+        <div class="phone-col">
+          <div class="phone"><video id="ttVideo" autoplay loop muted playsinline poster="tiktok-bouquets-poster.jpg" src="tiktok-bouquets.mp4"></video></div>
+          <div class="phone-cap" id="ttPhoneCap">Clip made from Flowered Occasions photos · everyday bouquets</div>
+        </div>
+        <div class="tt-note">
+          <div class="tt-profile"><img class="avatar-img" src="logo.png" alt=""><div><b>@floweredoccasions</b><small>Flowered Occasions · Plainfield, IN</small></div></div>
+          <div class="tt-top"><span>Following</span><span class="on">For You</span></div>
+          <div class="tt-side">
+            <button type="button" id="ttLike"><span class="ico">♥</span><span class="cnt">326</span></button>
+            <button type="button"><span class="ico">💬</span><span>28</span></button>
+            <button type="button"><span class="ico">🔖</span><span>57</span></button>
+            <button type="button"><span class="ico">↗</span><span>Share</span></button>
+          </div>
+          <div class="tt-cap">
+            <b id="ttUser">@floweredoccasions</b>
+            <p id="ttCap">Fresh bouquets from our Main Street shop 💐🌻 #plainfieldindiana #florist #floweredoccasions</p>
+            <div class="tt-music">♫ Bright bouquet bounce · original upbeat track</div>
+          </div>
+          <div class="tt-btns">
+            <button class="soundbtn" id="soundBtn" type="button">Sound OFF</button>
+            <button class="navbtn" id="prevClip" type="button">↑ Previous</button>
+            <button class="navbtn" id="nextClip" type="button">↓ Next</button>
+          </div>
+          <div class="clip-list">
+            <button type="button" class="on" data-i="0"><img src="tiktok-bouquets-poster.jpg" alt="">Everyday bouquets</button>
+            <button type="button" data-i="1"><img src="tiktok-weddings-poster.jpg" alt="">Weddings &amp; corsages</button>
+          </div>
+          <p style="margin-top:14px">Videos start muted so they can autoplay. Tap <b>Sound OFF</b> to turn the music on, and use the arrows or thumbnails to switch clips. Controls sit beside the phone so nothing covers the video.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GOOGLE -->
+  <section class="view" id="google" role="tabpanel">
+    <p class="note"><b>Google Business Profile:</b> Reviews aggregated on ChamberofCommerce.com show 5.0 from 69 Google reviews. This mockup keeps the address at 110 W. Main St., links the new website, and adds arrangement photos and updates.</p>
+    <div class="g">
+      <div class="g-cover"><img src="everyday-bright-mix.jpg" alt="Bright mixed bouquet by Flowered Occasions"></div>
+      <div class="cap">Bright mixed bouquet by Flowered Occasions</div>
+      <div class="g-body">
+        <div style="display:flex;gap:14px;align-items:center;flex-wrap:wrap">
+          <img class="avatar-img" src="logo.png" alt="" style="width:68px;height:68px;border-radius:50%">
+          <div>
+            <h1>Flowered Occasions</h1>
+            <div class="rating"><b>5.0</b><span class="stars">★★★★★</span><span>69 Google reviews (via ChamberofCommerce.com) · Florist</span></div>
+          </div>
+        </div>
+        <div class="g-actions">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=110+W+Main+St,+Plainfield,+IN+46168" target="_blank" rel="noopener">Directions</a>
+          <a href="tel:+13178397331">Call</a>
+          <a href="index.html">Website</a>
+          <a href="arrangements.html">Arrangements</a>
+          <button type="button" class="follow" data-off="Save" data-on="Saved">Save</button>
+        </div>
+        <div class="g-cols">
+          <div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px">About</h2>
+            <p>Flowered Occasions specializes in weddings, sympathy, everyday flowers, events and all other occasions. We have lots of everyday home décor at the store.</p>
+            <div class="chips"><span>Weddings</span><span>Sympathy flowers</span><span>Everyday bouquets</span><span>Corsages</span><span>Plants</span><span>Silk flowers</span><span>Home décor</span><span>Accessible</span></div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">Photos</h2>
+            <div class="g-photos">
+              <figure><img src="hero-sunflowers.jpg" alt=""><figcaption>Sunflower bouquet</figcaption></figure>
+              <figure><img src="bride-red-bouquet.jpg" alt=""><figcaption>Bridal bouquet</figcaption></figure>
+              <figure><img src="sympathy-casket-red.jpg" alt=""><figcaption>Casket spray</figcaption></figure>
+              <figure><img src="corsage-pink-gerbera.jpg" alt=""><figcaption>Corsage</figcaption></figure>
+            </div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">Reviews</h2>
+            <div class="g-review"><b>Hannah Ward</b> <span class="stars">★★★★★</span><p>“Kelly is absolutely amazing. She did the flowers for my December wedding. I could not be more happy with how they turned out and how long they lasted. My bouquet was beautiful for more than 2 weeks.”</p></div>
+            <div class="g-review"><b>Marty Frederick</b> <span class="stars">★★★★★</span><p>“You came to me highly recommended by Joe Southwood and you lived up to all. Thank you for the outstanding service.”</p></div>
+            <div class="g-review"><b>Carl Greenlee II</b> <span class="stars">★★★★★</span><p>“This place is great! She was super busy and still was able to get what I needed!”</p></div>
+          </div>
+          <div>
+            <div class="g-info">
+              <p>📍 110 W Main St, Plainfield, IN 46168</p>
+              <p>🕒 Mon, Wed &amp; Fri 9 AM–4 PM (Yelp listing) · call to confirm</p>
+              <p>📞 <a href="tel:+13178397331">(317) 839-7331</a></p>
+              <p>🔗 <a href="index.html">New website preview</a></p>
+            </div>
+            <h2 style="font-family:Roboto,Arial,sans-serif;font-size:18px;margin-top:18px">From the owner</h2>
+            <div class="g-update"><b>Now across the street at 110 W. Main</b><p style="margin:4px 0 0">Visit Kelly and Ava at our new Main Street shop, right across from our previous location.</p><img src="logo.png" alt="Flowered Occasions door sign" style="max-width:220px;display:block;margin-left:auto;margin-right:auto"><div class="cap" style="padding-left:0">Flowered Occasions door sign</div></div>
+            <div class="g-update"><b>Wedding consultations</b><p style="margin:4px 0 0">Planning a wedding? Call to set up a consultation with Kelly.</p><img src="arch-purple-white.jpg" alt="Ceremony arch"><div class="cap" style="padding-left:0">Ceremony arch with purple and white flowers</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEXTDOOR -->
+  <section class="view" id="nextdoor" role="tabpanel">
+    <p class="note"><b>Nextdoor (suggested):</b> A free business page lets neighbors in Plainfield, Avon, and nearby towns recommend the shop for birthdays, sympathy flowers, proms, and weddings.</p>
+    <div class="nd">
+      <div class="nd-hero">
+        <div class="cov"><img src="everyday-roses-yellow.jpg" alt="Yellow and peach roses"></div>
+        <div class="cap">Pink mixed bouquet by Flowered Occasions</div>
+        <div class="nd-top">
+          <img class="av avatar-img" src="logo.png" alt="">
+          <div style="flex:1;min-width:200px"><span class="nd-mark">nextdoor</span><h1 style="font-family:inherit;font-size:24px;margin:6px 0 2px">Flowered Occasions</h1><div style="color:#6b6b6b">Florist · Plainfield, IN · <span class="rec">Neighborhood favorite</span></div></div>
+          <button class="fb-btn" style="background:#8ed500;color:#123" type="button" id="ndRec">Recommend</button>
+        </div>
+      </div>
+      <article class="nd-post">
+        <div class="who"><img class="avatar-img" src="logo.png" alt=""><div><b>Flowered Occasions</b><small>Plainfield · Local business</small></div></div>
+        <p>Hello, neighbors! We've reopened across the street at 110 W. Main St. Stop in to see fresh flowers, plants, silks, antiques, and home décor.</p>
+        <figure><img src="everyday-bright-mix.jpg" alt="Bright mixed bouquet"><figcaption class="cap">Bright mixed bouquet</figcaption></figure>
+        <div class="nd-actions"><button type="button" class="ndlike">👍 Helpful</button><button type="button">💬 Reply</button></div>
+      </article>
+      <article class="nd-post">
+        <div class="who"><img class="avatar-img" src="logo.png" alt=""><div><b>Kelly</b><small>Owner · Flowered Occasions</small></div></div>
+        <p>🌸 Prom and homecoming season sneaks up fast! Order corsages and boutonnieres early so we can match your colors. Thank you for supporting a Main Street Plainfield business.</p>
+        <figure><img src="corsage-peacock.jpg" alt="Peacock feather corsage"><figcaption class="cap">Peacock feather corsage</figcaption></figure>
+        <div class="nd-actions"><button type="button" class="ndlike">👍 Helpful</button><button type="button">💬 Reply</button></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- PINTEREST -->
+  <section class="view" id="pinterest" role="tabpanel">
+    <p class="note"><b>Pinterest today:</b> The shop already has a Pinterest profile, pinterest.com/flowers3333 (“Kelly King - Flowered Occasions”), linked from its website, with saves as recent as December 21, 2026. This mockup turns it into boards of the shop's own wedding, sympathy, and everyday work, each pin linking back to the new site.</p>
+    <div class="pin">
+      <div class="pin-head">
+        <img class="avatar-img" src="logo.png" alt="">
+        <div><h1>Flowered Occasions</h1><div style="color:#6d6360">flowers3333 · Plainfield, Indiana · Weddings, bouquets &amp; sympathy flowers</div></div>
+        <button class="pin-follow follow" type="button" data-off="Follow" data-on="Following">Follow</button>
+      </div>
+      <div class="pin-grid" id="pinGrid"></div>
+    </div>
+  </section>
+</main>
+<footer class="foot">Demo social mockups prepared by Justin Posey · <a href="index.html">Back to the Flowered Occasions demo website</a></footer>
+
+<div class="story" id="story" role="dialog" aria-modal="true" aria-label="Instagram story viewer">
+  <div class="story-frame">
+    <div class="story-bars" id="storyBars"></div>
+    <div class="story-head"><img class="avatar-img" src="logo.png" alt=""><span id="storyTitle">Weddings</span><button class="close" id="storyClose" type="button" aria-label="Close story">×</button></div>
+    <div class="story-media"><img id="storyImg" src="bride-peach-bouquet.jpg" alt=""><div class="cap" id="storyCap"></div></div>
+    <div class="story-nav"><button type="button" id="storyPrev">‹ Back</button><button type="button" id="storyNext">Next ›</button></div>
+  </div>
+</div>
+
+<div class="postm" id="postm" role="dialog" aria-modal="true" aria-label="Instagram post">
+  <div class="postm-in">
+    <div class="pm-img"><img id="pmImg" src="bride-peach-bouquet.jpg" alt=""><div class="cap" id="pmCap"></div></div>
+    <div class="pm-side">
+      <button class="close" id="pmClose" type="button" aria-label="Close post">×</button>
+      <div class="post-h"><img class="avatar-img" src="logo.png" alt="" style="width:36px;height:36px;border-radius:50%"><b>floweredoccasions</b></div>
+      <p id="pmText"></p>
+      <div class="pm-actions"><button type="button" id="pmLike" aria-label="Like">♡</button><span>💬</span><span>✈</span></div>
+      <p style="margin-top:8px"><b id="pmLikes">128</b> likes</p>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  // platform tabs
+  var plats=[].slice.call(document.querySelectorAll('.plat'));
+  var views=[].slice.call(document.querySelectorAll('.view'));
+  var video=document.getElementById('ttVideo');
+  function showView(id){
+    if(!document.getElementById(id) || !document.getElementById(id).classList.contains('view')) id='facebook';
+    plats.forEach(function(p){p.setAttribute('aria-selected', p.dataset.view===id?'true':'false');});
+    views.forEach(function(v){v.classList.toggle('on', v.id===id);});
+    if(id==='tiktok'){ video.play().catch(function(){}); } else { video.pause(); }
+  }
+  plats.forEach(function(p){p.addEventListener('click',function(){showView(p.dataset.view);history.replaceState(null,'','#'+p.dataset.view);});});
+  showView((location.hash||'#facebook').slice(1));
+  window.addEventListener('hashchange',function(){showView(location.hash.slice(1));});
+
+  // follow buttons
+  document.querySelectorAll('.follow').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.classList.toggle('on');
+      b.textContent=on?b.dataset.on:b.dataset.off;
+    });
+  });
+
+  // facebook likes
+  document.querySelectorAll('.post-act .like').forEach(function(b){
+    b.addEventListener('click',function(){
+      var c=b.closest('.post').querySelector('.like-count');
+      var on=b.classList.toggle('on');
+      c.textContent=parseInt(c.textContent,10)+(on?1:-1);
+      b.textContent=on?'👍 Liked':'👍 Like';
+    });
+  });
+
+  // instagram grid
+  var posts=[
+    {img:'everyday-bright-mix.jpg',cap:'Bright mixed bouquet',text:'A burst of color from our Main Street shop 💐 #plainfieldindiana #florist',likes:164},
+    {img:'bride-colorful.jpg',cap:'Bright pink, purple and blue bridal bouquet',text:'Bright pink, purple, and blue for a joyful bride 💍',likes:241},
+    {img:'sympathy-heart-sunflower.jpg',cap:'Heart-shaped sunflower sympathy wreath',text:'A sunflower heart to honor someone special 🤍',likes:118},
+    {img:'corsage-peacock.jpg',cap:'Peacock feather corsage',text:'Prom corsages in every color 🌸',likes:97},
+    {img:'everyday-roses-yellow.jpg',cap:'Yellow and peach roses',text:'Yellow and peach roses for a sweet friend 💐',likes:132},
+    {img:'arch-purple-white.jpg',cap:'Ceremony arch with purple and white flowers',text:'Ceremony arches that transform the space ✨',likes:205},
+    {img:'wreath-poinsettia.jpg',cap:'Holiday wreath with poinsettias',text:'Holiday wreaths are ready 🎄',likes:88},
+    {img:'cake-colorful.jpg',cap:'Wedding cake with colorful flowers',text:'Cake flowers to match the bouquet 🎂',likes:143},
+    {img:'plant-basket.jpg',cap:'Blooming plant basket',text:'Plants, silks, and home décor in the shop 🌿',likes:76}
+  ];
+  var grid=document.getElementById('igGrid');
+  posts.forEach(function(p,i){
+    var b=document.createElement('button');
+    b.type='button';
+    b.innerHTML='<img src="'+p.img+'" alt="'+p.cap+'"><span class="lbl">'+p.cap+'</span>';
+    b.addEventListener('click',function(){openPost(i);});
+    grid.appendChild(b);
+  });
+  var postm=document.getElementById('postm'), pmLike=document.getElementById('pmLike'), curPost=0;
+  function openPost(i){
+    curPost=i; var p=posts[i];
+    document.getElementById('pmImg').src=p.img;
+    document.getElementById('pmImg').alt=p.cap;
+    document.getElementById('pmCap').textContent=p.cap;
+    document.getElementById('pmText').textContent=p.text;
+    document.getElementById('pmLikes').textContent=p.likes;
+    pmLike.classList.remove('on'); pmLike.textContent='♡';
+    pmLike.dataset.base=p.likes;
+    postm.classList.add('open');
+  }
+  pmLike.addEventListener('click',function(){
+    var on=pmLike.classList.toggle('on');
+    pmLike.textContent=on?'♥':'♡';
+    document.getElementById('pmLikes').textContent=parseInt(pmLike.dataset.base,10)+(on?1:0);
+  });
+  document.getElementById('pmClose').addEventListener('click',function(){postm.classList.remove('open');});
+  postm.addEventListener('click',function(e){if(e.target===postm) postm.classList.remove('open');});
+
+  // stories
+  var stories=[
+    {title:'Weddings',img:'bride-colorful.jpg',cap:'Bridal bouquets designed around your colors'},
+    {title:'Weddings',img:'arch-purple-white.jpg',cap:'Ceremony arches, aisle flowers & altar arrangements'},
+    {title:'Sympathy',img:'sympathy-heart-sunflower.jpg',cap:'Heart-shaped sunflower sympathy wreath'},
+    {title:'Sympathy',img:'sympathy-casket-red.jpg',cap:'Casket sprays, standing sprays & headstone saddles'},
+    {title:'Everyday',img:'everyday-bright-mix.jpg',cap:'Everyday bouquets for birthdays & thank-yous'},
+    {title:'Everyday',img:'bouquet-sunflowers.jpg',cap:'Bouquet of the Month: Sunny Winter Bouquet'},
+    {title:'Corsages',img:'corsage-teal.jpg',cap:'Wrist corsages for prom & homecoming'},
+    {title:'Corsages',img:'corsage-peacock.jpg',cap:'Peacock feather corsage'},
+    {title:'The Shop',img:'logo.png',cap:'Flowered Occasions · 110 W Main St, Plainfield'},
+    {title:'The Shop',img:'plant-basket.jpg',cap:'Plants, silks, antiques & home décor'}
+  ];
+  var starts=[0,2,4,6,8];
+  var story=document.getElementById('story'), si=0, timer=null;
+  var bars=document.getElementById('storyBars');
+  stories.forEach(function(){var i=document.createElement('i');bars.appendChild(i);});
+  function renderStory(){
+    var s=stories[si];
+    document.getElementById('storyImg').src=s.img;
+    document.getElementById('storyCap').textContent=s.cap;
+    document.getElementById('storyTitle').textContent=s.title;
+    [].slice.call(bars.children).forEach(function(b,k){b.classList.toggle('done',k<=si);});
+    clearTimeout(timer);
+    timer=setTimeout(function(){nextStory();},4000);
+  }
+  function openStory(h){si=starts[h]||0;story.classList.add('open');renderStory();}
+  function closeStory(){story.classList.remove('open');clearTimeout(timer);}
+  function nextStory(){if(si<stories.length-1){si++;renderStory();}else{closeStory();}}
+  function prevStory(){if(si>0){si--;renderStory();}}
+  document.querySelectorAll('.hl').forEach(function(b){b.addEventListener('click',function(){openStory(parseInt(b.dataset.story,10));});});
+  document.getElementById('storyClose').addEventListener('click',closeStory);
+  document.getElementById('storyNext').addEventListener('click',nextStory);
+  document.getElementById('storyPrev').addEventListener('click',prevStory);
+  story.addEventListener('click',function(e){if(e.target===story) closeStory();});
+
+  // tiktok
+  var clips=[
+    {src:'tiktok-bouquets.mp4',poster:'tiktok-bouquets-poster.jpg',cap:'Fresh bouquets from our Main Street shop 💐🌻 #plainfieldindiana #florist #floweredoccasions',phone:'Clip made from Flowered Occasions photos · everyday bouquets',likes:326},
+    {src:'tiktok-weddings.mp4',poster:'tiktok-weddings-poster.jpg',cap:'Wedding bouquets, ceremony arches & prom corsages 💍 #weddingflowers #promcorsage #plainfieldindiana',phone:'Clip made from Flowered Occasions photos · weddings & corsages',likes:412}
+  ];
+  var ci=0, soundOn=false;
+  var soundBtn=document.getElementById('soundBtn');
+  var likeBtn=document.getElementById('ttLike');
+  function loadClip(i){
+    ci=(i+clips.length)%clips.length;
+    var c=clips[ci];
+    video.poster=c.poster;
+    video.src=c.src;
+    video.muted=!soundOn;
+    video.play().catch(function(){});
+    document.getElementById('ttCap').textContent=c.cap;
+    document.getElementById('ttPhoneCap').textContent=c.phone;
+    likeBtn.querySelector('.cnt').textContent=c.likes;
+    likeBtn.classList.remove('liked');
+    document.querySelectorAll('.clip-list button').forEach(function(b){b.classList.toggle('on',parseInt(b.dataset.i,10)===ci);});
+  }
+  document.getElementById('nextClip').addEventListener('click',function(){loadClip(ci+1);});
+  document.getElementById('prevClip').addEventListener('click',function(){loadClip(ci-1);});
+  document.querySelectorAll('.clip-list button').forEach(function(b){b.addEventListener('click',function(){loadClip(parseInt(b.dataset.i,10));});});
+  soundBtn.addEventListener('click',function(){
+    soundOn=!soundOn;
+    video.muted=!soundOn;
+    soundBtn.classList.toggle('on',soundOn);
+    soundBtn.textContent=soundOn?'Sound ON':'Sound OFF';
+    if(soundOn) video.play().catch(function(){});
+  });
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.classList.toggle('liked');
+    var c=likeBtn.querySelector('.cnt');
+    c.textContent=clips[ci].likes+(on?1:0);
+  });
+  video.addEventListener('click',function(){ if(video.paused) video.play().catch(function(){}); else video.pause(); });
+
+  // nextdoor
+  var rec=document.getElementById('ndRec');
+  rec.addEventListener('click',function(){var on=rec.classList.toggle('on');rec.textContent=on?'Recommended ✓':'Recommend';});
+  document.querySelectorAll('.ndlike').forEach(function(b){b.addEventListener('click',function(){var on=b.classList.toggle('on');b.textContent=on?'👍 Helpful ✓':'👍 Helpful';});});
+
+  // pinterest
+  var pins=[
+    {img:'bride-colorful.jpg',t:'Bright colorful bridal bouquet',cap:'Bright pink, purple, and blue bridal bouquet'},
+    {img:'bouquet-sunflowers.jpg',t:'Sunflower wedding bouquet ideas',cap:'Sunflower bridal bouquet'},
+    {img:'arch-purple-white.jpg',t:'Purple & white ceremony arch',cap:'Ceremony arch with purple and white flowers'},
+    {img:'corsage-teal.jpg',t:'Teal prom corsage',cap:'Teal wrist corsage'},
+    {img:'sympathy-heart-sunflower.jpg',t:'Sunflower sympathy heart',cap:'Heart-shaped sunflower sympathy wreath'},
+    {img:'wreath-autumn.jpg',t:'Autumn wreath for the front door',cap:'Autumn wreath'},
+    {img:'cake-colorful.jpg',t:'Colorful wedding cake flowers',cap:'Cake flowers'},
+    {img:'bouquet-purple-orange.jpg',t:'Purple and orange wedding bouquet',cap:'Purple and orange bridal bouquet'},
+    {img:'reception-centerpiece.jpg',t:'Reception centerpiece ideas',cap:'Reception centerpiece'}
+  ];
+  var pg=document.getElementById('pinGrid');
+  pins.forEach(function(p){
+    var d=document.createElement('figure');
+    d.className='pin-card';
+    d.innerHTML='<img src="'+p.img+'" alt="'+p.cap+'"><div class="cap">'+p.cap+'</div><div class="t">'+p.t+'</div><button class="save" type="button">Save</button>';
+    d.querySelector('.save').addEventListener('click',function(){var on=this.classList.toggle('on');this.textContent=on?'Saved':'Save';});
+    pg.appendChild(d);
+  });
+
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){closeStory();postm.classList.remove('open');}
+    if(story.classList.contains('open') && e.key==='ArrowRight') nextStory();
+    if(story.classList.contains('open') && e.key==='ArrowLeft') prevStory();
+  });
+})();
+</script>
+</body>
+</html>

@@ -425,7 +425,7 @@ footer.foot a{color:#fff}
           <div class="tt-cap">
             <b id="ttUser">@floweredoccasions</b>
             <p id="ttCap">Fresh bouquets from our Main Street shop 💐🌻 #plainfieldindiana #florist #floweredoccasions</p>
-            <div class="tt-music">♫ Bright bouquet bounce · original upbeat track</div>
+            <div class="tt-music">♫ Bright bouquet bounce · original upbeat pop track</div>
           </div>
           <div class="tt-btns">
             <button class="soundbtn" id="soundBtn" type="button">Sound OFF</button>
@@ -673,8 +673,8 @@ footer.foot a{color:#fff}
 
   // tiktok
   var clips=[
-    {src:'tiktok-bouquets.mp4',poster:'tiktok-bouquets-poster.jpg',cap:'Fresh bouquets from our Main Street shop 💐🌻 #plainfieldindiana #florist #floweredoccasions',phone:'Clip made from Flowered Occasions photos · everyday bouquets',likes:326},
-    {src:'tiktok-weddings.mp4',poster:'tiktok-weddings-poster.jpg',cap:'Wedding bouquets, ceremony arches & prom corsages 💍 #weddingflowers #promcorsage #plainfieldindiana',phone:'Clip made from Flowered Occasions photos · weddings & corsages',likes:412}
+    {src:'tiktok-bouquets.mp4',poster:'tiktok-bouquets-poster.jpg',cap:'Fresh bouquets from our Main Street shop 💐🌻 #plainfieldindiana #florist #floweredoccasions',phone:'Clip made from Flowered Occasions photos · everyday bouquets',likes:326,music:'♫ Bright bouquet bounce · original upbeat pop track'},
+    {src:'tiktok-weddings.mp4',poster:'tiktok-weddings-poster.jpg',cap:'Wedding bouquets, ceremony arches & prom corsages 💍 #weddingflowers #promcorsage #plainfieldindiana',phone:'Clip made from Flowered Occasions photos · weddings & corsages',likes:412,music:'♫ Sunny aisle bells · original acoustic-pop celebration'}
   ];
   var ci=0, soundOn=false;
   var soundBtn=document.getElementById('soundBtn');
@@ -682,10 +682,17 @@ footer.foot a{color:#fff}
   function loadClip(i){
     ci=(i+clips.length)%clips.length;
     var c=clips[ci];
+    video.pause();
+    video.muted=true;
+    video.removeAttribute('src');
+    video.load();
     video.poster=c.poster;
     video.src=c.src;
+    video.currentTime=0;
     video.muted=!soundOn;
     video.play().catch(function(){});
+    var music=document.querySelector('.tt-music');
+    if(music) music.textContent=c.music;
     document.getElementById('ttCap').textContent=c.cap;
     document.getElementById('ttPhoneCap').textContent=c.phone;
     likeBtn.querySelector('.cnt').textContent=c.likes;

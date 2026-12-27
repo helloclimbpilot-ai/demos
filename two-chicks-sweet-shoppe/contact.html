@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visit &amp; Custom Order | Two Chicks Sweet Shoppe</title>
+<meta name="description" content="Visit Two Chicks Sweet Shoppe at 120 E. Main St, Plainfield, IN. Hours, directions, and a custom order inquiry form.">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+<div class="topbar"><div class="wrap">
+  <span>🧁 Scratch-made pies, cheesecakes, cobblers, cupcakes &amp; cookies <span class="dot">•</span> We close when we sell out!</span>
+  <span>📍 120 E. Main St, Plainfield <span class="dot">•</span> <a href="tel:+13172942239">📞 (317) 294-2239</a></span>
+</div></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Two Chicks Sweet Shoppe logo"><span><span class="name">Two Chicks</span><span class="sub">Sweet Shoppe · Plainfield</span></span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links">☰ Menu</button>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="menu.html">Treats &amp; Menu</a></li>
+    <li><a href="custom-orders.html">Custom Orders &amp; Events</a></li>
+    <li><a href="contact.html" class="active" aria-current="page">Visit &amp; Order</a></li>
+    <li><a class="cta" href="contact.html#order">Custom Order</a></li>
+  </ul>
+</div></header>
+
+<main>
+<section class="page-hero" style="--ph:url('../img/storefront.jpg')">
+  <div class="wrap">
+    <span class="eyebrow">Visit &amp; Custom Order</span>
+    <h1>Come see what’s in the case</h1>
+    <p class="lead">120 E. Main Street, downtown Plainfield. Stop in Tuesday through Saturday, or send a custom order request with inspiration photos.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap contact-grid">
+    <div class="panel">
+      <span class="eyebrow">Downtown Plainfield</span>
+      <h2>Visit the shoppe</h2>
+      <div class="contact-lines">
+        <div>📍 <strong>120 E. Main St., Plainfield, IN 46168</strong></div>
+        <div>📞 <a href="tel:+13172942239">(317) 294-2239</a></div>
+        <div>✉️ <a href="mailto:support@twochickssweetshoppe.com">support@twochickssweetshoppe.com</a></div>
+        <div>👍 <a href="https://www.facebook.com/twochickswhiskybusiness/" target="_blank" rel="noopener">Facebook · Two Chicks Sweet Shoppe</a></div>
+      </div>
+      <h3>Hours</h3>
+      <table class="hours">
+        <tr class="closed"><td>Sunday</td><td>Closed</td></tr>
+        <tr class="closed"><td>Monday</td><td>Closed</td></tr>
+        <tr><td>Tuesday</td><td>10:00 AM – 3:00 PM</td></tr>
+        <tr><td>Wednesday</td><td>10:00 AM – 3:00 PM</td></tr>
+        <tr><td>Thursday</td><td>10:00 AM – 3:00 PM</td></tr>
+        <tr><td>Friday</td><td>10:00 AM – 4:00 PM</td></tr>
+        <tr><td>Saturday</td><td>10:00 AM – 4:00 PM</td></tr>
+      </table>
+      <p style="margin-top:12px;font-weight:800;color:var(--rose-deep)">We close when we sell out — come early for the best selection.</p>
+      <iframe class="map" title="Map of Two Chicks Sweet Shoppe, 120 E Main St, Plainfield, IN" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=120%20E%20Main%20St%2C%20Plainfield%2C%20IN%2046168&amp;z=16&amp;output=embed"></iframe>
+      <p style="margin-top:12px"><a class="btn btn-green" href="https://www.google.com/maps/dir/?api=1&amp;destination=120+E+Main+St+Plainfield+IN+46168" target="_blank" rel="noopener">Get directions →</a></p>
+    </div>
+
+    <div class="panel" id="order">
+      <span class="eyebrow">Custom order inquiry</span>
+      <h2>Tell us what you’re celebrating</h2>
+      <p class="lead">Share the occasion, talk through the details, and attach inspiration photos for cakes, cupcakes, cookie boxes or a sweet table.</p>
+      <form id="order-form" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Jane Doe"></div>
+          <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="(317) 555-0123"></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+          <div class="field"><label for="date">Event date</label><input id="date" name="date" type="date"></div>
+          <div class="field"><label for="occasion">Occasion</label>
+            <select id="occasion" name="occasion">
+              <option>Birthday</option>
+              <option>Wedding or reception</option>
+              <option>Shower or party</option>
+              <option>Holiday cookie box</option>
+              <option>Gift box</option>
+              <option>Just because</option>
+            </select>
+          </div>
+          <div class="field"><label for="guests">About how many treats?</label><input id="guests" name="guests" placeholder="e.g. 2 dozen cupcakes"></div>
+          <div class="field full">
+            <span style="font-weight:900;color:var(--green)">What sounds good?</span>
+            <div class="chips" id="chips">
+              <button class="chip" type="button">Cupcakes</button>
+              <button class="chip" type="button">Cheesecake</button>
+              <button class="chip" type="button">Cake</button>
+              <button class="chip" type="button">Cookies</button>
+              <button class="chip" type="button">Cookie box</button>
+              <button class="chip" type="button">Dessert table</button>
+            </div>
+          </div>
+          <div class="field full">
+            <div class="voice-row">
+              <label for="details">Tell us about your order</label>
+              <button class="mic-btn" type="button" id="mic-btn" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg><span class="mic-label">Tap to Speak</span></button>
+            </div>
+            <textarea id="details" name="details" placeholder="e.g. Two dozen strawberry cupcakes and a cookie dough cheesecake for Saturday — or tap the mic and talk it through."></textarea>
+            <p class="voice-status" id="voice-status" aria-live="polite"></p>
+          </div>
+          <div class="field full">
+            <label for="photos">Inspiration photos <span style="font-weight:700;color:var(--muted)">(optional, up to 5)</span></label>
+            <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Add inspiration photos">
+              <input id="photos" name="photos" type="file" accept="image/*" multiple>
+              <b>Drag photos here or tap to upload</b>
+              <span>Party trays, color themes, cakes you love · JPG, PNG, HEIC</span>
+            </div>
+            <div class="thumbs" id="thumbs"></div>
+            <div class="photo-foot"><span id="photo-count">0 of 5 photos added</span><span id="photo-status" aria-live="polite"></span></div>
+          </div>
+        </div>
+        <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-primary" type="submit">Send custom order request →</button>
+          <a class="btn btn-ghost" href="tel:+13172942239">Or call the shop</a>
+        </div>
+        <p class="form-status" id="form-status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <div class="foot-grid">
+    <div>
+      <img class="foot-logo" src="assets/img/logo.png" alt="Two Chicks Sweet Shoppe logo">
+      <p>Scratch-made pies, cheesecakes, cobblers, cupcakes, cookies and more — baked with love in downtown Plainfield.</p>
+    </div>
+    <div><h4>Visit</h4><span>120 E. Main St.<br>Plainfield, IN 46168</span><br><a href="https://www.google.com/maps/dir/?api=1&amp;destination=120+E+Main+St+Plainfield+IN+46168" target="_blank" rel="noopener">Get directions →</a></div>
+    <div><h4>Hours</h4><span>Tue–Thu · 10 AM – 3 PM<br>Fri–Sat · 10 AM – 4 PM<br>Sun–Mon · Closed</span><br><span>Closes early when sold out</span></div>
+    <div><h4>Say hello</h4><a href="tel:+13172942239">(317) 294-2239</a><br><a href="mailto:support@twochickssweetshoppe.com">support@twochickssweetshoppe.com</a><br><a href="https://www.facebook.com/twochickswhiskybusiness/" target="_blank" rel="noopener">Facebook</a></div>
+  </div>
+  <div class="foot-bottom"><span>© 2026 Two Chicks Sweet Shoppe · Plainfield, Indiana</span><span>Demo concept by ClimbPilot</span></div>
+</div></footer>
+<script>
+  const t=document.querySelector('.nav-toggle'), l=document.getElementById('nav-links');
+  if(t) t.addEventListener('click',()=>{const o=l.classList.toggle('open');t.setAttribute('aria-expanded',o);});
+</script>
+
+<script>
+(function(){
+  document.querySelectorAll('#chips .chip').forEach(c=>c.addEventListener('click',()=>c.classList.toggle('on')));
+
+  const mic=document.getElementById('mic-btn');
+  const details=document.getElementById('details');
+  const voiceStatus=document.getElementById('voice-status');
+  const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  let rec=null, listening=false;
+  function setMic(on){
+    listening=on;
+    mic.classList.toggle('listening', on);
+    mic.setAttribute('aria-pressed', on?'true':'false');
+    mic.querySelector('.mic-label').textContent = on ? 'Listening… tap to stop' : 'Tap to Speak';
+  }
+  if(!SR){
+    mic.addEventListener('click',()=>{ voiceStatus.textContent='Live speech input isn’t supported in this browser. Try Chrome, Edge, or Safari — or just type your details.'; });
+  } else {
+    mic.addEventListener('click',()=>{
+      if(listening && rec){ rec.stop(); return; }
+      rec=new SR();
+      rec.lang='en-US';
+      rec.interimResults=true;
+      rec.continuous=false;
+      const base=details.value.trim();
+      rec.onstart=()=>{ setMic(true); voiceStatus.textContent='Listening… tell us about your order.'; };
+      rec.onerror=(e)=>{ setMic(false); voiceStatus.textContent = e.error==='no-speech' ? 'No speech detected. Tap the mic and try again.' : 'Couldn’t hear that. You can type your details instead.'; };
+      rec.onend=()=>{ setMic(false); if(voiceStatus.textContent.startsWith('Listening')) voiceStatus.textContent=''; };
+      rec.onresult=(e)=>{
+        let text='';
+        for(let i=0;i<e.results.length;i++) text += e.results[i][0].transcript;
+        details.value = (base ? base + ' ' : '') + text.trim();
+        if(e.results[e.results.length-1].isFinal) voiceStatus.textContent='Got it — edit anything you’d like before sending.';
+      };
+      rec.start();
+    });
+  }
+
+  const drop=document.getElementById('dropzone');
+  const fileInput=document.getElementById('photos');
+  const thumbs=document.getElementById('thumbs');
+  const photoStatus=document.getElementById('photo-status');
+  const photoCount=document.getElementById('photo-count');
+  const MAX=5;
+  let photos=[];
+  function renderThumbs(){
+    thumbs.innerHTML='';
+    photos.forEach((p,i)=>{
+      const el=document.createElement('div');
+      el.className='thumb';
+      const img=document.createElement('img');
+      img.src=p.url; img.alt='Inspiration photo '+(i+1)+': '+p.file.name;
+      const nm=document.createElement('span');
+      nm.className='thumb-name'; nm.textContent=p.file.name;
+      const rm=document.createElement('button');
+      rm.type='button'; rm.className='thumb-remove'; rm.setAttribute('aria-label','Remove '+p.file.name); rm.textContent='×';
+      rm.addEventListener('click',(ev)=>{ ev.preventDefault(); ev.stopPropagation(); URL.revokeObjectURL(p.url); photos.splice(i,1); renderThumbs(); });
+      el.append(img,nm,rm);
+      thumbs.appendChild(el);
+    });
+    photoCount.textContent = photos.length + ' of ' + MAX + ' photos added';
+  }
+  function addFiles(list){
+    let extra=0, skipped=0;
+    [...list].forEach(f=>{
+      if(!f.type.startsWith('image/') && !/\.hei[cf]$/i.test(f.name)){ skipped++; return; }
+      if(photos.length>=MAX){ extra++; return; }
+      photos.push({file:f, url:URL.createObjectURL(f)});
+    });
+    if(extra) photoStatus.textContent='You can add up to 5 photos — '+extra+' extra photo'+(extra===1?' was':'s were')+' not added.';
+    else if(skipped) photoStatus.textContent='Only image files can be added.';
+    else photoStatus.textContent='';
+    renderThumbs();
+  }
+  fileInput.addEventListener('change',()=>{ addFiles(fileInput.files); fileInput.value=''; });
+  ['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault(); drop.classList.add('drag');}));
+  ['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault(); drop.classList.remove('drag');}));
+  drop.addEventListener('drop',e=>{ if(e.dataTransfer && e.dataTransfer.files) addFiles(e.dataTransfer.files); });
+  drop.addEventListener('keydown',e=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); fileInput.click(); } });
+
+  document.getElementById('order-form').addEventListener('submit',(e)=>{
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const email=document.getElementById('email').value.trim();
+    const status=document.getElementById('form-status');
+    if(!name || !email){ status.className='form-status'; status.textContent='Please add your name and email so we can reply.'; return; }
+    const picks=[...document.querySelectorAll('#chips .chip.on')].map(c=>c.textContent);
+    let msg='Thanks, '+name+'! Your custom order request is ready for Two Chicks Sweet Shoppe.';
+    if(picks.length) msg += ' Selected: '+picks.join(', ')+'.';
+    if(photos.length) msg += ' '+photos.length+' inspiration photo'+(photos.length===1?'':'s')+' attached.';
+    msg += ' This demo preview does not send the request yet — call (317) 294-2239 or email support@twochickssweetshoppe.com to place an order.';
+    status.className='form-status ok';
+    status.textContent=msg;
+  });
+})();
+</script>
+</body></html>

@@ -1,0 +1,8 @@
+/* JTH brand tweaks: real wide logo */
+.brand img{width:auto;height:62px;border-radius:0}
+.brand>span{display:none}
+.foot-brand img{width:auto;height:74px;border-radius:10px;background:#fff;padding:6px 10px}
+.foot-brand span{font-size:1rem}
+.btn-accent{background:var(--brand);color:#fff}
+.btn-accent:hover{background:#fff;color:var(--brand)}
+@media (max-width:640px){.brand img{height:48px}}

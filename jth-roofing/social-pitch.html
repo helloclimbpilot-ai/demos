@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Mockups | JTH Roofing / JTH Construction &amp; Consulting</title>
+<meta name="description" content="Interactive social media mockups for JTH Roofing / JTH Construction &amp; Consulting, LLC in Martinsville, Indiana.">
+<link rel="icon" href="assets/img/logo-avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#c00108;--red-dark:#8f0106;--red-soft:#fde8e8;--char:#3d424c;--deep:#23272f;--ink:#23272f;--muted:#5b616b;--paper:#f6f5f4;--line:#e4e1df;--amber:#f2b441}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.demo-bar{background:var(--deep);color:#f1f1f1;font-size:13px;text-align:center;padding:8px 14px;font-weight:700}
+.demo-bar b{color:#ff8a84}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.top{width:min(1180px,calc(100% - 32px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{height:64px;width:auto}
+.back{color:var(--red);font-weight:800;border:2px solid var(--red);border-radius:999px;padding:8px 16px;text-decoration:none;white-space:nowrap}
+.stripe{height:6px;background:linear-gradient(90deg,var(--red),var(--char),var(--red))}
+.pitch{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:26px 0 6px}
+.pitch h1{font-family:Poppins,sans-serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.05;margin:0 0 6px;color:var(--deep)}
+.pitch h1 em{font-style:normal;color:var(--red)}
+.pitch p{margin:0;color:var(--muted);font-weight:600;font-size:1.05rem}
+.plats{width:min(1180px,calc(100% - 32px));margin:16px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+.plats button{border:2px solid var(--char);background:#fff;color:var(--char);border-radius:16px;padding:10px 16px;font-weight:800;cursor:pointer;text-align:left;transition:.15s}
+.plats button small{display:block;color:var(--red);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.plats button:hover{background:var(--red-soft)}
+.plats button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.plats button[aria-selected="true"] small{color:#ffd9d7}
+main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:18px 0 56px}
+.view{display:none}
+.view.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.note{background:#fff;border-left:6px solid var(--red);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-weight:600;color:var(--deep);box-shadow:0 6px 18px rgba(35,39,47,.07)}
+.suggested{display:inline-block;background:var(--amber);color:#3d2a00;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+
+/* Facebook */
+.fb{background:#f0f2f5;color:#050505;border-radius:18px;overflow:hidden;font-family:Helvetica,Arial,sans-serif;box-shadow:0 18px 44px rgba(35,39,47,.14)}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;line-height:1}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;flex:1;max-width:280px}
+.cover{position:relative;background:var(--deep)}
+.cover img{width:100%;height:340px;object-fit:cover;object-position:center 55%}
+.cover .overlay{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;background:linear-gradient(transparent,rgba(20,22,28,.85));color:#fff;display:flex;align-items:flex-end;gap:18px}
+.cover .overlay img{width:auto;height:84px;background:#fff;border-radius:12px;padding:6px 10px}
+.cover .overlay .s{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:#ffb3af;font-weight:800}
+.cover .overlay .t{font-family:Poppins,sans-serif;font-size:1.9rem;font-weight:800;line-height:1.1}
+.fb-id{background:#fff;padding:0 24px 14px;display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.fb-av{width:168px;height:168px;border-radius:50%;border:5px solid #fff;margin-top:-70px;object-fit:cover;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);position:relative;z-index:2}
+.fb-id h2{margin:10px 0 2px;font-size:28px}
+.fb-id p{margin:0;color:#65676b;font-weight:600}
+.fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px}
+.fb-actions button{border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:15px}
+.fb-actions .pri{background:#1877f2;color:#fff}
+.fb-actions .sec{background:#e4e6eb}
+.fbtabs{display:flex;gap:4px;background:#fff;padding:0 18px;border-top:1px solid #eee;flex-wrap:wrap}
+.fbtabs button{border:0;background:transparent;padding:14px 12px;font-weight:700;cursor:pointer;color:#65676b;border-bottom:3px solid transparent;font-size:15px}
+.fbtabs button.on{color:#1877f2;border-bottom-color:#1877f2}
+.fb-body{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px}
+.box{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.1);margin-bottom:14px}
+.box h3{margin:0 0 10px;font-size:19px}
+.box .line{display:flex;gap:10px;padding:6px 0;color:#050505}
+.box .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.box .grid3 img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.post{background:#fff;border-radius:10px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.post .ph{display:flex;gap:10px;align-items:center;padding:12px 14px}
+.post .ph img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #eee}
+.post .ph b{display:block}
+.post .ph small{color:#65676b}
+.post p{margin:0 14px 10px;font-size:15px;line-height:1.45}
+.post img.photo{width:100%;height:380px;object-fit:cover}
+.ba-post{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#fff}
+.ba-post figure{margin:0;position:relative}
+.ba-post img{width:100%;height:340px;object-fit:cover}
+.ba-post figcaption{position:absolute;left:12px;top:12px;background:rgba(20,22,28,.8);color:#fff;font-weight:800;font-size:13px;border-radius:6px;padding:4px 10px;letter-spacing:.06em;text-transform:uppercase}
+.ba-post figure.after figcaption{background:var(--red)}
+.pin{display:inline-block;background:var(--red-soft);color:var(--red-dark);font-weight:800;font-size:12px;border-radius:6px;padding:3px 8px;margin:10px 14px 0}
+.counts{display:flex;justify-content:space-between;color:#65676b;font-size:14px;padding:8px 14px}
+.react{display:flex;gap:8px;padding:4px 12px;border-top:1px solid #eee}
+.react button{flex:1;border:0;background:transparent;font-weight:700;color:#65676b;padding:9px;cursor:pointer;border-radius:6px;font-size:15px}
+.react button:hover{background:#f0f2f5}
+.react button.liked{color:#1877f2}
+.pane{display:none}.pane.on{display:block}
+.photogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.photogrid img{width:100%;height:190px;object-fit:cover;border-radius:8px}
+
+/* Instagram */
+.ig{background:#fff;color:#262626;border-radius:18px;overflow:hidden;max-width:975px;margin:0 auto;border:1px solid #dbdbdb;box-shadow:0 18px 44px rgba(35,39,47,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig-top{display:flex;gap:40px;padding:30px 40px 14px;align-items:center;flex-wrap:wrap}
+.ig-av-ring{padding:4px;border-radius:50%;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.ig-av{width:150px;height:150px;border-radius:50%;border:4px solid #fff;object-fit:cover}
+.ig h2{margin:0;font-size:22px;font-weight:400}
+.ig-namerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.ig-namerow button{border:0;border-radius:8px;padding:7px 16px;font-weight:700;cursor:pointer;background:#efefef}
+.ig-namerow button.pri{background:#0095f6;color:#fff}
+.ig-stats{display:flex;gap:28px;flex-wrap:wrap;margin:8px 0;font-size:16px}
+.ig-bio{font-size:14px;line-height:1.45}
+.ig-bio b{display:block}
+.stories{display:flex;gap:18px;padding:14px 40px 20px;overflow:auto}
+.story{background:transparent;border:0;color:#262626;cursor:pointer;width:84px;text-align:center;padding:0}
+.story .ring{display:block;width:76px;height:76px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);margin:0 auto 6px}
+.story .ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff}
+.story span{display:block;font-size:12px}
+.ig-tabs{display:flex;justify-content:center;gap:50px;border-top:1px solid #dbdbdb;font-size:12px;font-weight:700;letter-spacing:.1em;color:#8e8e8e}
+.ig-tabs span{padding:14px 0}
+.ig-tabs span.on{color:#262626;border-top:1px solid #262626;margin-top:-1px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.ig-grid figure{margin:0;position:relative;cursor:pointer}
+.ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.ig-grid figure .ba-tag{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px;letter-spacing:.05em}
+.ig-grid figure:hover::after{content:attr(data-likes);position:absolute;inset:0;background:rgba(0,0,0,.35);color:#fff;display:grid;place-items:center;font-weight:800}
+.story-view{display:none;position:fixed;inset:0;background:rgba(12,13,16,.92);z-index:100;align-items:center;justify-content:center;padding:20px}
+.story-view.on{display:flex}
+.story-x-top{position:fixed;top:18px;right:22px;z-index:110;width:54px;height:54px;border-radius:50%;border:3px solid #fff;background:var(--red);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.story-x-top:hover{background:#fff;color:var(--red)}
+.story-card{position:relative;width:min(400px,100%);height:min(720px,88vh);background:#000;border-radius:16px;overflow:hidden;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.story-card img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-card::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),transparent 25%,transparent 60%,rgba(0,0,0,.7))}
+.story-prog{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:3}
+.story-prog i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.4)}
+.story-prog i.on{background:#fff}
+.story-head{position:absolute;top:22px;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:3;font-weight:700;font-size:14px}
+.story-head img{width:32px;height:32px;border-radius:50%;background:#fff}
+.story-head button{margin-left:auto;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.story-cap{position:absolute;left:18px;right:18px;bottom:70px;z-index:3}
+.story-cap .s{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#ffb3af;font-weight:800}
+.story-cap h3{margin:4px 0;font-family:Poppins,sans-serif;font-size:1.7rem}
+.story-nav{position:absolute;bottom:16px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:3}
+.story-nav button{border:0;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.92);color:#262626}
+
+/* TikTok */
+.tt-wrap{display:grid;grid-template-columns:minmax(280px,370px) 1fr;gap:26px;align-items:start}
+.phone{background:#000;border-radius:36px;padding:12px;border:2px solid #2a2a2a;box-shadow:0 0 0 6px #1a1a1a, 0 22px 50px rgba(35,39,47,.3);position:relative}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;background:#000;display:block}
+.tt-overlay{position:absolute;left:26px;right:70px;bottom:34px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
+.tt-overlay b{display:block;font-size:15px}
+.tt-overlay p{margin:4px 0;font-size:13.5px}
+.tt-overlay .music{font-size:13px;display:flex;gap:6px;align-items:center}
+.tt-rail{position:absolute;right:22px;bottom:40px;display:grid;gap:14px;color:#fff;text-align:center;font-size:12px;font-weight:800;text-shadow:0 1px 3px #000}
+.tt-rail span{display:block;font-size:26px;line-height:1}
+.tt-side{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 30px rgba(35,39,47,.08)}
+.tt-side h2{font-family:Poppins,sans-serif;font-size:2.1rem;margin:0 0 8px;color:var(--deep)}
+.sound-title{display:inline-flex;align-items:center;gap:8px;background:var(--red-soft);border:1px solid #f3b4b1;color:var(--red-dark);border-radius:999px;padding:7px 14px;font-weight:800;margin:8px 0 12px}
+.tt-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tt-controls button{border:2px solid var(--char);background:#fff;color:var(--char);border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer}
+.tt-controls button.sound{background:var(--char);border-color:var(--char);color:#fff}
+.tt-controls button.sound.on{background:var(--red);border-color:var(--red);color:#fff}
+.clip-label{color:var(--muted);margin-top:12px;font-weight:700}
+.clip-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.clip-picker button{border:3px solid transparent;background:#fff;border-radius:16px;padding:0;overflow:hidden;cursor:pointer;text-align:left;box-shadow:0 6px 16px rgba(35,39,47,.1)}
+.clip-picker button img{width:100%;aspect-ratio:9/13;object-fit:cover}
+.clip-picker button span{display:block;padding:8px 10px;font-weight:800;font-size:13px;color:var(--deep)}
+.clip-picker button small{display:block;padding:0 10px 8px;color:var(--red);font-weight:700;font-size:12px}
+.clip-picker button.on{border-color:var(--red)}
+
+/* YouTube */
+.yt{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:22px}
+.yt-player{background:#0f0f0f;border-radius:20px;overflow:hidden;position:relative}
+.yt-player video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.yt-meta{padding:12px 16px;background:#0f0f0f;color:#fff}
+.yt-meta b{display:block;font-size:16px}
+.yt-meta small{color:#bbb}
+.shorts{display:grid;gap:12px;align-content:start}
+.short{display:grid;grid-template-columns:100px 1fr;gap:14px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px;color:var(--ink);cursor:pointer;text-align:left}
+.short.on{border-color:#ff0033}
+.short img{width:100px;height:160px;object-fit:cover;border-radius:12px}
+.short b{display:block;font-family:Poppins,sans-serif;font-size:1.2rem;color:var(--deep);margin-bottom:4px}
+.short .m{display:inline-block;margin-top:6px;background:var(--red-soft);color:var(--red-dark);border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
+.yt-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.yt-controls button{border:0;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;background:#272727;color:#fff}
+.yt-controls button.sound.on{background:#ff0033}
+
+/* Google */
+.g{background:#fff;color:#202124;border-radius:18px;overflow:hidden;font-family:Arial,sans-serif;box-shadow:0 18px 44px rgba(35,39,47,.12)}
+.g-cover img{width:100%;height:280px;object-fit:cover;object-position:center 55%}
+.g-head{padding:18px 22px}
+.g-head h2{margin:0 0 4px;font-size:28px}
+.stars{color:#fbbc04;letter-spacing:2px}
+.g-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.g-actions span{border:1px solid #dadce0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;color:#1a73e8}
+.g-tabs{display:flex;gap:6px;padding:0 16px;border-bottom:1px solid #eee;flex-wrap:wrap}
+.g-tabs button{border:0;background:transparent;padding:13px;font-weight:700;cursor:pointer;color:#5f6368;border-bottom:3px solid transparent;font-size:15px}
+.g-tabs button.on{color:#1a73e8;border-bottom-color:#1a73e8}
+.g-body{padding:18px 22px}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g-photos img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.g-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:22px}
+.greview{border-top:1px solid #eee;padding:14px 0}
+.ginfo div{padding:8px 0;border-bottom:1px solid #f1f3f4}
+.gpost{display:grid;grid-template-columns:200px 1fr;gap:16px;border:1px solid #eee;border-radius:12px;overflow:hidden;margin-bottom:12px}
+.gpost img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.gpost div{padding:14px 14px 14px 0}
+
+/* Nextdoor */
+.nd{background:#fff;color:#1a1a1a;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(35,39,47,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.nd-cover img{width:100%;height:240px;object-fit:cover}
+.nd-top{display:flex;gap:16px;align-items:center;padding:16px 20px;flex-wrap:wrap}
+.nd-top img.av{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #8ed500;background:#fff}
+.nd-top h2{margin:0}
+.nd-badge{background:#eaf7d3;color:#3b6b00;border-radius:999px;padding:4px 10px;font-weight:800;font-size:13px}
+.nd-post{border-top:1px solid #eee;padding:16px 20px}
+.nd-post img{width:100%;height:300px;object-fit:cover;border-radius:12px;margin-top:8px}
+.nd-actions{display:flex;gap:18px;margin-top:10px;color:#3b6b00;font-weight:800}
+.nd-actions button{border:0;background:transparent;color:#3b6b00;font-weight:800;cursor:pointer;font-size:15px}
+.nd-comment{background:#f5f6f2;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}
+
+@media (max-width:900px){
+  .fb-body,.tt-wrap,.yt,.g-cols{grid-template-columns:1fr}
+  .cover img{height:230px}
+  .cover .overlay img{height:60px}
+  .cover .overlay .t{font-size:1.3rem}
+  .g-photos,.photogrid{grid-template-columns:1fr 1fr}
+  .ig-top,.stories{padding-left:18px;padding-right:18px}
+  .brand img{height:50px}
+}
+.tt-overlay{bottom:auto;top:150px;right:26px;text-align:left}
+.tt-overlay p{display:none}
+.tt-rail{bottom:120px}
+.cover .overlay{padding-left:220px}
+@media (max-width:900px){.cover .overlay{padding-left:200px}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social mockup preview prepared for <b>JTH Roofing / JTH Construction &amp; Consulting, LLC</b> · Martinsville, IN · click the platform tabs</div>
+<header class="site">
+  <div class="top">
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="JTH Construction &amp; Consulting logo"></a>
+    <a class="back" href="index.html">← Back to website</a>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<div class="pitch">
+  <h1>Roofs, remodels &amp; concrete — <em>built for the feed.</em></h1>
+  <p>Click a platform to see how JTH could show up online, using your real logo, your real kitchen and patio photos, and before-and-after roof transformations.</p>
+</div>
+
+<div class="plats" role="tablist" aria-label="Platforms">
+  <button type="button" role="tab" data-view="facebook" aria-selected="true">Facebook<small>Upgraded page</small></button>
+  <button type="button" role="tab" data-view="instagram" aria-selected="false">Instagram<small>Suggested · grid + stories</small></button>
+  <button type="button" role="tab" data-view="tiktok" aria-selected="false">TikTok<small>Suggested · video + music</small></button>
+  <button type="button" role="tab" data-view="youtube" aria-selected="false">YouTube Shorts<small>Suggested new</small></button>
+  <button type="button" role="tab" data-view="google" aria-selected="false">Google Business<small>Suggested · local search</small></button>
+  <button type="button" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor<small>Suggested · neighbors</small></button>
+</div>
+
+<main>
+<!-- FACEBOOK -->
+<section class="view on" id="view-facebook">
+  <div class="note">📘 Facebook: an upgraded cover with your real JTH logo, a pinned free roof inspection post, and lively before-and-after roof and remodel posts that show neighbors the finished work.</div>
+  <div class="fb">
+    <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">🔍 Search Facebook</div></div>
+    <div class="cover">
+      <img src="assets/img/hero.jpg" alt="Aerial view of a home with a new shingle roof">
+      <div class="overlay"><div><div class="s">Roofing · Storm Repair · Remodeling · Concrete</div><div class="t">JTH Roofing &amp; Construction</div></div></div>
+    </div>
+    <div class="fb-id">
+      <img class="fb-av" src="assets/img/logo-avatar.jpg" alt="JTH Roofing profile logo">
+      <div><h2>JTH Roofing</h2><p>Roofing contractor · Construction company · Martinsville, IN</p></div>
+      <div class="fb-actions"><button class="pri" type="button" id="fb-like">👍 Like</button><button class="sec" type="button">💬 Message</button></div>
+    </div>
+    <div class="fbtabs" role="tablist">
+      <button type="button" class="on" data-fb="posts">Posts</button>
+      <button type="button" data-fb="photos">Photos</button>
+      <button type="button" data-fb="about">About</button>
+    </div>
+    <div class="fb-body">
+      <aside>
+        <div class="box"><h3>Intro</h3>
+          <div class="line">🏠 <span>Roof replacements, storm &amp; hail repair, kitchen &amp; bath remodels, and concrete — 20+ years in roofing and construction.</span></div>
+          <div class="line">📍 <span>1101 Twin Branch Rd, Martinsville, IN 46151</span></div>
+          <div class="line">🕖 <span>Mon–Fri 8:00 AM – 6:00 PM</span></div>
+          <div class="line">📞 <span>(765) 913-8599</span></div>
+          <div class="line">✉️ <span>jthconstruction@outlook.com</span></div>
+          <div class="line">⭐ <span>5.0 stars from 6 reviews on Angi</span></div>
+        </div>
+        <div class="box"><h3>Photos</h3><div class="grid3">
+          <img src="assets/img/hero.jpg" alt="New shingle roof"><img src="assets/img/shingle-install.jpg" alt="Shingle installation"><img src="assets/img/roof-crew.jpg" alt="Roofing crew">
+          <img src="assets/img/jth-kitchen-3.jpg" alt="JTH kitchen remodel"><img src="assets/img/jth-patio.jpg" alt="JTH concrete patio"><img src="assets/img/jth-kitchen-2.jpg" alt="JTH kitchen remodel with island">
+        </div></div>
+      </aside>
+      <div>
+        <div class="pane on" id="fb-posts">
+          <article class="post">
+            <div class="pin">📌 Pinned post</div>
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>JTH Roofing</b> <small>2h · 🌎</small></div></div>
+            <p>🔍 <b>Free roof inspections in Martinsville &amp; Morgan County.</b> Not sure how your roof came through the last storm? We'll take a look, walk you through what we find, and give you a free estimate. Call (765) 913-8599 or send us a message. #MartinsvilleIN #RoofInspection</p>
+            <img class="photo" src="assets/img/roof-crew.jpg" alt="Roofing crew working on a roof">
+            <div class="counts"><span>❤️ 👍 86</span><span>14 comments · 9 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>JTH Roofing</b> <small>Yesterday · 🌎</small></div></div>
+            <p>🏠 <b>Before ➡️ After: full roof replacement.</b> Worn, weathered shingles out — fresh architectural shingles in. Swipe through and see the difference a new roof makes from above. #BeforeAndAfter #NewRoof</p>
+            <div class="ba-post">
+              <figure><img src="assets/img/before-roof.jpg" alt="Roof before replacement"><figcaption>Before</figcaption></figure>
+              <figure class="after"><img src="assets/img/hero.jpg" alt="Roof after replacement"><figcaption>After</figcaption></figure>
+            </div>
+            <div class="counts"><span>❤️ 👍 😍 142</span><span>19 comments · 12 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>JTH Roofing</b> <small>4 days ago · 🌎</small></div></div>
+            <p>🍳 <b>Kitchen remodel reveal!</b> White cabinets, a big island, and a custom wood-trimmed hood — clean, bright, and built for gathering. Planning a kitchen or bath remodel? We'd love to talk it through. #KitchenRemodel #MartinsvilleIN</p>
+            <img class="photo" src="assets/img/jth-kitchen-3.jpg" alt="JTH kitchen remodel with island and custom hood">
+            <div class="counts"><span>❤️ 👍 😍 118</span><span>16 comments · 7 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>JTH Roofing</b> <small>Last week · 🌎</small></div></div>
+            <p>🧱 Fresh concrete patio poured and finished. Patios, slabs, driveways, and sidewalks — plus stamped concrete. Ready for summer cookouts! ☀️ #Concrete #Patio</p>
+            <img class="photo" src="assets/img/jth-patio.jpg" alt="JTH concrete patio">
+            <div class="counts"><span>❤️ 👍 74</span><span>8 comments · 4 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+        </div>
+        <div class="pane" id="fb-photos"><div class="box"><h3>Photos</h3><div class="photogrid">
+          <img src="assets/img/hero.jpg" alt=""><img src="assets/img/shingle-install.jpg" alt=""><img src="assets/img/roof-crew.jpg" alt="">
+          <img src="assets/img/storm-damage.jpg" alt=""><img src="assets/img/metal-roof.jpg" alt=""><img src="assets/img/metal-house.jpg" alt="">
+          <img src="assets/img/jth-kitchen-1.jpg" alt=""><img src="assets/img/jth-kitchen-2.jpg" alt=""><img src="assets/img/jth-patio.jpg" alt="">
+        </div></div></div>
+        <div class="pane" id="fb-about"><div class="box"><h3>About JTH Roofing / JTH Construction &amp; Consulting, LLC</h3>
+          <p>JTH Construction &amp; Consulting, LLC has 20+ years of experience in roofing and construction, serving Morgan County and surrounding cities and counties. The team includes roofing technicians, an experienced sales team, insurance claims specialists, and administrative staff.</p>
+          <p><b>Services:</b> Roofing installs &amp; repairs · Storm damage · Kitchen, bath &amp; basement remodeling · Siding · Concrete · General construction<br><b>Hours:</b> Monday–Friday 8:00 AM – 6:00 PM<br><b>Address:</b> 1101 Twin Branch Rd, Martinsville, IN 46151<br><b>Phone:</b> (765) 913-8599</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="view" id="view-instagram">
+  <div class="note">📸 Instagram <span class="suggested">Suggested new platform</span>: a bright before-and-after project grid and tappable Story Highlights. Click a highlight circle to open it — close with the ✕ in the top-right, by clicking outside, or with the Esc key.</div>
+  <div class="ig">
+    <div class="ig-top">
+      <div class="ig-av-ring"><img class="ig-av" src="assets/img/logo-avatar.jpg" alt="JTH Roofing Instagram profile"></div>
+      <div>
+        <div class="ig-namerow"><h2>jth_roofing</h2><button class="pri" type="button" id="ig-follow">Follow</button><button type="button">Message</button></div>
+        <div class="ig-stats"><span><b>94</b> posts</span><span><b>1,120</b> followers</span><span><b>210</b> following</span></div>
+        <div class="ig-bio"><b>JTH Roofing &amp; Construction 🏠</b>Roof replacement · storm &amp; hail repair<br>Kitchen &amp; bath remodels · concrete 🧱<br>📍 Martinsville, IN · Morgan &amp; Hendricks Counties<br>📞 (765) 913-8599 · Free estimates</div>
+      </div>
+    </div>
+    <div class="stories">
+      <button class="story" type="button" data-story="0"><span class="ring"><img src="assets/img/hero.jpg" alt=""></span><span>Roofs</span></button>
+      <button class="story" type="button" data-story="1"><span class="ring"><img src="assets/img/before-roof.jpg" alt=""></span><span>Before/After</span></button>
+      <button class="story" type="button" data-story="2"><span class="ring"><img src="assets/img/storm-damage.jpg" alt=""></span><span>Storms</span></button>
+      <button class="story" type="button" data-story="3"><span class="ring"><img src="assets/img/jth-kitchen-3.jpg" alt=""></span><span>Kitchens</span></button>
+      <button class="story" type="button" data-story="4"><span class="ring"><img src="assets/img/jth-patio.jpg" alt=""></span><span>Concrete</span></button>
+    </div>
+    <div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>▣ TAGGED</span></div>
+    <div class="ig-grid">
+      <figure data-likes="♥ 212  💬 14"><span class="ba-tag">AFTER</span><img src="assets/img/hero.jpg" alt="New roof after replacement"></figure>
+      <figure data-likes="♥ 198  💬 11"><span class="ba-tag">BEFORE</span><img src="assets/img/before-roof.jpg" alt="Roof before replacement"></figure>
+      <figure data-likes="♥ 176  💬 9"><img src="assets/img/jth-kitchen-3.jpg" alt="Kitchen remodel"></figure>
+      <figure data-likes="♥ 164  💬 8"><img src="assets/img/shingle-install.jpg" alt="Shingle installation"></figure>
+      <figure data-likes="♥ 151  💬 6"><img src="assets/img/jth-patio.jpg" alt="Concrete patio"></figure>
+      <figure data-likes="♥ 143  💬 7"><img src="assets/img/jth-kitchen-2.jpg" alt="Kitchen remodel with island"></figure>
+      <figure data-likes="♥ 132  💬 5"><img src="assets/img/roof-crew.jpg" alt="Roofing crew"></figure>
+      <figure data-likes="♥ 121  💬 4"><img src="assets/img/storm-damage.jpg" alt="Storm damaged shingles"></figure>
+      <figure data-likes="♥ 110  💬 3"><img src="assets/img/jth-kitchen-1.jpg" alt="White kitchen remodel"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="story-view" id="story-view" role="dialog" aria-modal="true" aria-label="Instagram story highlight">
+  <button class="story-x-top" type="button" id="story-close-top" aria-label="Close story">✕</button>
+  <div class="story-card">
+    <img class="bg" id="story-img" src="assets/img/hero.jpg" alt="">
+    <div class="story-prog" id="story-prog"></div>
+    <div class="story-head"><img src="assets/img/logo-avatar.jpg" alt=""><span id="story-title">jth_roofing</span><button type="button" id="story-close" aria-label="Close story">✕</button></div>
+    <div class="story-cap"><div class="s" id="story-script"></div><h3 id="story-head"></h3><div id="story-text"></div></div>
+    <div class="story-nav"><button type="button" id="story-prev">‹ Previous</button><button type="button" id="story-next">Next ›</button></div>
+  </div>
+</div>
+
+<!-- TIKTOK -->
+<section class="view" id="view-tiktok">
+  <div class="note">🎵 TikTok <span class="suggested">Suggested new platform</span>: three short vertical clips with real motion and a different upbeat royalty-free track on each. Tap <b>Sound OFF</b> to turn the music on, and switch clips to hear the music change.</div>
+  <div class="tt-wrap">
+    <div class="phone">
+      <video id="tt-video" playsinline loop muted poster="assets/video/tiktok-1-poster.jpg" src="assets/video/tiktok-1.mp4"></video>
+      <div class="tt-overlay"><b>jth_roofing</b><p id="tt-caption"></p><div class="music">♪ <span id="tt-music"></span></div></div>
+      <div class="tt-rail"><div><span>♥</span>1.2K</div><div><span>💬</span>64</div><div><span>↗</span>148</div></div>
+    </div>
+    <div class="tt-side">
+      <h2>TikTok mockups</h2>
+      <p>Quick, satisfying project clips built for the For You feed — new roof installs, storm repair, and kitchen remodel reveals.</p>
+      <div class="sound-title" id="sound-title"></div>
+      <div class="tt-controls">
+        <button type="button" id="tt-prev">‹ Previous clip</button>
+        <button type="button" id="tt-play">❚❚ Pause</button>
+        <button type="button" id="tt-next">Next clip ›</button>
+        <button type="button" class="sound" id="sound-btn">🔇 Sound OFF</button>
+      </div>
+      <div class="clip-label" id="clip-label"></div>
+      <div class="clip-picker">
+        <button type="button" data-clip="0" class="on"><img src="assets/video/tiktok-1-poster.jpg" alt=""><span>1 · New roof</span><small>♪ Funkeriffic</small></button>
+        <button type="button" data-clip="1"><img src="assets/video/tiktok-2-poster.jpg" alt=""><span>2 · Storm &amp; hail</span><small>♪ Bar Brawl</small></button>
+        <button type="button" data-clip="2"><img src="assets/video/tiktok-3-poster.jpg" alt=""><span>3 · Kitchen reveal</span><small>♪ Limit 70</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section class="view" id="view-youtube">
+  <div class="note">▶️ YouTube Shorts <span class="suggested">Suggested new platform</span>: vertical project Shorts that show up in YouTube and Google search, each with its own distinct upbeat track.</div>
+  <div class="yt">
+    <div class="yt-player">
+      <video id="yt-video" playsinline loop muted poster="assets/video/shorts-1-poster.jpg" src="assets/video/shorts-1.mp4"></video>
+      <div class="yt-meta"><b id="yt-label">Short: Before &amp; after roof replacement</b><small>JTH Roofing · Martinsville, IN</small>
+        <div class="yt-controls"><button type="button" id="yt-play">❚❚ Pause</button><button type="button" class="sound" id="yt-sound">🔇 Sound OFF</button></div>
+        <div style="margin-top:8px;color:#ffb3af;font-weight:700" id="yt-music"></div>
+      </div>
+    </div>
+    <div class="shorts">
+      <button class="short on" type="button" data-yt="0"><img src="assets/video/shorts-1-poster.jpg" alt=""><div><b>Before &amp; after roof replacement</b><div>From worn shingles to a fresh new roof. #Shorts #Roofing</div><span class="m">♪ Jethro on the Run</span></div></button>
+      <button class="short" type="button" data-yt="1"><img src="assets/video/shorts-2-poster.jpg" alt=""><div><b>Concrete patios &amp; additions</b><div>Patio slabs, framing, and residential construction. #Shorts #Concrete</div><span class="m">♪ Sun Up Gunned Down</span></div></button>
+      <button class="short" type="button" data-yt="2"><img src="assets/video/shorts-3-poster.jpg" alt=""><div><b>On time &amp; cleaned up</b><div>A Martinsville crew that shows up and leaves the yard clean. #Shorts #MartinsvilleIN</div><span class="m">♪ Pickled Pink</span></div></button>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE -->
+<section class="view" id="view-google">
+  <div class="note">📍 Google Business Profile <span class="suggested">Suggested</span>: the first thing people see when they search “roofer near me” in Martinsville — photos, hours, services, and reviews in one place, with a link to the new website.</div>
+  <div class="g">
+    <div class="g-cover"><img src="assets/img/hero.jpg" alt="Home with new roof"></div>
+    <div class="g-head">
+      <h2>JTH Roofing / JTH Construction &amp; Consulting, LLC</h2>
+      <div><span class="stars">★★★★★</span> 5.0 · Roofing contractor · Martinsville, IN</div>
+      <div class="g-actions"><span>🧭 Directions</span><span>📞 Call</span><span>🔗 Website</span><span>↗ Share</span></div>
+    </div>
+    <div class="g-tabs">
+      <button type="button" class="on" data-g="overview">Overview</button>
+      <button type="button" data-g="reviews">Reviews</button>
+      <button type="button" data-g="updates">Updates</button>
+    </div>
+    <div class="g-body">
+      <div class="pane on" id="g-overview">
+        <div class="g-photos"><img src="assets/img/hero.jpg" alt=""><img src="assets/img/shingle-install.jpg" alt=""><img src="assets/img/jth-kitchen-3.jpg" alt=""><img src="assets/img/jth-patio.jpg" alt=""></div>
+        <div class="g-cols" style="margin-top:16px">
+          <div><p>Roofing and construction company in Martinsville with 20+ years of experience. Roof installs and repairs, storm damage, kitchen, bath and basement remodels, siding, and concrete for Morgan County and surrounding areas.</p>
+            <p>🆓 Free estimates · 🚨 Emergency services · 🧾 Insurance claims specialists</p></div>
+          <div class="ginfo">
+            <div>📍 1101 Twin Branch Rd, Martinsville, IN 46151</div>
+            <div>🕖 Mon–Fri 8 AM – 6 PM · Sat–Sun closed</div>
+            <div>📞 (765) 913-8599</div>
+            <div>✉️ jthconstruction@outlook.com</div>
+          </div>
+        </div>
+      </div>
+      <div class="pane" id="g-reviews">
+        <div class="greview"><b>Brittany P.</b> <span class="stars">★★★★★</span><p>“Joe is very knowledgeable, reliable and trustworthy. He went above and beyond my expectations. I love my kitchen! I've already hired him for other work.”</p></div>
+        <div class="greview"><b>Tim B.</b> <span class="stars">★★★★★</span><p>“They did a great job. They were punctual… They cleaned up nice. I didn't see a single piece of debris.”</p></div>
+        <div class="greview"><b>Terri O.</b> <span class="stars">★★★★★</span><p>“It went really good. They were here when they said they would be here and did what they said they would do.”</p></div>
+      </div>
+      <div class="pane" id="g-updates">
+        <div class="gpost"><img src="assets/img/roof-crew.jpg" alt=""><div><b>Free roof inspections</b><p>Wondering how your roof held up after the last storm? Schedule a free inspection and estimate.</p></div></div>
+        <div class="gpost"><img src="assets/img/jth-kitchen-2.jpg" alt=""><div><b>Kitchen &amp; bath remodels</b><p>Planning a remodel? We help homeowners turn their ideas into reality.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEXTDOOR -->
+<section class="view" id="view-nextdoor">
+  <div class="note">🏡 Nextdoor <span class="suggested">Suggested</span>: reach Martinsville neighbors who ask “who do you recommend for a roof?” with friendly local posts and recommendations.</div>
+  <div class="nd">
+    <div class="nd-cover"><img src="assets/img/hero.jpg" alt="Home with new roof" style="object-position:center 55%"></div>
+    <div class="nd-top"><img class="av" src="assets/img/logo-avatar.jpg" alt=""><div><h2>JTH Roofing &amp; Construction</h2><div>Roofing contractor · Martinsville, IN</div><span class="nd-badge">🏅 Local Business</span></div></div>
+    <div class="nd-post">
+      <b>JTH Roofing &amp; Construction</b> · Martinsville
+      <p>Hi neighbors! 👋 After the recent wind and storms, we're offering free roof inspections around Martinsville, Mooresville, and Morgan County. If you've spotted missing shingles or a ceiling stain, give us a call at (765) 913-8599.</p>
+      <img src="assets/img/storm-damage.jpg" alt="Roof with missing shingles">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (31)</button><span>💬 Reply (8)</span></div>
+      <div class="nd-comment"><b>Neighbor · 1.1 mi</b><br>They remodeled our kitchen and it turned out great. Showed up when they said they would!</div>
+      <div class="nd-comment"><b>Neighbor · 2.3 mi</b><br>Thanks for the heads up — I'll give them a call about our roof.</div>
+    </div>
+    <div class="nd-post">
+      <b>JTH Roofing &amp; Construction</b> · Martinsville
+      <p>Before and after: a full roof replacement 🏠➡️✨ Thinking about a new roof, a kitchen remodel, or a concrete patio this year? We're happy to come take a look and give you a free estimate.</p>
+      <img src="assets/img/hero.jpg" alt="New roof">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (22)</button><span>💬 Reply (3)</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+  // platform tabs
+  const platBtns=[...document.querySelectorAll('.plats button')];
+  function stopAllMedia(){ document.querySelectorAll('video').forEach(v=>v.pause()); }
+  function showView(name){
+    platBtns.forEach(b=>b.setAttribute('aria-selected', b.dataset.view===name));
+    document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on', v.id==='view-'+name));
+    stopAllMedia();
+    if(name==='tiktok'){ tt.play().catch(()=>{}); setPlayLabel(tt, ttPlay); }
+    if(name==='youtube'){ yt.play().catch(()=>{}); setPlayLabel(yt, ytPlay); }
+  }
+  platBtns.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+
+  // facebook
+  document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('[data-fb]').forEach(x=>x.classList.toggle('on',x===b));
+    ['posts','photos','about'].forEach(k=>document.getElementById('fb-'+k).classList.toggle('on',k===b.dataset.fb));
+  }));
+  const fbLike=document.getElementById('fb-like');
+  fbLike.addEventListener('click',()=>{const on=fbLike.classList.toggle('on');fbLike.textContent=on?'👍 Liked':'👍 Like';fbLike.style.background=on?'#e7f3ff':'';fbLike.style.color=on?'#1877f2':'';});
+  document.querySelectorAll('.likebtn').forEach(b=>b.addEventListener('click',()=>{const on=b.classList.toggle('liked');b.textContent=on?'👍 Liked':'👍 Like';}));
+
+  // instagram stories
+  const stories=[
+    {img:'assets/img/hero.jpg', title:'Roofs', script:'Roof replacement', head:'Fresh architectural shingles', text:'Full roof replacements and shingle installs, done on time.'},
+    {img:'assets/img/before-roof.jpg', title:'Before/After', script:'Before & after', head:'See the transformation', text:'Before-and-after roof reveals that stop the scroll.'},
+    {img:'assets/img/storm-damage.jpg', title:'Storms', script:'Storm & hail', head:'Free roof inspections', text:'Wind and hail damage checks, repairs, and emergency service.'},
+    {img:'assets/img/jth-kitchen-3.jpg', title:'Kitchens', script:'Kitchen remodels', head:'Real JTH project photos', text:'Kitchens, baths, and basements built around how you live.'},
+    {img:'assets/img/jth-patio.jpg', title:'Concrete', script:'Concrete', head:'Patios, slabs & driveways', text:'Flatwork and stamped concrete for your backyard.'}
+  ];
+  const sv=document.getElementById('story-view');
+  let storyIdx=0;
+  function renderStory(){
+    const s=stories[storyIdx];
+    document.getElementById('story-img').src=s.img;
+    document.getElementById('story-title').textContent='jth_roofing · '+s.title;
+    document.getElementById('story-script').textContent=s.script;
+    document.getElementById('story-head').textContent=s.head;
+    document.getElementById('story-text').textContent=s.text;
+    document.getElementById('story-prog').innerHTML=stories.map((_,i)=>'<i class="'+(i<=storyIdx?'on':'')+'"></i>').join('');
+  }
+  function openStory(i){ storyIdx=i; renderStory(); sv.classList.add('on'); document.body.style.overflow='hidden'; document.getElementById('story-close-top').focus(); }
+  function closeStory(){ sv.classList.remove('on'); document.body.style.overflow=''; }
+  document.querySelectorAll('[data-story]').forEach(b=>b.addEventListener('click',()=>openStory(Number(b.dataset.story))));
+  document.getElementById('story-close').addEventListener('click', closeStory);
+  document.getElementById('story-close-top').addEventListener('click', closeStory);
+  sv.addEventListener('click',(e)=>{ if(e.target===sv) closeStory(); });
+  document.addEventListener('keydown',(e)=>{ if(e.key==='Escape' && sv.classList.contains('on')) closeStory(); });
+  document.getElementById('story-next').addEventListener('click',()=>{ storyIdx=(storyIdx+1)%stories.length; renderStory(); });
+  document.getElementById('story-prev').addEventListener('click',()=>{ storyIdx=(storyIdx+stories.length-1)%stories.length; renderStory(); });
+  const igf=document.getElementById('ig-follow');
+  igf.addEventListener('click',()=>{ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  // TikTok
+  const tt=document.getElementById('tt-video');
+  const ttPlay=document.getElementById('tt-play');
+  const sound=document.getElementById('sound-btn');
+  const clips=[
+    {src:'assets/video/tiktok-1.mp4', poster:'assets/video/tiktok-1-poster.jpg', cap:'New roof, clean finish — shingle replacement from tear-off to done 🏠 #MartinsvilleIN #Roofing', music:'Funkeriffic · upbeat funk', label:'Clip 1 of 3: New roof'},
+    {src:'assets/video/tiktok-2.mp4', poster:'assets/video/tiktok-2-poster.jpg', cap:'Wind or hail damage? Free roof inspections in Morgan County ⛈️ #StormDamage #RoofRepair', music:'Bar Brawl · high-energy rock', label:'Clip 2 of 3: Storm & hail'},
+    {src:'assets/video/tiktok-3.mp4', poster:'assets/video/tiktok-3-poster.jpg', cap:'Kitchen remodel reveal — real JTH project photos 🍳 #KitchenRemodel', music:'Limit 70 · driving upbeat groove', label:'Clip 3 of 3: Kitchen reveal'}
+  ];
+  let clipIndex=0;
+  function setPlayLabel(v, btn){ btn.textContent = v.paused ? '▶ Play' : '❚❚ Pause'; }
+  function showClip(i){
+    clipIndex=(i+clips.length)%clips.length;
+    const c=clips[clipIndex];
+    const wasMuted=tt.muted;
+    tt.pause(); tt.src=c.src; tt.poster=c.poster; tt.muted=wasMuted; tt.load();
+    document.getElementById('tt-caption').textContent=c.cap;
+    document.getElementById('tt-music').textContent=c.music;
+    document.getElementById('clip-label').textContent=c.label+' · distinct track: '+c.music;
+    document.getElementById('sound-title').textContent='♪ '+c.music;
+    document.querySelectorAll('[data-clip]').forEach(b=>b.classList.toggle('on', Number(b.dataset.clip)===clipIndex));
+    tt.play().then(()=>setPlayLabel(tt,ttPlay)).catch(()=>setPlayLabel(tt,ttPlay));
+  }
+  document.getElementById('tt-next').addEventListener('click',()=>showClip(clipIndex+1));
+  document.getElementById('tt-prev').addEventListener('click',()=>showClip(clipIndex-1));
+  document.querySelectorAll('[data-clip]').forEach(b=>b.addEventListener('click',()=>showClip(Number(b.dataset.clip))));
+  ttPlay.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  tt.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  function setSoundBtn(btn, v){ btn.textContent = v.muted ? '🔇 Sound OFF' : '🔊 Sound ON'; btn.classList.toggle('on', !v.muted); }
+  sound.addEventListener('click',()=>{ tt.muted=!tt.muted; setSoundBtn(sound, tt); if(!tt.muted) tt.play().catch(()=>{}); });
+  showClip(0); tt.pause();
+
+  // YouTube
+  const yt=document.getElementById('yt-video');
+  const ytPlay=document.getElementById('yt-play');
+  const ytSound=document.getElementById('yt-sound');
+  const shorts=[
+    {src:'assets/video/shorts-1.mp4', poster:'assets/video/shorts-1-poster.jpg', label:'Short: Before & after roof replacement', music:'♪ Jethro on the Run · fast bluegrass drive'},
+    {src:'assets/video/shorts-2.mp4', poster:'assets/video/shorts-2-poster.jpg', label:'Short: Concrete patios & additions', music:'♪ Sun Up Gunned Down · punchy upbeat groove'},
+    {src:'assets/video/shorts-3.mp4', poster:'assets/video/shorts-3-poster.jpg', label:'Short: On time & cleaned up', music:'♪ Pickled Pink · bright bouncy tune'}
+  ];
+  document.querySelectorAll('.short').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const s=shorts[Number(btn.dataset.yt)];
+      const wasMuted=yt.muted;
+      yt.pause(); yt.src=s.src; yt.poster=s.poster; yt.muted=wasMuted; yt.load();
+      document.getElementById('yt-label').textContent=s.label;
+      document.getElementById('yt-music').textContent=s.music;
+      document.querySelectorAll('.short').forEach(x=>x.classList.toggle('on',x===btn));
+      yt.play().then(()=>setPlayLabel(yt,ytPlay)).catch(()=>setPlayLabel(yt,ytPlay));
+    });
+  });
+  document.getElementById('yt-music').textContent=shorts[0].music;
+  ytPlay.addEventListener('click',()=>{ if(yt.paused) yt.play().catch(()=>{}); else yt.pause(); setTimeout(()=>setPlayLabel(yt,ytPlay),50); });
+  ytSound.addEventListener('click',()=>{ yt.muted=!yt.muted; setSoundBtn(ytSound, yt); if(!yt.muted) yt.play().catch(()=>{}); });
+
+  // Google
+  document.querySelectorAll('[data-g]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on', b===btn));
+      ['overview','reviews','updates'].forEach(k=>document.getElementById('g-'+k).classList.toggle('on', k===btn.dataset.g));
+    });
+  });
+
+  // Nextdoor thanks
+  document.querySelectorAll('.nd-like').forEach(b=>b.addEventListener('click',()=>{ b.textContent = b.textContent.includes('✓') ? b.textContent.replace('✓ ','') : '✓ '+b.textContent; }));
+</script>
+</body>
+</html>

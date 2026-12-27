@@ -1,0 +1,41 @@
+/* Blair & Norris demo tweaks: real logo, demo banner, satellite pin locator */
+.demo-banner{background:#0d1636;color:#e8f4fd;font-size:13px;text-align:center;padding:8px 14px;font-weight:700;letter-spacing:.01em}
+.demo-banner b{color:#31b8ea}
+.brand img{width:auto;height:62px;border-radius:8px}
+.brand>span{display:none}
+.foot-brand img{width:auto;height:84px;border-radius:10px}
+.foot-brand span{font-size:1rem}
+.topbar{background:var(--brand-deep)}
+.hero .eyebrow,.page-hero .eyebrow{background:#31b8ea;color:#0b1a3d}
+.btn-accent{background:#31b8ea;color:#0b1a3d}
+.btn-accent:hover{background:#fff;color:#0b6fb8}
+.team-card{display:grid;grid-template-columns:1.05fr 1fr;gap:32px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 12px 34px rgba(23,35,77,.10)}
+.team-card img{width:100%;border-radius:14px;background:#fff}
+.owner-values{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.owner-values span{background:#e3f5fd;color:#08538c;font-weight:700;border-radius:999px;padding:6px 12px;font-size:.85rem}
+.area-map img{object-fit:contain;background:#fff}
+
+/* pin locator */
+.pin-types{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:10px 0 12px;font-weight:700;font-size:.9rem;color:var(--muted)}
+.pin-type{display:inline-flex;align-items:center;gap:7px;border:2px solid var(--line);background:#fff;border-radius:999px;padding:6px 13px 6px 7px;font-weight:800;color:var(--ink);cursor:pointer}
+.pin-type i{font-style:normal;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:900}
+.pin-type[aria-pressed="true"]{border-color:#0b8fd6;background:#e6f6fe;box-shadow:0 0 0 3px rgba(49,184,234,.25)}
+.bn-pin span{display:grid;place-items:center;width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);color:#fff;font-weight:900;border:3px solid #fff;box-shadow:0 4px 10px rgba(0,0,0,.45);font-family:Inter,sans-serif}
+.bn-pin span{line-height:28px;text-align:center}
+.bn-pin span::first-letter{transform:rotate(45deg)}
+.bn-pin-label{font-weight:800;border:0;background:#fff;color:#17234d}
+.loc-address{background:#f3f9fe;border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin-bottom:10px}
+.loc-address span{display:block;font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800}
+.loc-address b{color:var(--ink)}
+.pin-list{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.pin-list li{display:grid;grid-template-columns:30px 80px 1fr;align-items:center;gap:8px;padding:8px 10px;border:1px dashed var(--line);border-radius:12px;color:var(--muted);font-size:.92rem}
+.pin-list li.set{border-style:solid;border-color:#9fd8f3;background:#f3fbff;color:var(--ink)}
+.pin-dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:900;font-size:12px}
+.loc-range{font-size:1.35rem!important}
+.emergency-note{margin-top:14px;background:#fff4e5;border:1px solid #ffd7a3;border-radius:12px;padding:10px 14px;font-size:.92rem;color:#5a3a00}
+.emergency-note a{font-weight:800;color:#0b6fb8}
+@media (max-width:860px){.team-card{grid-template-columns:1fr}}
+@media (max-width:640px){.brand img{height:48px}.pin-list li{grid-template-columns:30px 70px 1fr}}
+.foot-brand img{width:auto!important;height:64px!important;border-radius:0!important}
+.foot-brand span{display:none}
+.feature-photo{background:#dceefa}

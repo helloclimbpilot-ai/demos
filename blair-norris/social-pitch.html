@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Media Comparison &amp; Mockups | Blair &amp; Norris</title>
+<meta name="description" content="Social media comparison and interactive mockups for Blair &amp; Norris in Indianapolis, Indiana. Demo concept preview awaiting review.">
+<link rel="icon" href="assets/img/logo-avatar.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--red:#0b6fb8;--red-dark:#08538c;--red-soft:#e3f5fd;--char:#24325f;--deep:#17234d;--ink:#17234d;--muted:#4d5878;--paper:#eef7fd;--line:#d6e8f5;--amber:#31b8ea}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif}
+img{max-width:100%;display:block}
+button{font-family:inherit}
+.demo-bar{background:var(--deep);color:#f1f1f1;font-size:13px;text-align:center;padding:8px 14px;font-weight:700}
+.demo-bar b{color:#7fd6f7}
+header.site{background:#fff;border-bottom:1px solid var(--line)}
+.top{width:min(1180px,calc(100% - 32px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink)}
+.brand img{height:64px;width:auto}
+.back{color:var(--red);font-weight:800;border:2px solid var(--red);border-radius:999px;padding:8px 16px;text-decoration:none;white-space:nowrap}
+.stripe{height:6px;background:linear-gradient(90deg,var(--red),var(--char),var(--red))}
+.pitch{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:26px 0 6px}
+.pitch h1{font-family:Poppins,sans-serif;font-size:clamp(1.9rem,4vw,3rem);line-height:1.05;margin:0 0 6px;color:var(--deep)}
+.pitch h1 em{font-style:normal;color:var(--red)}
+.pitch p{margin:0;color:var(--muted);font-weight:600;font-size:1.05rem}
+.plats{width:min(1180px,calc(100% - 32px));margin:16px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+.plats button{border:2px solid var(--char);background:#fff;color:var(--char);border-radius:16px;padding:10px 16px;font-weight:800;cursor:pointer;text-align:left;transition:.15s}
+.plats button small{display:block;color:var(--red);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.plats button:hover{background:var(--red-soft)}
+.plats button[aria-selected="true"]{background:var(--red);border-color:var(--red);color:#fff}
+.plats button[aria-selected="true"] small{color:#ffd9d7}
+main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:18px 0 56px}
+.view{display:none}
+.view.on{display:block;animation:fade .3s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.note{background:#fff;border-left:6px solid var(--red);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-weight:600;color:var(--deep);box-shadow:0 6px 18px rgba(35,39,47,.07)}
+.suggested{display:inline-block;background:var(--amber);color:#3d2a00;font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:3px 9px;margin-left:6px;vertical-align:middle}
+
+/* Facebook */
+.fb{background:#f0f2f5;color:#050505;border-radius:18px;overflow:hidden;font-family:Helvetica,Arial,sans-serif;box-shadow:0 18px 44px rgba(35,39,47,.14)}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center;line-height:1}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;flex:1;max-width:280px}
+.cover{position:relative;background:var(--deep)}
+.cover img{width:100%;height:340px;object-fit:cover;object-position:center 55%}
+.cover .overlay{position:absolute;left:0;right:0;bottom:0;padding:26px 30px;background:linear-gradient(transparent,rgba(20,22,28,.85));color:#fff;display:flex;align-items:flex-end;gap:18px}
+.cover .overlay img{width:auto;height:84px;background:#fff;border-radius:12px;padding:6px 10px}
+.cover .overlay .s{font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:#ffb3af;font-weight:800}
+.cover .overlay .t{font-family:Poppins,sans-serif;font-size:1.9rem;font-weight:800;line-height:1.1}
+.fb-id{background:#fff;padding:0 24px 14px;display:flex;gap:18px;align-items:flex-end;flex-wrap:wrap}
+.fb-av{width:168px;height:168px;border-radius:50%;border:5px solid #fff;margin-top:-70px;object-fit:cover;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);position:relative;z-index:2}
+.fb-id h2{margin:10px 0 2px;font-size:28px}
+.fb-id p{margin:0;color:#65676b;font-weight:600}
+.fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px}
+.fb-actions button{border:0;border-radius:8px;padding:9px 16px;font-weight:700;cursor:pointer;font-size:15px}
+.fb-actions .pri{background:#1877f2;color:#fff}
+.fb-actions .sec{background:#e4e6eb}
+.fbtabs{display:flex;gap:4px;background:#fff;padding:0 18px;border-top:1px solid #eee;flex-wrap:wrap}
+.fbtabs button{border:0;background:transparent;padding:14px 12px;font-weight:700;cursor:pointer;color:#65676b;border-bottom:3px solid transparent;font-size:15px}
+.fbtabs button.on{color:#1877f2;border-bottom-color:#1877f2}
+.fb-body{display:grid;grid-template-columns:340px 1fr;gap:16px;padding:16px}
+.box{background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 2px rgba(0,0,0,.1);margin-bottom:14px}
+.box h3{margin:0 0 10px;font-size:19px}
+.box .line{display:flex;gap:10px;padding:6px 0;color:#050505}
+.box .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.box .grid3 img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+.post{background:#fff;border-radius:10px;margin-bottom:14px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.1)}
+.post .ph{display:flex;gap:10px;align-items:center;padding:12px 14px}
+.post .ph img{width:42px;height:42px;border-radius:50%;object-fit:cover;border:1px solid #eee}
+.post .ph b{display:block}
+.post .ph small{color:#65676b}
+.post p{margin:0 14px 10px;font-size:15px;line-height:1.45}
+.post img.photo{width:100%;height:380px;object-fit:cover}
+.ba-post{display:grid;grid-template-columns:1fr 1fr;gap:3px;background:#fff}
+.ba-post figure{margin:0;position:relative}
+.ba-post img{width:100%;height:340px;object-fit:cover}
+.ba-post figcaption{position:absolute;left:12px;top:12px;background:rgba(20,22,28,.8);color:#fff;font-weight:800;font-size:13px;border-radius:6px;padding:4px 10px;letter-spacing:.06em;text-transform:uppercase}
+.ba-post figure.after figcaption{background:var(--red)}
+.pin{display:inline-block;background:var(--red-soft);color:var(--red-dark);font-weight:800;font-size:12px;border-radius:6px;padding:3px 8px;margin:10px 14px 0}
+.counts{display:flex;justify-content:space-between;color:#65676b;font-size:14px;padding:8px 14px}
+.react{display:flex;gap:8px;padding:4px 12px;border-top:1px solid #eee}
+.react button{flex:1;border:0;background:transparent;font-weight:700;color:#65676b;padding:9px;cursor:pointer;border-radius:6px;font-size:15px}
+.react button:hover{background:#f0f2f5}
+.react button.liked{color:#1877f2}
+.pane{display:none}.pane.on{display:block}
+.photogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.photogrid img{width:100%;height:190px;object-fit:cover;border-radius:8px}
+
+/* Instagram */
+.ig{background:#fff;color:#262626;border-radius:18px;overflow:hidden;max-width:975px;margin:0 auto;border:1px solid #dbdbdb;box-shadow:0 18px 44px rgba(35,39,47,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.ig-top{display:flex;gap:40px;padding:30px 40px 14px;align-items:center;flex-wrap:wrap}
+.ig-av-ring{padding:4px;border-radius:50%;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7)}
+.ig-av{width:150px;height:150px;border-radius:50%;border:4px solid #fff;object-fit:cover}
+.ig h2{margin:0;font-size:22px;font-weight:400}
+.ig-namerow{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:14px}
+.ig-namerow button{border:0;border-radius:8px;padding:7px 16px;font-weight:700;cursor:pointer;background:#efefef}
+.ig-namerow button.pri{background:#0095f6;color:#fff}
+.ig-stats{display:flex;gap:28px;flex-wrap:wrap;margin:8px 0;font-size:16px}
+.ig-bio{font-size:14px;line-height:1.45}
+.ig-bio b{display:block}
+.stories{display:flex;gap:18px;padding:14px 40px 20px;overflow:auto}
+.story{background:transparent;border:0;color:#262626;cursor:pointer;width:84px;text-align:center;padding:0}
+.story .ring{display:block;width:76px;height:76px;border-radius:50%;padding:3px;background:linear-gradient(45deg,#f9ce34,#ee2a7b,#6228d7);margin:0 auto 6px}
+.story .ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #fff}
+.story span{display:block;font-size:12px}
+.ig-tabs{display:flex;justify-content:center;gap:50px;border-top:1px solid #dbdbdb;font-size:12px;font-weight:700;letter-spacing:.1em;color:#8e8e8e}
+.ig-tabs span{padding:14px 0}
+.ig-tabs span.on{color:#262626;border-top:1px solid #262626;margin-top:-1px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.ig-grid figure{margin:0;position:relative;cursor:pointer}
+.ig-grid img{width:100%;aspect-ratio:1;object-fit:cover}
+.ig-grid figure .ba-tag{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font-size:11px;font-weight:800;border-radius:6px;padding:3px 7px;letter-spacing:.05em}
+.ig-grid figure:hover::after{content:attr(data-likes);position:absolute;inset:0;background:rgba(0,0,0,.35);color:#fff;display:grid;place-items:center;font-weight:800}
+.story-view{display:none;position:fixed;inset:0;background:rgba(12,13,16,.92);z-index:100;align-items:center;justify-content:center;padding:20px}
+.story-view.on{display:flex}
+.story-x-top{position:fixed;top:18px;right:22px;z-index:110;width:54px;height:54px;border-radius:50%;border:3px solid #fff;background:var(--red);color:#fff;font-size:28px;line-height:1;cursor:pointer;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.5)}
+.story-x-top:hover{background:#fff;color:var(--red)}
+.story-card{position:relative;width:min(400px,100%);height:min(720px,88vh);background:#000;border-radius:16px;overflow:hidden;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.story-card img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story-card::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(0,0,0,.45),transparent 25%,transparent 60%,rgba(0,0,0,.7))}
+.story-prog{position:absolute;top:10px;left:10px;right:10px;display:flex;gap:4px;z-index:3}
+.story-prog i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.4)}
+.story-prog i.on{background:#fff}
+.story-head{position:absolute;top:22px;left:12px;right:12px;display:flex;align-items:center;gap:8px;z-index:3;font-weight:700;font-size:14px}
+.story-head img{width:32px;height:32px;border-radius:50%;background:#fff}
+.story-head button{margin-left:auto;border:0;background:transparent;color:#fff;font-size:26px;cursor:pointer;line-height:1}
+.story-cap{position:absolute;left:18px;right:18px;bottom:70px;z-index:3}
+.story-cap .s{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:#ffb3af;font-weight:800}
+.story-cap h3{margin:4px 0;font-family:Poppins,sans-serif;font-size:1.7rem}
+.story-nav{position:absolute;bottom:16px;left:12px;right:12px;display:flex;justify-content:space-between;z-index:3}
+.story-nav button{border:0;border-radius:999px;padding:8px 14px;font-weight:800;cursor:pointer;background:rgba(255,255,255,.92);color:#262626}
+
+/* TikTok */
+.tt-wrap{display:grid;grid-template-columns:minmax(280px,370px) 1fr;gap:26px;align-items:start}
+.phone{background:#000;border-radius:36px;padding:12px;border:2px solid #2a2a2a;box-shadow:0 0 0 6px #1a1a1a, 0 22px 50px rgba(35,39,47,.3);position:relative}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:26px;background:#000;display:block}
+.tt-overlay{position:absolute;left:26px;right:70px;bottom:34px;color:#fff;text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
+.tt-overlay b{display:block;font-size:15px}
+.tt-overlay p{margin:4px 0;font-size:13.5px}
+.tt-overlay .music{font-size:13px;display:flex;gap:6px;align-items:center}
+.tt-rail{position:absolute;right:22px;bottom:40px;display:grid;gap:14px;color:#fff;text-align:center;font-size:12px;font-weight:800;text-shadow:0 1px 3px #000}
+.tt-rail span{display:block;font-size:26px;line-height:1}
+.tt-side{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:0 12px 30px rgba(35,39,47,.08)}
+.tt-side h2{font-family:Poppins,sans-serif;font-size:2.1rem;margin:0 0 8px;color:var(--deep)}
+.sound-title{display:inline-flex;align-items:center;gap:8px;background:var(--red-soft);border:1px solid #f3b4b1;color:var(--red-dark);border-radius:999px;padding:7px 14px;font-weight:800;margin:8px 0 12px}
+.tt-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tt-controls button{border:2px solid var(--char);background:#fff;color:var(--char);border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer}
+.tt-controls button.sound{background:var(--char);border-color:var(--char);color:#fff}
+.tt-controls button.sound.on{background:var(--red);border-color:var(--red);color:#fff}
+.clip-label{color:var(--muted);margin-top:12px;font-weight:700}
+.clip-picker{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+.clip-picker button{border:3px solid transparent;background:#fff;border-radius:16px;padding:0;overflow:hidden;cursor:pointer;text-align:left;box-shadow:0 6px 16px rgba(35,39,47,.1)}
+.clip-picker button img{width:100%;aspect-ratio:9/13;object-fit:cover}
+.clip-picker button span{display:block;padding:8px 10px;font-weight:800;font-size:13px;color:var(--deep)}
+.clip-picker button small{display:block;padding:0 10px 8px;color:var(--red);font-weight:700;font-size:12px}
+.clip-picker button.on{border-color:var(--red)}
+
+/* YouTube */
+.yt{display:grid;grid-template-columns:minmax(280px,420px) 1fr;gap:22px}
+.yt-player{background:#0f0f0f;border-radius:20px;overflow:hidden;position:relative}
+.yt-player video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#000;display:block}
+.yt-meta{padding:12px 16px;background:#0f0f0f;color:#fff}
+.yt-meta b{display:block;font-size:16px}
+.yt-meta small{color:#bbb}
+.shorts{display:grid;gap:12px;align-content:start}
+.short{display:grid;grid-template-columns:100px 1fr;gap:14px;background:#fff;border:2px solid var(--line);border-radius:16px;padding:10px;color:var(--ink);cursor:pointer;text-align:left}
+.short.on{border-color:#ff0033}
+.short img{width:100px;height:160px;object-fit:cover;border-radius:12px}
+.short b{display:block;font-family:Poppins,sans-serif;font-size:1.2rem;color:var(--deep);margin-bottom:4px}
+.short .m{display:inline-block;margin-top:6px;background:var(--red-soft);color:var(--red-dark);border-radius:999px;padding:3px 10px;font-weight:800;font-size:12.5px}
+.yt-controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.yt-controls button{border:0;border-radius:999px;padding:9px 16px;font-weight:800;cursor:pointer;background:#272727;color:#fff}
+.yt-controls button.sound.on{background:#ff0033}
+
+/* Google */
+.g{background:#fff;color:#202124;border-radius:18px;overflow:hidden;font-family:Arial,sans-serif;box-shadow:0 18px 44px rgba(35,39,47,.12)}
+.g-cover img{width:100%;height:280px;object-fit:cover;object-position:center 55%}
+.g-head{padding:18px 22px}
+.g-head h2{margin:0 0 4px;font-size:28px}
+.stars{color:#fbbc04;letter-spacing:2px}
+.g-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.g-actions span{border:1px solid #dadce0;border-radius:999px;padding:8px 14px;font-weight:700;font-size:14px;color:#1a73e8}
+.g-tabs{display:flex;gap:6px;padding:0 16px;border-bottom:1px solid #eee;flex-wrap:wrap}
+.g-tabs button{border:0;background:transparent;padding:13px;font-weight:700;cursor:pointer;color:#5f6368;border-bottom:3px solid transparent;font-size:15px}
+.g-tabs button.on{color:#1a73e8;border-bottom-color:#1a73e8}
+.g-body{padding:18px 22px}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g-photos img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+.g-cols{display:grid;grid-template-columns:1.4fr 1fr;gap:22px}
+.greview{border-top:1px solid #eee;padding:14px 0}
+.ginfo div{padding:8px 0;border-bottom:1px solid #f1f3f4}
+.gpost{display:grid;grid-template-columns:200px 1fr;gap:16px;border:1px solid #eee;border-radius:12px;overflow:hidden;margin-bottom:12px}
+.gpost img{width:100%;height:100%;object-fit:cover;min-height:150px}
+.gpost div{padding:14px 14px 14px 0}
+
+/* Nextdoor */
+.nd{background:#fff;color:#1a1a1a;border-radius:18px;overflow:hidden;box-shadow:0 18px 44px rgba(35,39,47,.12);font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.nd-cover img{width:100%;height:240px;object-fit:cover}
+.nd-top{display:flex;gap:16px;align-items:center;padding:16px 20px;flex-wrap:wrap}
+.nd-top img.av{width:96px;height:96px;border-radius:50%;object-fit:cover;border:3px solid #8ed500;background:#fff}
+.nd-top h2{margin:0}
+.nd-badge{background:#eaf7d3;color:#3b6b00;border-radius:999px;padding:4px 10px;font-weight:800;font-size:13px}
+.nd-post{border-top:1px solid #eee;padding:16px 20px}
+.nd-post img{width:100%;height:300px;object-fit:cover;border-radius:12px;margin-top:8px}
+.nd-actions{display:flex;gap:18px;margin-top:10px;color:#3b6b00;font-weight:800}
+.nd-actions button{border:0;background:transparent;color:#3b6b00;font-weight:800;cursor:pointer;font-size:15px}
+.nd-comment{background:#f5f6f2;border-radius:12px;padding:10px 12px;margin-top:10px;font-size:14px}
+
+@media (max-width:900px){
+  .fb-body,.tt-wrap,.yt,.g-cols{grid-template-columns:1fr}
+  .cover img{height:230px}
+  .cover .overlay img{height:60px}
+  .cover .overlay .t{font-size:1.3rem}
+  .g-photos,.photogrid{grid-template-columns:1fr 1fr}
+  .ig-top,.stories{padding-left:18px;padding-right:18px}
+  .brand img{height:50px}
+}
+.tt-overlay{bottom:auto;top:150px;right:26px;text-align:left}
+.tt-overlay p{display:none}
+.tt-rail{bottom:120px}
+.cover .overlay{padding-left:220px}
+@media (max-width:900px){.cover .overlay{padding-left:200px}}
+
+.cmp{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+.cmp-col{background:#fff;border-radius:18px;padding:20px 22px;box-shadow:0 12px 30px rgba(23,35,77,.10);border-top:8px solid #9aa6c2}
+.cmp-col.next{border-top-color:#31b8ea}
+.cmp-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.cmp-head h2{margin:0;font-family:Poppins,sans-serif;font-size:1.35rem;color:var(--deep)}
+.cmp-tag{font-size:11px;font-weight:900;letter-spacing:.08em;text-transform:uppercase;border-radius:999px;padding:4px 10px;background:#e6e9f2;color:#3b4668}
+.cmp-col.next .cmp-tag{background:#31b8ea;color:#0b1a3d}
+.cmp-col ul{margin:0;padding-left:18px;display:grid;gap:8px}
+.cmp-col li{line-height:1.45}
+.cmp-table-wrap{overflow-x:auto;background:#fff;border-radius:18px;box-shadow:0 12px 30px rgba(23,35,77,.10)}
+.cmp-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.cmp-table th,.cmp-table td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp-table th{background:var(--deep);color:#fff;font-family:Poppins,sans-serif}
+.cmp-table td:first-child{font-weight:800;white-space:nowrap}
+.cmp-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.cmp-go{border:0;background:var(--red);color:#fff;border-radius:999px;padding:10px 16px;font-weight:800;cursor:pointer}
+.cmp-go:hover{background:var(--deep)}
+.suggested{color:#0b1a3d}
+@media (max-width:800px){.cmp{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="demo-bar">Demo concept preview · social media comparison &amp; mockups prepared for <b>Blair &amp; Norris</b> · Indianapolis, IN · awaiting review · click the tabs</div>
+<header class="site">
+  <div class="top">
+    <a class="brand" href="index.html"><img src="assets/img/logo.png" alt="Blair &amp; Norris logo"></a>
+    <a class="back" href="index.html">← Back to website</a>
+  </div>
+</header>
+<div class="stripe" aria-hidden="true"></div>
+
+<div class="pitch">
+  <h1>Wells, pumps &amp; septic — <em>built for the feed.</em></h1>
+  <p>Start with the side-by-side comparison, then click a platform to see how Blair &amp; Norris could show up online, using your real logo and your real well, pump, and septic photos.</p>
+</div>
+
+<div class="plats" role="tablist" aria-label="Platforms">
+  <button type="button" role="tab" data-view="compare" aria-selected="true">Comparison<small>Current vs proposed</small></button>
+  <button type="button" role="tab" data-view="facebook" aria-selected="false">Facebook<small>Your page · upgraded</small></button>
+  <button type="button" role="tab" data-view="instagram" aria-selected="false">Instagram<small>Suggested · grid + stories</small></button>
+  <button type="button" role="tab" data-view="tiktok" aria-selected="false">TikTok<small>Suggested · video + music</small></button>
+  <button type="button" role="tab" data-view="youtube" aria-selected="false">YouTube Shorts<small>Suggested new</small></button>
+  <button type="button" role="tab" data-view="google" aria-selected="false">Google Business<small>Suggested · local search</small></button>
+  <button type="button" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor<small>Suggested · neighbors</small></button>
+</div>
+
+<main>
+<!-- COMPARISON -->
+<section class="view on" id="view-compare">
+  <div class="note">📊 <b>Social media comparison:</b> where Blair &amp; Norris is today versus the proposed setup. Current details were checked on your public Facebook page and website in December 2026.</div>
+  <div class="cmp">
+    <div class="cmp-col now">
+      <div class="cmp-head"><span class="cmp-tag">Today</span><h2>Current social presence</h2></div>
+      <ul>
+        <li><b>Facebook only.</b> One active page with about 1.5K followers.</li>
+        <li><b>Old name still showing.</b> The page is still called “Blair Well &amp; Pump. Norris Septic Pumping.” even though the business rebranded as Blair &amp; Norris in 2020.</li>
+        <li><b>Address mismatch.</b> Facebook lists 3707 S Ferguson Rd, while the website lists 7215 East Thompson Road, Indianapolis, IN 46239.</li>
+        <li><b>Good reputation to build on.</b> 90% recommend from 51 reviews on Facebook.</li>
+        <li><b>Community posts.</b> The latest visible post (December 19, 2026) shares a backpack donation for local children — a strong community story.</li>
+        <li><b>No Instagram, TikTok, or YouTube</b> found, so short videos of drilling and pump jobs aren’t reaching people who search those apps.</li>
+      </ul>
+    </div>
+    <div class="cmp-col next">
+      <div class="cmp-head"><span class="cmp-tag">Proposed</span><h2>Proposed social presence</h2></div>
+      <ul>
+        <li><b>Facebook refreshed.</b> Page name updated to Blair &amp; Norris, one consistent address, a bright cover with your real logo and well-flow photo, and a pinned 24/7 emergency post.</li>
+        <li><b>Instagram (new).</b> A colorful grid of drilling, pump, and septic photos plus Story Highlights for Drilling, Wells, Pumps, Septic, and Crew.</li>
+        <li><b>TikTok (new).</b> Short vertical clips of the rig, well flow, and septic service, each with its own upbeat music.</li>
+        <li><b>YouTube Shorts (new).</b> The same style of clips, searchable on YouTube and Google.</li>
+        <li><b>Google Business &amp; Nextdoor.</b> Consistent name, address, and phone, plus friendly local posts for neighbors.</li>
+        <li><b>One content rhythm.</b> Turn job photos and community events into short posts across every platform.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cmp-table-wrap"><table class="cmp-table">
+    <thead><tr><th>Platform</th><th>Current</th><th>Proposed</th></tr></thead>
+    <tbody>
+      <tr><td>Facebook</td><td>Active, ~1.5K followers; old name and a different address than the website</td><td>Updated name, matching address, new cover, pinned 24/7 post, regular job and community posts</td></tr>
+      <tr><td>Instagram</td><td>No account found</td><td>New profile with photo grid and Story Highlights</td></tr>
+      <tr><td>TikTok</td><td>No account found</td><td>Short job videos with upbeat music</td></tr>
+      <tr><td>YouTube Shorts</td><td>No channel found</td><td>Searchable short videos</td></tr>
+      <tr><td>Google Business</td><td>Customers mention finding you on Google in reviews</td><td>Consistent listing with photos, 24/7 hours, and services</td></tr>
+      <tr><td>Nextdoor</td><td>Not reviewed</td><td>Neighbor-friendly posts and recommendations</td></tr>
+    </tbody>
+  </table></div>
+  <div class="cmp-actions">
+    <button type="button" class="cmp-go" data-goto="facebook">See the upgraded Facebook →</button>
+    <button type="button" class="cmp-go" data-goto="instagram">See Instagram →</button>
+    <button type="button" class="cmp-go" data-goto="tiktok">See TikTok videos →</button>
+  </div>
+</section>
+
+<!-- FACEBOOK -->
+<section class="view" id="view-facebook">
+  <div class="note">📘 Facebook: your existing page (about 1.5K followers) refreshed with the Blair &amp; Norris name, a bright cover using your real logo and well-flow photo, a pinned 24/7 emergency post, and lively drilling, pump, septic, and community posts.</div>
+  <div class="fb">
+    <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">🔍 Search Facebook</div></div>
+    <div class="cover">
+      <img src="assets/img/well-flow-truck.jpg" alt="Water flowing from a well beside a Blair &amp; Norris service truck">
+      <div class="overlay"><div><div class="s">Well · Pump · Drilling · Septic</div><div class="t">Blair &amp; Norris</div></div></div>
+    </div>
+    <div class="fb-id">
+      <img class="fb-av" src="assets/img/logo-avatar.jpg" alt="Blair &amp; Norris profile logo">
+      <div><h2>Blair &amp; Norris</h2><p>Well drilling · Pump &amp; septic service · Indianapolis, IN · 1.5K followers</p></div>
+      <div class="fb-actions"><button class="pri" type="button" id="fb-like">👍 Like</button><button class="sec" type="button">💬 Message</button></div>
+    </div>
+    <div class="fbtabs" role="tablist">
+      <button type="button" class="on" data-fb="posts">Posts</button>
+      <button type="button" data-fb="photos">Photos</button>
+      <button type="button" data-fb="about">About</button>
+    </div>
+    <div class="fb-body">
+      <aside>
+        <div class="box"><h3>Intro</h3>
+          <div class="line">💧 <span>Well drilling, well pump installation &amp; repair, pressure tanks, water filtration, and septic services.</span></div>
+          <div class="line">📍 <span>7215 East Thompson Road, Indianapolis, IN 46239</span></div>
+          <div class="line">🕖 <span>Phones answered in person 24/7, 365 days a year</span></div>
+          <div class="line">📞 <span>(317) 77-WATER · (317) 245-7262</span></div>
+          <div class="line">✉️ <span>service@blairnorris.com</span></div>
+          <div class="line">⭐ <span>90% recommend (51 reviews)</span></div>
+        </div>
+        <div class="box"><h3>Photos</h3><div class="grid3">
+          <img src="assets/img/rig-splash.jpg" alt="Drilling rig"><img src="assets/img/well-flow-truck.jpg" alt="Well flowing"><img src="assets/img/technician-rig.jpg" alt="Technician at rig">
+          <img src="assets/img/pump-hand.jpg" alt="Pump water"><img src="assets/img/septic-pumping.jpg" alt="Septic pumping"><img src="assets/img/team.jpg" alt="Team">
+        </div></div>
+      </aside>
+      <div>
+        <div class="pane on" id="fb-posts">
+          <article class="post">
+            <div class="pin">📌 Pinned post</div>
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>Blair &amp; Norris</b> <small>2h · 🌎</small></div></div>
+            <p>🚨 <b>No water? Low pressure? Sewage backup?</b> Well and septic problems don’t wait for business hours, so our phones are answered in person 24/7, 365 days a year. Call (317) 77-WATER and talk to a real person. #Indianapolis #WellPump #Septic</p>
+            <img class="photo" src="assets/img/crew-excavator.jpg" alt="Blair &amp; Norris crew member with equipment beside a service truck">
+            <div class="counts"><span>❤️ 👍 86</span><span>14 comments · 9 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>Blair &amp; Norris</b> <small>Yesterday · 🌎</small></div></div>
+            <p>💦 <b>From drilling to flowing water.</b> A look at the rig at work and a well flowing beside our service truck. Planning a new well? We can walk you through your options. #WellDrilling #Indianapolis</p>
+            <div class="ba-post">
+              <figure><img src="assets/img/rig-splash.jpg" alt="Red well drilling rig spraying water"><figcaption>Drilling</figcaption></figure>
+              <figure class="after"><img src="assets/img/well-flow-truck.jpg" alt="Water flowing from a well beside the service truck"><figcaption>Flowing water</figcaption></figure>
+            </div>
+            <div class="counts"><span>❤️ 👍 😍 142</span><span>19 comments · 12 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>Blair &amp; Norris</b> <small>4 days ago · 🌎</small></div></div>
+            <p>🔧 <b>Well pump repair and replacement.</b> Failed pump, inconsistent pressure, or a pump that keeps cycling? Our technicians explain what they find and give you options. #WellPump #WaterPressure</p>
+            <img class="photo" src="assets/img/pump-hand.jpg" alt="Fresh water flowing from a pump">
+            <div class="counts"><span>❤️ 👍 😍 118</span><span>16 comments · 7 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+          <article class="post">
+            <div class="ph"><img src="assets/img/logo-avatar.jpg" alt=""><div><b>Blair &amp; Norris</b> <small>Last week · 🌎</small></div></div>
+            <p>💙 <b>Giving back to our community.</b> We believe in giving back locally, including sponsoring Wheeler Mission, Coats for Kids, and Roll Call for IMPD. Thank you to everyone who supports these efforts! #Community #Indianapolis</p>
+            <img class="photo" src="assets/img/pressure-system.jpg" alt="Pressure tank system">
+            <div class="counts"><span>❤️ 👍 74</span><span>8 comments · 4 shares</span></div>
+            <div class="react"><button type="button" class="likebtn">👍 Like</button><button type="button">💬 Comment</button><button type="button">↗ Share</button></div>
+          </article>
+        </div>
+        <div class="pane" id="fb-photos"><div class="box"><h3>Photos</h3><div class="photogrid">
+          <img src="assets/img/rig-splash.jpg" alt=""><img src="assets/img/well-flow-truck.jpg" alt=""><img src="assets/img/borehole.jpg" alt="">
+          <img src="assets/img/crew-excavator.jpg" alt=""><img src="assets/img/pump-hand.jpg" alt=""><img src="assets/img/septic-pumping.jpg" alt="">
+          <img src="assets/img/pressure-system.jpg" alt=""><img src="assets/img/septic-hose.jpg" alt=""><img src="assets/img/team.jpg" alt="">
+        </div></div></div>
+        <div class="pane" id="fb-about"><div class="box"><h3>About Blair &amp; Norris</h3>
+          <p>Blair &amp; Norris is a family-owned well, pump, drilling, and septic company at 7215 East Thompson Road in Indianapolis, serving Central Indiana. Phones are answered in person 24/7, 365 days a year.</p>
+          <p><b>Services:</b> Well drilling · Well pump installation &amp; repair · Well clean-outs &amp; maintenance · Pressure tanks · Water filtration &amp; softening · City water hookups · Septic inspections, pumping &amp; replacement<br><b>Service area:</b> Indianapolis &amp; Central Indiana<br><b>Phone:</b> (317) 77-WATER<br><b>Email:</b> service@blairnorris.com</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="view" id="view-instagram">
+  <div class="note">📸 Instagram <span class="suggested">Suggested new platform</span>: a bright grid of drilling, pump, and septic photos and tappable Story Highlights. Click a highlight circle to open it — close with the ✕, by clicking outside, or with the Esc key.</div>
+  <div class="ig">
+    <div class="ig-top">
+      <div class="ig-av-ring"><img class="ig-av" src="assets/img/logo-avatar.jpg" alt="Blair &amp; Norris Instagram profile"></div>
+      <div>
+        <div class="ig-namerow"><h2>blairandnorris</h2><button class="pri" type="button" id="ig-follow">Follow</button><button type="button">Message</button></div>
+        <div class="ig-stats"><span><b>Wells</b></span><span><b>Pumps</b></span><span><b>Septic</b></span></div>
+        <div class="ig-bio"><b>Blair &amp; Norris 💧</b>Well · Pump · Drilling · Septic<br>Family owned · 24/7 emergency service<br>📍 Indianapolis, IN · Central Indiana<br>📞 (317) 77-WATER</div>
+      </div>
+    </div>
+    <div class="stories">
+      <button class="story" type="button" data-story="0"><span class="ring"><img src="assets/img/rig-splash.jpg" alt=""></span><span>Drilling</span></button>
+      <button class="story" type="button" data-story="1"><span class="ring"><img src="assets/img/technician-rig.jpg" alt=""></span><span>Wells</span></button>
+      <button class="story" type="button" data-story="2"><span class="ring"><img src="assets/img/crew-excavator.jpg" alt=""></span><span>Pumps</span></button>
+      <button class="story" type="button" data-story="3"><span class="ring"><img src="assets/img/septic-pumping.jpg" alt=""></span><span>Septic</span></button>
+      <button class="story" type="button" data-story="4"><span class="ring"><img src="assets/img/pressure-system.jpg" alt=""></span><span>Crew</span></button>
+    </div>
+    <div class="ig-tabs"><span class="on">▦ POSTS</span><span>▶ REELS</span><span>▣ TAGGED</span></div>
+    <div class="ig-grid">
+      <figure data-likes="♥ 212  💬 14"><img src="assets/img/rig-splash.jpg" alt="Well drilling rig"></figure>
+      <figure data-likes="♥ 198  💬 11"><img src="assets/img/technician-rig.jpg" alt="Technician at the drill rig"></figure>
+      <figure data-likes="♥ 176  💬 9"><img src="assets/img/septic-pumping.jpg" alt="Septic pumping"></figure>
+      <figure data-likes="♥ 164  💬 8"><img src="assets/img/well-flow-truck.jpg" alt="Well flowing beside the service truck"></figure>
+      <figure data-likes="♥ 151  💬 6"><img src="assets/img/pressure-system.jpg" alt="Pressure tank system"></figure>
+      <figure data-likes="♥ 143  💬 7"><img src="assets/img/septic-hose.jpg" alt="Septic service"></figure>
+      <figure data-likes="♥ 132  💬 5"><img src="assets/img/borehole.jpg" alt="Freshly drilled well bore"></figure>
+      <figure data-likes="♥ 121  💬 4"><img src="assets/img/crew-excavator.jpg" alt="Blair &amp; Norris crew on site"></figure>
+      <figure data-likes="♥ 110  💬 3"><img src="assets/img/team.jpg" alt="New windows"></figure>
+    </div>
+  </div>
+</section>
+
+<div class="story-view" id="story-view" role="dialog" aria-modal="true" aria-label="Instagram story highlight">
+  <button class="story-x-top" type="button" id="story-close-top" aria-label="Close story">✕</button>
+  <div class="story-card">
+    <img class="bg" id="story-img" src="assets/img/rig-splash.jpg" alt="">
+    <div class="story-prog" id="story-prog"></div>
+    <div class="story-head"><img src="assets/img/logo-avatar.jpg" alt=""><span id="story-title">blairandnorris</span><button type="button" id="story-close" aria-label="Close story">✕</button></div>
+    <div class="story-cap"><div class="s" id="story-script"></div><h3 id="story-head"></h3><div id="story-text"></div></div>
+    <div class="story-nav"><button type="button" id="story-prev">‹ Previous</button><button type="button" id="story-next">Next ›</button></div>
+  </div>
+</div>
+
+<!-- TIKTOK -->
+<section class="view" id="view-tiktok">
+  <div class="note">🎵 TikTok <span class="suggested">Suggested new platform</span>: three short vertical clips of real Blair &amp; Norris job photos with motion and a different upbeat royalty-free track on each. Tap <b>Sound OFF</b> to turn the music on, and switch clips to hear the music change.</div>
+  <div class="tt-wrap">
+    <div class="phone">
+      <video id="tt-video" playsinline loop muted poster="assets/video/tiktok-1-poster.jpg" src="assets/video/tiktok-1.mp4"></video>
+      <div class="tt-overlay"><b>blairandnorris</b><p id="tt-caption"></p><div class="music">♪ <span id="tt-music"></span></div></div>
+      <div class="tt-rail"><div><span>♥</span>1.2K</div><div><span>💬</span>64</div><div><span>↗</span>148</div></div>
+    </div>
+    <div class="tt-side">
+      <h2>TikTok mockups</h2>
+      <p>Quick, satisfying job clips built for the For You feed — well drilling, pump calls, and septic service.</p>
+      <div class="sound-title" id="sound-title"></div>
+      <div class="tt-controls">
+        <button type="button" id="tt-prev">‹ Previous clip</button>
+        <button type="button" id="tt-play">❚❚ Pause</button>
+        <button type="button" id="tt-next">Next clip ›</button>
+        <button type="button" class="sound" id="sound-btn">🔇 Sound OFF</button>
+      </div>
+      <div class="clip-label" id="clip-label"></div>
+      <div class="clip-picker">
+        <button type="button" data-clip="0" class="on"><img src="assets/video/tiktok-1-poster.jpg" alt=""><span>1 · Well drilling</span><small>♪ Funkeriffic</small></button>
+        <button type="button" data-clip="1"><img src="assets/video/tiktok-2-poster.jpg" alt=""><span>2 · No water?</span><small>♪ Bar Brawl</small></button>
+        <button type="button" data-clip="2"><img src="assets/video/tiktok-3-poster.jpg" alt=""><span>3 · Septic service</span><small>♪ Limit 70</small></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- YOUTUBE -->
+<section class="view" id="view-youtube">
+  <div class="note">▶️ YouTube Shorts <span class="suggested">Suggested new platform</span>: vertical project Shorts that show up in YouTube and Google search, each with its own distinct upbeat track.</div>
+  <div class="yt">
+    <div class="yt-player">
+      <video id="yt-video" playsinline loop muted poster="assets/video/shorts-1-poster.jpg" src="assets/video/shorts-1.mp4"></video>
+      <div class="yt-meta"><b id="yt-label">Short: A real person answers 24/7</b><small>Blair &amp; Norris · Indianapolis, IN</small>
+        <div class="yt-controls"><button type="button" id="yt-play">❚❚ Pause</button><button type="button" class="sound" id="yt-sound">🔇 Sound OFF</button></div>
+        <div style="margin-top:8px;color:#ffb3af;font-weight:700" id="yt-music"></div>
+      </div>
+    </div>
+    <div class="shorts">
+      <button class="short on" type="button" data-yt="0"><img src="assets/video/shorts-1-poster.jpg" alt=""><div><b>A real person answers 24/7</b><div>Well and septic emergencies, answered any time. #Shorts #Indianapolis</div><span class="m">♪ Jethro on the Run</span></div></button>
+      <button class="short" type="button" data-yt="1"><img src="assets/video/shorts-2-poster.jpg" alt=""><div><b>Steady pressure, clean water</b><div>Pressure tanks, filtration, and pump systems. #Shorts #WellPump</div><span class="m">♪ Sun Up Gunned Down</span></div></button>
+      <button class="short" type="button" data-yt="2"><img src="assets/video/shorts-3-poster.jpg" alt=""><div><b>Family owned, family values</b><div>Meet the Blair &amp; Norris team. #Shorts #Indianapolis</div><span class="m">♪ Pickled Pink</span></div></button>
+    </div>
+  </div>
+</section>
+
+<!-- GOOGLE -->
+<section class="view" id="view-google">
+  <div class="note">📍 Google Business Profile <span class="suggested">Suggested</span>: the first thing people see when they search “well pump repair near me” in Indianapolis — photos, hours, services, and reviews in one place, with a link to the new website.</div>
+  <div class="g">
+    <div class="g-cover"><img src="assets/img/well-flow-truck.jpg" alt="Well flowing beside the service truck"></div>
+    <div class="g-head">
+      <h2>Blair &amp; Norris</h2>
+      <div>Well drilling · Well pump &amp; septic service · Indianapolis, IN</div>
+      <div class="g-actions"><span>🧭 Directions</span><span>📞 Call</span><span>🔗 Website</span><span>↗ Share</span></div>
+    </div>
+    <div class="g-tabs">
+      <button type="button" class="on" data-g="overview">Overview</button>
+      <button type="button" data-g="reviews">Reviews</button>
+      <button type="button" data-g="updates">Updates</button>
+    </div>
+    <div class="g-body">
+      <div class="pane on" id="g-overview">
+        <div class="g-photos"><img src="assets/img/well-flow-truck.jpg" alt=""><img src="assets/img/rig-splash.jpg" alt=""><img src="assets/img/septic-pumping.jpg" alt=""><img src="assets/img/pressure-system.jpg" alt=""></div>
+        <div class="g-cols" style="margin-top:16px">
+          <div><p>Family-owned well drilling, well pump, and septic company in Indianapolis, serving Central Indiana. Phones answered in person 24/7.</p>
+            <p>👨‍👩‍👧 Family owned · 🕖 24/7 emergency service · 🛡️ 5 year parts warranty</p></div>
+          <div class="ginfo">
+            <div>📍 7215 East Thompson Road, Indianapolis, IN 46239</div>
+            <div>🗓️ Open 24 hours · phones answered 24/7</div>
+            <div>📞 (317) 77-WATER</div>
+            <div>✉️ service@blairnorris.com</div>
+          </div>
+        </div>
+      </div>
+      <div class="pane" id="g-reviews">
+        <div class="greview"><b>Cindy · Indianapolis</b><p>“They came that afternoon and thoroughly explained everything they were doing. More importantly, the price was more than fair and the service was impeccable.”</p></div>
+        <div class="greview"><b>Nicole · Indianapolis</b><p>“These gentlemen were life savers through a horrible situation! I was blown away by their professional manner, honest assessment, and superior workmanship!”</p></div>
+        <div class="greview"><b>Fred · Indianapolis</b><p>“Had a new pump and clean well service. Employees were very knowledgeable and fairly priced. Employees were very polite and fast.”</p></div>
+      </div>
+      <div class="pane" id="g-updates">
+        <div class="gpost"><img src="assets/img/crew-excavator.jpg" alt=""><div><b>No water?</b><p>Call (317) 77-WATER any time. Our phones are answered in person 24/7.</p></div></div>
+        <div class="gpost"><img src="assets/img/septic-hose.jpg" alt=""><div><b>Well maintenance program</b><p>Annual well and pump maintenance with routine testing and inspection.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NEXTDOOR -->
+<section class="view" id="view-nextdoor">
+  <div class="note">🏡 Nextdoor <span class="suggested">Suggested</span>: reach Indianapolis neighbors who ask “who do you recommend for a well pump?” with friendly local posts and recommendations.</div>
+  <div class="nd">
+    <div class="nd-cover"><img src="assets/img/rig-splash.jpg" alt="Well drilling rig" style="object-position:center 55%"></div>
+    <div class="nd-top"><img class="av" src="assets/img/logo-avatar.jpg" alt=""><div><h2>Blair &amp; Norris</h2><div>Well drilling · Pump &amp; septic service · Indianapolis, IN</div><span class="nd-badge">🏅 Local Business</span></div></div>
+    <div class="nd-post">
+      <b>Blair &amp; Norris</b> · Indianapolis
+      <p>Hi neighbors! 👋 If you woke up with no water, low pressure, or a septic backup, Blair &amp; Norris answers the phone in person 24/7. Call (317) 77-WATER.</p>
+      <img src="assets/img/crew-excavator.jpg" alt="Blair &amp; Norris crew on site">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (31)</button><span>💬 Reply (8)</span></div>
+      <div class="nd-comment"><b>Cindy · Indianapolis</b><br>“We could have not had a more positive experience and our new pump works great!”</div>
+      <div class="nd-comment"><b>Neighbor · 2.3 mi</b><br>Thanks for the heads up — I'll save this number for our well.</div>
+    </div>
+    <div class="nd-post">
+      <b>Blair &amp; Norris</b> · Indianapolis
+      <p>Well flowing again 💧 Thinking about well drilling, a pump replacement, or septic pumping? We are happy to talk through your options.</p>
+      <img src="assets/img/rig-splash.jpg" alt="Well drilling rig spraying water">
+      <div class="nd-actions"><button type="button" class="nd-like">👍 Thank (22)</button><span>💬 Reply (3)</span></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+  // platform tabs
+  const platBtns=[...document.querySelectorAll('.plats button')];
+  function stopAllMedia(){ document.querySelectorAll('video').forEach(v=>v.pause()); }
+  function showView(name){
+    platBtns.forEach(b=>b.setAttribute('aria-selected', b.dataset.view===name));
+    document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on', v.id==='view-'+name));
+    stopAllMedia();
+    if(name==='tiktok'){ tt.play().catch(()=>{}); setPlayLabel(tt, ttPlay); }
+    if(name==='youtube'){ yt.play().catch(()=>{}); setPlayLabel(yt, ytPlay); }
+  }
+  platBtns.forEach(b=>b.addEventListener('click',()=>showView(b.dataset.view)));
+
+  document.querySelectorAll('[data-goto]').forEach(b=>b.addEventListener('click',()=>{ showView(b.dataset.goto); window.scrollTo({top:0,behavior:'smooth'}); }));
+
+  // facebook
+  document.querySelectorAll('[data-fb]').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelectorAll('[data-fb]').forEach(x=>x.classList.toggle('on',x===b));
+    ['posts','photos','about'].forEach(k=>document.getElementById('fb-'+k).classList.toggle('on',k===b.dataset.fb));
+  }));
+  const fbLike=document.getElementById('fb-like');
+  fbLike.addEventListener('click',()=>{const on=fbLike.classList.toggle('on');fbLike.textContent=on?'👍 Liked':'👍 Like';fbLike.style.background=on?'#e7f3ff':'';fbLike.style.color=on?'#1877f2':'';});
+  document.querySelectorAll('.likebtn').forEach(b=>b.addEventListener('click',()=>{const on=b.classList.toggle('liked');b.textContent=on?'👍 Liked':'👍 Like';}));
+
+  // instagram stories
+  const stories=[
+    {img:'assets/img/rig-splash.jpg', title:'Drilling', script:'Well drilling', head:'Drilling down to clean water', text:'Well drilling for homes across Central Indiana.'},
+    {img:'assets/img/well-flow-truck.jpg', title:'Wells', script:'Well flow', head:'Fresh water, flowing', text:'A well flowing beside the Blair & Norris service truck.'},
+    {img:'assets/img/pump-hand.jpg', title:'Pumps', script:'Well pumps', head:'No water? We can help', text:'Well pump installation, repair, and replacement.'},
+    {img:'assets/img/septic-pumping.jpg', title:'Septic', script:'Septic service', head:'Pumping & inspections', text:'Septic inspections, pumping, replacements, and maintenance.'},
+    {img:'assets/img/team.jpg', title:'Crew', script:'Our team', head:'Family owned, family values', text:'A local team whose phones are answered in person 24/7.'}
+  ];
+  const sv=document.getElementById('story-view');
+  let storyIdx=0;
+  function renderStory(){
+    const s=stories[storyIdx];
+    document.getElementById('story-img').src=s.img;
+    document.getElementById('story-title').textContent='blairandnorris · '+s.title;
+    document.getElementById('story-script').textContent=s.script;
+    document.getElementById('story-head').textContent=s.head;
+    document.getElementById('story-text').textContent=s.text;
+    document.getElementById('story-prog').innerHTML=stories.map((_,i)=>'<i class="'+(i<=storyIdx?'on':'')+'"></i>').join('');
+  }
+  function openStory(i){ storyIdx=i; renderStory(); sv.classList.add('on'); document.body.style.overflow='hidden'; document.getElementById('story-close-top').focus(); }
+  function closeStory(){ sv.classList.remove('on'); document.body.style.overflow=''; }
+  document.querySelectorAll('[data-story]').forEach(b=>b.addEventListener('click',()=>openStory(Number(b.dataset.story))));
+  document.getElementById('story-close').addEventListener('click', closeStory);
+  document.getElementById('story-close-top').addEventListener('click', closeStory);
+  sv.addEventListener('click',(e)=>{ if(e.target===sv) closeStory(); });
+  document.addEventListener('keydown',(e)=>{ if(e.key==='Escape' && sv.classList.contains('on')) closeStory(); });
+  document.getElementById('story-next').addEventListener('click',()=>{ storyIdx=(storyIdx+1)%stories.length; renderStory(); });
+  document.getElementById('story-prev').addEventListener('click',()=>{ storyIdx=(storyIdx+stories.length-1)%stories.length; renderStory(); });
+  const igf=document.getElementById('ig-follow');
+  igf.addEventListener('click',()=>{ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  // TikTok
+  const tt=document.getElementById('tt-video');
+  const ttPlay=document.getElementById('tt-play');
+  const sound=document.getElementById('sound-btn');
+  const clips=[
+    {src:'assets/video/tiktok-1.mp4', poster:'assets/video/tiktok-1-poster.jpg', cap:'Drilling down to clean water 💧 #WellDrilling #Indianapolis', music:'Funkeriffic · upbeat funk', label:'Clip 1 of 3: Well drilling'},
+    {src:'assets/video/tiktok-2.mp4', poster:'assets/video/tiktok-2-poster.jpg', cap:'No water? A real person answers 24/7 🚰 #WellPump #Indianapolis', music:'Bar Brawl · high-energy rock', label:'Clip 2 of 3: Well pumps'},
+    {src:'assets/video/tiktok-3.mp4', poster:'assets/video/tiktok-3-poster.jpg', cap:'Septic pumping and inspections, done right 🛠️ #SepticService #Indianapolis', music:'Limit 70 · driving upbeat groove', label:'Clip 3 of 3: Septic service'}
+  ];
+  let clipIndex=0;
+  function setPlayLabel(v, btn){ btn.textContent = v.paused ? '▶ Play' : '❚❚ Pause'; }
+  function showClip(i){
+    clipIndex=(i+clips.length)%clips.length;
+    const c=clips[clipIndex];
+    const wasMuted=tt.muted;
+    tt.pause(); tt.src=c.src; tt.poster=c.poster; tt.muted=wasMuted; tt.load();
+    document.getElementById('tt-caption').textContent=c.cap;
+    document.getElementById('tt-music').textContent=c.music;
+    document.getElementById('clip-label').textContent=c.label+' · distinct track: '+c.music;
+    document.getElementById('sound-title').textContent='♪ '+c.music;
+    document.querySelectorAll('[data-clip]').forEach(b=>b.classList.toggle('on', Number(b.dataset.clip)===clipIndex));
+    tt.play().then(()=>setPlayLabel(tt,ttPlay)).catch(()=>setPlayLabel(tt,ttPlay));
+  }
+  document.getElementById('tt-next').addEventListener('click',()=>showClip(clipIndex+1));
+  document.getElementById('tt-prev').addEventListener('click',()=>showClip(clipIndex-1));
+  document.querySelectorAll('[data-clip]').forEach(b=>b.addEventListener('click',()=>showClip(Number(b.dataset.clip))));
+  ttPlay.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  tt.addEventListener('click',()=>{ if(tt.paused) tt.play().catch(()=>{}); else tt.pause(); setTimeout(()=>setPlayLabel(tt,ttPlay),50); });
+  function setSoundBtn(btn, v){ btn.textContent = v.muted ? '🔇 Sound OFF' : '🔊 Sound ON'; btn.classList.toggle('on', !v.muted); }
+  sound.addEventListener('click',()=>{ tt.muted=!tt.muted; setSoundBtn(sound, tt); if(!tt.muted) tt.play().catch(()=>{}); });
+  showClip(0); tt.pause();
+
+  // YouTube
+  const yt=document.getElementById('yt-video');
+  const ytPlay=document.getElementById('yt-play');
+  const ytSound=document.getElementById('yt-sound');
+  const shorts=[
+    {src:'assets/video/shorts-1.mp4', poster:'assets/video/shorts-1-poster.jpg', label:'Short: A real person answers 24/7', music:'♪ Jethro on the Run · fast bluegrass drive'},
+    {src:'assets/video/shorts-2.mp4', poster:'assets/video/shorts-2-poster.jpg', label:'Short: Steady pressure, clean water', music:'♪ Sun Up Gunned Down · punchy upbeat groove'},
+    {src:'assets/video/shorts-3.mp4', poster:'assets/video/shorts-3-poster.jpg', label:'Short: Family owned, family values', music:'♪ Pickled Pink · bright bouncy tune'}
+  ];
+  document.querySelectorAll('.short').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      const s=shorts[Number(btn.dataset.yt)];
+      const wasMuted=yt.muted;
+      yt.pause(); yt.src=s.src; yt.poster=s.poster; yt.muted=wasMuted; yt.load();
+      document.getElementById('yt-label').textContent=s.label;
+      document.getElementById('yt-music').textContent=s.music;
+      document.querySelectorAll('.short').forEach(x=>x.classList.toggle('on',x===btn));
+      yt.play().then(()=>setPlayLabel(yt,ytPlay)).catch(()=>setPlayLabel(yt,ytPlay));
+    });
+  });
+  document.getElementById('yt-music').textContent=shorts[0].music;
+  ytPlay.addEventListener('click',()=>{ if(yt.paused) yt.play().catch(()=>{}); else yt.pause(); setTimeout(()=>setPlayLabel(yt,ytPlay),50); });
+  ytSound.addEventListener('click',()=>{ yt.muted=!yt.muted; setSoundBtn(ytSound, yt); if(!yt.muted) yt.play().catch(()=>{}); });
+
+  // Google
+  document.querySelectorAll('[data-g]').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('[data-g]').forEach(b=>b.classList.toggle('on', b===btn));
+      ['overview','reviews','updates'].forEach(k=>document.getElementById('g-'+k).classList.toggle('on', k===btn.dataset.g));
+    });
+  });
+
+  // Nextdoor thanks
+  document.querySelectorAll('.nd-like').forEach(b=>b.addEventListener('click',()=>{ b.textContent = b.textContent.includes('✓') ? b.textContent.replace('✓ ','') : '✓ '+b.textContent; }));
+</script>
+</body>
+</html>

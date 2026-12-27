@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Events &amp; Specials | Whiskey Bent Bar &amp; Grill</title>
+<meta name="description" content="Live music, blind draw nights, and specials at Whiskey Bent Bar &amp; Grill in Avon, Indiana.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="demo-bar">Demo website preview prepared by Justin Posey · <b>Whiskey Bent Bar &amp; Grill</b>, Avon</div>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <img class="logo" src="logo.png" alt="Whiskey Bent Bar &amp; Grill">
+      <small>Avon, Indiana</small>
+    </a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="index.html" data-nav="home">Home</a>
+      <a href="menu.html" data-nav="menu">Food &amp; Drinks</a>
+      <a href="events.html#calendar" data-nav="events">Events &amp; Specials</a>
+      <a href="visit.html" data-nav="visit">Visit &amp; Book</a>
+      <a class="social-btn" href="social-pitch.html">Social Mockups</a>
+    </nav>
+  </div>
+</header>
+<div class="neon-line" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Whiskey bar <b>◆</b></span><span>Grill favorites <b>◆</b></span><span>Saturday live music <b>◆</b></span><span>Blind draw nights <b>◆</b></span><span>Late-night menu <b>◆</b></span><span>Patio &amp; pool <b>◆</b></span><span>US 36, Avon <b>◆</b></span>
+    <span>Whiskey bar <b>◆</b></span><span>Grill favorites <b>◆</b></span><span>Saturday live music <b>◆</b></span><span>Blind draw nights <b>◆</b></span><span>Late-night menu <b>◆</b></span><span>Patio &amp; pool <b>◆</b></span><span>US 36, Avon <b>◆</b></span>
+  </div>
+</div>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow"><i></i> Events &amp; Specials · Avon</div>
+      <h1>Pick a night. See what’s on.</h1>
+      <p>Saturday live music, Tuesday through Thursday blind draw, and daily food and drink specials. Click any date on the calendar to see that night.</p>
+    </div>
+  </section>
+
+  <section class="cal-section" id="calendar">
+    <div class="wrap">
+      <div class="cal-shell">
+        <div class="cal-filters" role="group" aria-label="Calendar categories">
+          <button type="button" data-cal="all" aria-pressed="true">All</button>
+          <button type="button" data-cal="live" aria-pressed="false">Live Music</button>
+          <button type="button" data-cal="games" aria-pressed="false">Blind Draw</button>
+          <button type="button" data-cal="specials" aria-pressed="false">Food &amp; Drink Specials</button>
+          <button type="button" data-cal="open" aria-pressed="false">Open for Booking</button>
+        </div>
+        <div class="cal-layout">
+          <div class="cal-card">
+            <div class="cal-nav">
+              <button type="button" id="cal-prev" aria-label="Previous month">‹</button>
+              <h2 id="cal-month-label">December 2026</h2>
+              <button type="button" id="cal-next" aria-label="Next month">›</button>
+            </div>
+            <div class="cal-grid" id="cal-grid" aria-label="Monthly events calendar"></div>
+            <div class="legend">
+              <span><i class="dot live"></i> Live Music</span>
+              <span><i class="dot games"></i> Blind Draw</span>
+              <span><i class="dot specials"></i> Food &amp; Drink Specials</span>
+              <span><i class="dot open"></i> Open for Booking</span>
+            </div>
+          </div>
+          <aside class="night-panel" id="night-panel" aria-live="polite">
+            <div class="section-kicker">Selected Night Details</div>
+            <h3 id="night-date">Pick a night</h3>
+            <div class="when" id="night-type"></div>
+            <p id="night-time"></p>
+            <p id="night-details"></p>
+            <p class="cal-note">Sample weekly nights are shown as a preview, ready for Whiskey Bent’s live schedule.</p>
+            <a class="btn btn-hot" id="night-book" href="visit.html#book">Book This Date / Inquire</a>
+          </aside>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" style="padding-top:18px">
+    <div class="wrap">
+      <div class="section-kicker">From their own flyers</div>
+      <h2>Blind draw nights &amp; live bands</h2>
+      <div class="flyer-row">
+        <figure>
+          <img class="photo" src="blind-draw-tuesday.jpg" alt="Blind Draw Tuesday flyer, sign up 7:30, start 8:00">
+          <figcaption>Blind Draw Tuesday · sign up 7:30, start 8:00</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="darts-wednesday.jpg" alt="Wednesday Night Darts Blind Draw flyer">
+          <figcaption>Wednesday darts blind draw · hosted by Kaleb Farris</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="blind-draw-thursday.jpg" alt="Thursday Night Blind Draw flyer">
+          <figcaption>Thursday Night Blind Draw · sign up 7 PM, starts 7:30 PM</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <div class="band-cta">
+      <div>
+        <h2>Book a party, a band, or a group night.</h2>
+        <p>Call (317) 386-8907 or send an inquiry on the Visit page.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-hot" href="visit.html#book">Party / Band / Event Inquiry</a>
+        <a class="btn btn-ghost" href="tel:+13173868907">Call the bar</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap foot">
+    <div>
+      <img class="foot-logo" src="logo.png" alt="Whiskey Bent Bar &amp; Grill">
+      <p>Neighborhood bar and grill at 5250 E US Hwy 36, Suite 120, Avon. Grill food, a full whiskey bar, live music, and blind draw nights.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Food &amp; Drinks</a></li>
+        <li><a href="events.html#calendar">Events &amp; Specials</a></li>
+        <li><a href="visit.html">Visit &amp; Book</a></li>
+        <li><a href="social-pitch.html">Social media mockups</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <p>5250 E US Hwy 36, Suite 120<br>Avon, IN 46123<br><a href="tel:+13173868907">(317) 386-8907</a><br><a href="mailto:whiskeybentbar@att.net">whiskeybentbar@att.net</a></p>
+      <p>Sun–Thu · 11 AM–12 AM<br>Fri–Sat · 11 AM–2 AM</p>
+    </div>
+  </div>
+  <div class="wrap fine">Demo website preview prepared by Justin Posey · Not affiliated as the official live site</div>
+</footer>
+<script>
+  const burger=document.getElementById('burger');
+  const links=document.getElementById('links');
+  burger.addEventListener('click',()=>{
+    const open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open?'true':'false');
+  });
+  const here=(location.pathname.split('/').pop()||'index.html');
+  document.querySelectorAll('.links a[data-nav]').forEach(a=>{
+    if(a.getAttribute('href').split('#')[0]===here || (here==='' && a.dataset.nav==='home')) a.classList.add('active');
+  });
+
+  let viewYear = 2026;
+  let viewMonth = 11;
+  let calFilter = 'all';
+  let selected = { year: 2026, month: 11, day: 26 };
+
+  function eventFor(year, month, day){
+    const dow = new Date(year, month, day).getDay();
+    if (dow === 6) return { cat:'live', label:'Live Music', time:'Saturday live music', details:'Sample Saturday live-music night. Guests mention bands on Saturday nights, including Southern Bridges and the JDP Band. Preview only, ready for the live schedule.' };
+    if (dow === 2) return { cat:'games', label:'Blind Draw', time:'Tuesday · sign up 7:30, start 8:00', details:'Sample Blind Draw Tuesday, from their flyer: mystery out, cricket pot shot, and progressive pot. Preview only.' };
+    if (dow === 3) return { cat:'games', label:'Blind Draw', time:'Wednesday · sign up 7:30, darts fly at 8:00', details:'Sample Wednesday Night Darts Blind Draw, hosted by Kaleb Farris on their flyer. Preview only.' };
+    if (dow === 4) return { cat:'games', label:'Blind Draw', time:'Thursday · sign up 7 PM, starts 7:30 PM', details:'Sample Thursday Night Blind Draw. Their flyer also listed a tenderloin special. Preview only.' };
+    if (dow === 5) return { cat:'specials', label:'Food & Drink Specials', time:'Friday · daily specials', details:'Sample Friday specials night. Guests mention daily food and drink specials. Confirm tonight’s specials at the bar.' };
+    return { cat:'open', label:'Open for Booking', time:'Open date', details:'No sample event is placed on this night. Use it to ask about a party, a band, or a group booking.' };
+  }
+
+  function monthLabel(year, month){
+    return new Date(year, month, 1).toLocaleDateString('en-US', { month:'long', year:'numeric' });
+  }
+
+  function renderCal(){
+    document.getElementById('cal-month-label').textContent = monthLabel(viewYear, viewMonth);
+    const grid = document.getElementById('cal-grid');
+    grid.innerHTML = '';
+    ['Su','Mo','Tu','We','Th','Fr','Sa'].forEach(d=>{
+      const el = document.createElement('div');
+      el.className = 'cal-dow';
+      el.textContent = d;
+      grid.appendChild(el);
+    });
+    const first = new Date(viewYear, viewMonth, 1).getDay();
+    const days = new Date(viewYear, viewMonth + 1, 0).getDate();
+    for (let i=0;i<first;i++){
+      const blank = document.createElement('div');
+      blank.className = 'cal-day empty';
+      blank.setAttribute('aria-hidden','true');
+      grid.appendChild(blank);
+    }
+    if (selected.year !== viewYear || selected.month !== viewMonth){
+      selected = { year:viewYear, month:viewMonth, day:1 };
+    }
+    for (let day=1; day<=days; day++){
+      const ev = eventFor(viewYear, viewMonth, day);
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'cal-day';
+      btn.dataset.day = String(day);
+      btn.dataset.cat = ev.cat;
+      btn.setAttribute('aria-label', day + ' ' + monthLabel(viewYear, viewMonth) + ', ' + ev.label);
+      if (!(calFilter === 'all' || calFilter === ev.cat)) btn.classList.add('dim');
+      if (selected.day === day) btn.classList.add('selected');
+      btn.setAttribute('aria-pressed', selected.day === day ? 'true' : 'false');
+      btn.innerHTML = '<span class="num">' + day + '</span><i class="dot ' + ev.cat + '"></i>';
+      btn.addEventListener('click', ()=>{
+        selected = { year:viewYear, month:viewMonth, day };
+        renderCal();
+      });
+      grid.appendChild(btn);
+    }
+    showNight();
+  }
+
+  function showNight(){
+    const ev = eventFor(selected.year, selected.month, selected.day);
+    const dt = new Date(selected.year, selected.month, selected.day);
+    document.getElementById('night-date').textContent = dt.toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric', year:'numeric' });
+    const type = document.getElementById('night-type');
+    type.textContent = ev.label;
+    type.className = 'when badge-ev ' + ev.cat;
+    document.getElementById('night-time').textContent = ev.time;
+    document.getElementById('night-details').textContent = ev.details;
+    const book = document.getElementById('night-book');
+    book.href = 'visit.html#book';
+    book.textContent = 'Book This Date / Inquire';
+  }
+
+  function shiftMonth(delta){
+    const d = new Date(viewYear, viewMonth + delta, 1);
+    viewYear = d.getFullYear();
+    viewMonth = d.getMonth();
+    selected = { year:viewYear, month:viewMonth, day:1 };
+    renderCal();
+  }
+  document.getElementById('cal-prev').addEventListener('click', ()=>shiftMonth(-1));
+  document.getElementById('cal-next').addEventListener('click', ()=>shiftMonth(1));
+  document.querySelectorAll('.cal-filters button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.cal-filters button').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      calFilter = btn.dataset.cal;
+      renderCal();
+    });
+  });
+  renderCal();
+</script>
+</body>
+</html>

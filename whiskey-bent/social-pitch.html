@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Social Mockups | Whiskey Bent Bar &amp; Grill</title>
+<meta name="description" content="Interactive social mockups for Whiskey Bent Bar &amp; Grill in Avon, Indiana.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0E0D0C;--card:#171513;--amber:#E0A045;--crimson:#B23A2F;--cyan:#C4784A;--text:#E5E7EB;--display:"Oswald","Arial Narrow",sans-serif;--sans:"Plus Jakarta Sans",Inter,system-ui,sans-serif}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans)}
+img{max-width:100%;display:block}
+img.photo{filter:saturate(1.18) contrast(1.08)}
+a{color:var(--amber);text-decoration:none}
+.demo-bar{background:#090807;color:#c9d0dc;font-size:12.5px;text-align:center;padding:7px 14px;border-bottom:1px solid rgba(255,255,255,.06)}
+.demo-bar b{color:var(--amber)}
+header.site{position:static;background:#14110f;border-bottom:1px solid rgba(245,166,35,.25)}
+.top{width:min(1180px,calc(100% - 32px));margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.top img{height:64px;width:auto;max-width:min(240px,70vw)}
+.back{color:#fff;font-weight:800;border:1px solid rgba(245,166,35,.45);border-radius:999px;padding:8px 14px}
+.neon{height:4px;background:linear-gradient(90deg,var(--crimson),var(--amber),var(--cyan),var(--crimson))}
+.pitch{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:18px 0 8px}
+.pitch h1{font-family:var(--display);text-transform:uppercase;font-size:clamp(34px,5vw,62px);line-height:.95;margin:0 0 6px;color:#fff}
+.pitch p{margin:0;color:#f3d7a1;font-weight:700}
+.plats{width:min(1180px,calc(100% - 32px));margin:14px auto 0;display:flex;gap:8px;flex-wrap:wrap}
+.plats button{appearance:none;border:1px solid rgba(245,166,35,.35);background:#171513;color:#fff;border-radius:14px;padding:10px 14px;font-weight:800;cursor:pointer;font-family:var(--sans);text-align:left}
+.plats button small{display:block;color:var(--amber);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.plats button[aria-selected="true"]{background:var(--amber);color:#1a1204}
+.plats button[aria-selected="true"] small{color:#5a3a00}
+main{width:min(1180px,calc(100% - 32px));margin:0 auto;padding:16px 0 48px}
+.view{display:none}
+.view.on{display:block}
+.shell{background:#171513;border:1px solid rgba(245,166,35,.25);border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+
+/* facebook keeps platform chrome but sits on dark page */
+.fb{background:#f0f2f5;color:#050505;border-radius:18px;overflow:hidden;font-family:Helvetica,Arial,sans-serif}
+.fb-top{background:#fff;display:flex;align-items:center;gap:10px;padding:10px 16px;border-bottom:1px solid #dddfe2}
+.fb-logo{width:40px;height:40px;border-radius:50%;background:#1877f2;color:#fff;font-weight:800;font-size:28px;display:grid;place-items:center}
+.fb-search{background:#f0f2f5;border-radius:999px;padding:8px 14px;color:#65676b;flex:1}
+.cover img{width:100%;height:280px;object-fit:cover;object-position:center 40%}
+.fb-id{background:#fff;padding:0 22px 16px;display:flex;gap:16px;align-items:flex-end;flex-wrap:wrap}
+.fb-av{width:280px;max-width:100%;height:auto;border-radius:12px;border:3px solid #fff;margin-top:-28px;background:#0E0D0C;padding:12px}
+.fb-id h2{margin:8px 0 2px;font-size:28px}
+.fb-id p{margin:0;color:#65676b}
+.fb-actions{margin-left:auto;display:flex;gap:8px;padding-bottom:8px}
+.fb-actions button{border:0;border-radius:8px;padding:8px 14px;font-weight:700;cursor:pointer}
+.fb-actions .pri{background:#1877f2;color:#fff}
+.fb-actions .sec{background:#e4e6eb}
+.tabs{display:flex;gap:4px;background:#fff;padding:0 16px;border-top:1px solid #eee;flex-wrap:wrap}
+.tabs button{border:0;background:transparent;padding:12px 12px;font-weight:700;cursor:pointer;color:#65676b;border-bottom:3px solid transparent}
+.tabs button.on{color:#1877f2;border-bottom-color:#1877f2}
+.fb-body{display:grid;grid-template-columns:320px 1fr;gap:14px;padding:14px}
+.box{background:#fff;border-radius:10px;padding:14px;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.box h3{margin:0 0 8px}
+.post{background:#fff;border-radius:10px;margin-bottom:12px;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.post .ph{display:flex;gap:10px;align-items:center;padding:12px}
+.post .ph img{width:150px;height:auto;background:#0E0D0C;border-radius:8px;padding:6px}
+.post p{margin:0 12px 10px}
+.post img.photo{width:100%;height:280px;object-fit:cover}
+.react{display:flex;gap:8px;padding:8px 12px;border-top:1px solid #eee}
+.react button{flex:1;border:0;background:transparent;font-weight:700;color:#65676b;padding:8px;cursor:pointer;border-radius:6px}
+.react button:hover{background:#f0f2f5}
+.pane{display:none}.pane.on{display:block}
+.photogrid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.photogrid img{width:100%;height:150px;object-fit:cover;border-radius:8px}
+.cap{display:block;padding:8px 12px;font-size:12.5px;font-weight:700;color:#4b5563;background:#fafafa}
+
+/* instagram */
+.ig{background:#000;color:#fff;border-radius:18px;overflow:hidden;max-width:935px;margin:0 auto;border:1px solid #262626}
+.ig-top{display:flex;gap:28px;padding:28px 28px 10px;align-items:center;flex-wrap:wrap}
+.ig-av{width:150px;background:#0E0D0C;border-radius:16px;padding:12px;border:2px solid var(--amber)}
+.ig h2{margin:0 0 8px;font-size:26px}
+.ig-stats{display:flex;gap:18px;flex-wrap:wrap;margin:8px 0}
+.ig-actions{display:flex;gap:8px;margin-top:8px}
+.ig-actions button{border:0;border-radius:8px;padding:8px 14px;font-weight:800;cursor:pointer}
+.stories{display:flex;gap:16px;padding:12px 28px 18px;overflow:auto}
+.story{background:transparent;border:0;color:#fff;cursor:pointer;width:84px;text-align:center}
+.story .ring{display:block;width:72px;height:72px;border-radius:50%;padding:3px;background:conic-gradient(#E0A045,#B23A2F,#22d3ee,#E0A045);margin:0 auto 6px}
+.story .ring img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid #000}
+.story span{display:block;font-size:12px}
+.ig-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.ig-grid figure{margin:0;position:relative}
+.ig-grid img{width:100%;height:220px;object-fit:cover}
+.ig-grid figcaption{padding:6px 8px;font-size:12px;background:#111;color:#ddd}
+.story-view{display:none;position:fixed;inset:0;background:rgba(0,0,0,.86);z-index:50;align-items:center;justify-content:center;padding:16px;overflow-y:auto}
+.story-view.on{display:flex}
+.story-card{width:min(390px,100%);max-height:92vh;overflow-y:auto;background:#171513;border:1px solid rgba(245,166,35,.35);border-radius:18px;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+.story-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;background:#0E0D0C;border-bottom:1px solid rgba(255,255,255,.1)}
+.story-top span{font-size:13px;font-weight:700;color:#E0A045}
+.story-x{border:0;border-radius:999px;padding:6px 12px;background:#B23A2F;color:#fff;font-weight:800;font-size:13px;cursor:pointer}
+.story-card img{width:100%;height:min(420px,52vh);object-fit:cover;display:block}
+.story-card .sc{padding:12px 14px}
+.story-card #story-close{margin:0 14px 14px;border:0;border-radius:999px;padding:9px 16px;background:#E0A045;color:#0E0D0C;font-weight:800;cursor:pointer}
+
+/* tiktok */
+.tt-wrap{display:grid;grid-template-columns:minmax(280px,380px) 1fr;gap:22px;align-items:start}
+.phone{background:#000;border-radius:32px;padding:12px;border:2px solid #2a3142;box-shadow:0 0 0 6px #121722, 0 20px 50px rgba(225,29,72,.25)}
+.phone video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#000;display:block}
+.tt-side{background:#171513;border:1px solid rgba(245,166,35,.28);border-radius:20px;padding:22px}
+.tt-side h2{font-family:var(--display);text-transform:uppercase;font-size:42px;margin:0 0 8px;color:#fff}
+.sound-title{display:inline-flex;align-items:center;gap:8px;background:rgba(225,29,72,.16);border:1px solid rgba(225,29,72,.45);color:#ffd5de;border-radius:999px;padding:6px 12px;font-weight:800;margin:8px 0 12px}
+.tt-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tt-controls button{border:1px solid rgba(245,166,35,.4);background:#0f131c;color:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}
+.tt-controls button.sound{background:var(--crimson);border-color:var(--crimson)}
+.tt-controls button.on{background:var(--amber);color:#1a1204;border-color:var(--amber)}
+.clip-label{color:#cbd5e1;margin-top:10px}
+
+/* google */
+.g{background:#fff;color:#202124;border-radius:18px;overflow:hidden;font-family:Arial,sans-serif}
+.g-cover img{width:100%;height:240px;object-fit:cover}
+.g-head{padding:16px 20px}
+.g-head h2{margin:0 0 4px;font-size:28px}
+.g-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.g-actions span{border:1px solid #dadce0;border-radius:999px;padding:8px 12px;font-weight:700;font-size:14px}
+.g-tabs{display:flex;gap:6px;padding:0 16px;border-bottom:1px solid #eee;flex-wrap:wrap}
+.g-tabs button{border:0;background:transparent;padding:12px;font-weight:700;cursor:pointer;color:#5f6368;border-bottom:3px solid transparent}
+.g-tabs button.on{color:#1a73e8;border-bottom-color:#1a73e8}
+.g-body{padding:16px}
+.g-photos{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.g-photos img{width:100%;height:140px;object-fit:cover;border-radius:10px}
+.review{border-top:1px solid #eee;padding:12px 0}
+
+/* youtube */
+.yt{display:grid;grid-template-columns:1fr 320px;gap:16px}
+.yt-player{background:#000;border-radius:18px;overflow:hidden;border:1px solid #333}
+.yt-player video{width:100%;max-height:640px;aspect-ratio:9/16;object-fit:contain;background:#000;display:block;margin:0 auto}
+.yt-meta{padding:12px 14px;background:#171513;color:#fff}
+.shorts{display:grid;gap:10px}
+.short{display:grid;grid-template-columns:92px 1fr;gap:10px;background:#171513;border:1px solid rgba(245,166,35,.25);border-radius:14px;padding:8px;color:#fff;cursor:pointer;text-align:left}
+.short img{width:92px;height:140px;object-fit:cover;border-radius:10px}
+.short b{display:block;font-family:var(--display);font-size:22px;text-transform:uppercase}
+
+/* nextdoor */
+.nd{background:#fff;color:#1a1a1a;border-radius:18px;overflow:hidden}
+.nd-cover img{width:100%;height:220px;object-fit:cover}
+.nd-top{display:flex;gap:12px;align-items:center;padding:14px 18px}
+.nd-top img.av{width:180px;background:#0E0D0C;border-radius:10px;padding:8px}
+.nd-post{border-top:1px solid #eee;padding:16px 18px}
+.nd-post img{width:100%;height:260px;object-fit:cover;border-radius:12px;margin-top:8px}
+.nd-actions{display:flex;gap:12px;margin-top:8px;color:#1b8755;font-weight:800}
+
+@media (max-width:860px){
+  .fb-body,.tt-wrap,.yt{grid-template-columns:1fr}
+  .cover img{height:190px}
+  .g-photos,.photogrid{grid-template-columns:1fr 1fr}
+  .ig-grid img{height:140px}
+  .top{gap:8px}.top img{height:22px;max-width:58vw}.back{padding:7px 10px;font-size:13px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<div class="demo-bar">Social mockup preview prepared by Justin Posey · <b>Whiskey Bent Bar &amp; Grill</b> · click the platform tabs</div>
+<header class="site">
+  <div class="top">
+    <a href="index.html"><img src="logo.png" alt="Whiskey Bent Bar &amp; Grill"></a>
+    <a class="back" href="index.html">Back to website</a>
+  </div>
+</header>
+<div class="neon" aria-hidden="true"></div>
+
+<div class="pitch">
+  <h1>Turn the bar into the feed</h1>
+  <p>Click a platform. Every mockup uses Whiskey Bent’s real photos, logo, and nights.</p>
+</div>
+
+<div class="plats" role="tablist" aria-label="Platforms">
+  <button type="button" role="tab" data-view="facebook" aria-selected="true">Facebook<small>Current home online</small></button>
+  <button type="button" role="tab" data-view="instagram" aria-selected="false">Instagram<small>Suggested</small></button>
+  <button type="button" role="tab" data-view="tiktok" aria-selected="false">TikTok<small>Video + sound</small></button>
+  <button type="button" role="tab" data-view="google" aria-selected="false">Google<small>Business profile</small></button>
+  <button type="button" role="tab" data-view="youtube" aria-selected="false">YouTube Shorts<small>Suggested</small></button>
+  <button type="button" role="tab" data-view="nextdoor" aria-selected="false">Nextdoor<small>Suggested</small></button>
+</div>
+
+<main>
+  <section class="view on" id="facebook">
+    <div class="fb">
+      <div class="fb-top"><div class="fb-logo">f</div><div class="fb-search">Search Facebook</div></div>
+      <div class="cover"><img class="photo" src="hero-live-band.jpg" alt="Live-music night at the bar"></div>
+      <div class="fb-id">
+        <img class="fb-av" src="logo.png" alt="Whiskey Bent Bar &amp; Grill wordmark">
+        <div>
+          <h2>Whiskey Bent Bar &amp; Grill</h2>
+          <p>Bar &amp; grill · 5250 E US Hwy 36, Suite 120, Avon, IN · (317) 386-8907</p>
+        </div>
+        <div class="fb-actions">
+          <button class="pri" id="fb-follow" type="button">Follow</button>
+          <button class="sec" type="button">Message</button>
+        </div>
+      </div>
+      <div class="tabs">
+        <button type="button" class="on" data-fb="posts">Posts</button>
+        <button type="button" data-fb="about">About</button>
+        <button type="button" data-fb="events">Events</button>
+        <button type="button" data-fb="photos">Photos</button>
+      </div>
+      <div class="fb-body">
+        <aside class="box">
+          <h3>Intro</h3>
+          <p>Grill food, a full whiskey bar, Saturday live music, and blind draw nights on US 36.</p>
+          <p>📍 5250 E US Hwy 36, Suite 120, Avon</p>
+          <p>🕒 Sun–Thu 11 AM–12 AM<br>Fri–Sat 11 AM–2 AM</p>
+          <p>📞 (317) 386-8907</p>
+        </aside>
+        <div>
+          <div class="pane on" id="fb-posts">
+            <article class="post">
+              <div class="ph"><img src="logo.png" alt=""><div><b>Whiskey Bent Bar &amp; Grill</b><div>Suggested post · Live music</div></div></div>
+              <p>Stage lights on. Live bands, a packed bar, and a full whiskey bar on US 36. <a href="events.html#calendar">View the Event Calendar</a> for who’s playing.</p>
+              <img class="photo" src="band-red.jpg" alt="Musician on stage">
+              <span class="cap">Live band at Whiskey Bent</span>
+              <div class="react"><button type="button">Like</button><button type="button">Comment</button><button type="button">Share</button></div>
+            </article>
+            <article class="post">
+              <div class="ph"><img src="logo.png" alt=""><div><b>Whiskey Bent Bar &amp; Grill</b><div>Suggested post · From the kitchen</div></div></div>
+              <p>Burger and crispy tots, straight from the grill.</p>
+              <img class="photo" src="burger-tots.jpg" alt="Burger and tots">
+              <span class="cap">Burger and tots</span>
+              <div class="react"><button type="button">Like</button><button type="button">Comment</button><button type="button">Share</button></div>
+            </article>
+          </div>
+          <div class="pane box" id="fb-about">
+            <h3>About</h3>
+            <p>Whiskey Bent Bar &amp; Grill, 5250 E US Hwy 36, Suite 120, Avon, IN 46123.</p>
+            <p>Visit Hendricks County describes American comfort food, burgers, and bar favorites, plus a full bar.</p>
+            <p>Restaurantji rating: 4.3 from 182 ratings.</p>
+          </div>
+          <div class="pane" id="fb-events">
+            <article class="post">
+              <div class="ph"><img src="logo.png" alt=""><div><b>Whiskey Bent Bar &amp; Grill</b><div>Event mockup</div></div></div>
+              <p>Saturday live music. Guests mention bands including Southern Bridges and the JDP Band.</p>
+              <img class="photo" src="bar-guests.jpg" alt="Guests at the bar under Whiskey Bent pennants">
+              <span class="cap">Thursday Night Blind Draw</span>
+            </article>
+            <article class="post">
+              <p style="padding-top:12px">Blind Draw Tuesday, Wednesday darts blind draw, and Thursday Night Blind Draw. <a href="events.html#calendar">View the Event Calendar</a>.</p>
+              <img class="photo" src="hero-live-band.jpg" alt="Live band night at Whiskey Bent">
+              <span class="cap">Live band night at Whiskey Bent</span>
+            </article>
+          </div>
+          <div class="pane box" id="fb-photos">
+            <h3>Photos</h3>
+            <div class="photogrid">
+              <img class="photo" src="hero-live-band.jpg" alt="Crowd at the bar">
+              <img class="photo" src="bar-lively.jpg" alt="The bar">
+              <img class="photo" src="loaded-tots.jpg" alt="Pizza">
+              <img class="photo" src="band-red.jpg" alt="Band on stage">
+              <img class="photo" src="whiskey-pour.jpg" alt="Beer">
+              <img class="photo" src="fried-bites.jpg" alt="Loaded fries">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="instagram">
+    <div class="ig">
+      <div class="ig-top">
+        <img class="ig-av" src="logo.png" alt="Whiskey Bent Bar &amp; Grill">
+        <div>
+          <h2>whiskeybentbar</h2>
+          <div class="ig-stats"><span><b>Live music</b></span><span><b>Blind draw</b></span><span><b>Avon</b></span></div>
+          <p style="margin:0">Whiskey Bent Bar &amp; Grill<br>Grill · Whiskey bar · Live music<br>5250 E US Hwy 36, Avon</p>
+          <div class="ig-actions">
+            <button type="button" id="ig-follow" style="background:#0095f6;color:#fff">Follow</button>
+            <button type="button" style="background:#262626;color:#fff">Message</button>
+          </div>
+        </div>
+      </div>
+      <div class="stories">
+        <button class="story" type="button" data-story="stage"><span class="ring"><img class="photo" src="band-red.jpg" alt=""></span><span>Stage</span></button>
+        <button class="story" type="button" data-story="games"><span class="ring"><img class="photo" src="hero-live-band.jpg" alt=""></span><span>Blind Draw</span></button>
+        <button class="story" type="button" data-story="menu"><span class="ring"><img class="photo" src="burger-tots.jpg" alt=""></span><span>Menu</span></button>
+        <button class="story" type="button" data-story="bar"><span class="ring"><img class="photo" src="bar-lively.jpg" alt=""></span><span>Bar</span></button>
+      </div>
+      <div class="ig-grid">
+        <figure><img class="photo" src="hero-live-band.jpg" alt="Crowd"><figcaption>Live night</figcaption></figure>
+        <figure><img class="photo" src="band-red.jpg" alt="Band on stage"><figcaption>Band on stage</figcaption></figure>
+        <figure><img class="photo" src="hero-live-band.jpg" alt="Live band night at Whiskey Bent"><figcaption>Blind Draw Tuesday</figcaption></figure>
+        <figure><img class="photo" src="burger-tots.jpg" alt="Burger"><figcaption>Burger &amp; tots</figcaption></figure>
+        <figure><img class="photo" src="loaded-tots.jpg" alt="Pizza"><figcaption>Fried favorites</figcaption></figure>
+        <figure><img class="photo" src="bar-lively.jpg" alt="Bar"><figcaption>The bar</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="tiktok">
+    <div class="tt-wrap">
+      <div class="phone">
+        <video id="tt-video" playsinline loop muted poster="tiktok-bar-poster.jpg" src="tiktok-bar.mp4"></video>
+      </div>
+      <div class="tt-side">
+        <div style="color:#E0A045;font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:12px">TikTok preview</div>
+        <h2>@whiskeybentbar</h2>
+        <p>Whiskey Bent Bar &amp; Grill · Avon</p>
+        <div class="sound-title" id="sound-title">♪ Jethro on the Run · upbeat country-rock fiddle</div>
+        <p id="tt-caption">Live band night at Whiskey Bent. Flags up, stage lit, Avon. #AvonIN #LiveMusic</p>
+        <div class="tt-controls">
+          <button type="button" id="tt-prev">Previous clip</button>
+          <button type="button" id="tt-next">Next clip</button>
+          <button type="button" class="sound" id="sound-btn">Sound OFF</button>
+        </div>
+        <div class="tt-controls">
+          <button type="button" class="on" data-clip="0">Live night</button>
+          <button type="button" data-clip="1">Grill &amp; pours</button>
+        </div>
+        <p class="clip-label" id="clip-label">Now playing: live night · distinct country-rock track</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="google">
+    <div class="g">
+      <div class="g-cover"><img class="photo" src="hero-live-band.jpg" alt="Live-music night at the bar"></div>
+      <div class="g-head">
+        <h2>Whiskey Bent Bar &amp; Grill</h2>
+        <div>4.3 ★★★★☆ · Bar &amp; grill</div>
+        <div>5250 E US Hwy 36, Suite 120, Avon, IN 46123 · (317) 386-8907</div>
+        <div>Open · Sun–Thu 11 AM–12 AM · Fri–Sat 11 AM–2 AM</div>
+        <div class="g-actions"><span>Call</span><span>Directions</span><span>Menu</span><span>Facebook</span></div>
+      </div>
+      <div class="g-tabs">
+        <button type="button" class="on" data-g="overview">Overview</button>
+        <button type="button" data-g="reviews">Reviews</button>
+        <button type="button" data-g="updates">Updates</button>
+      </div>
+      <div class="g-body">
+        <div class="pane on" id="g-overview">
+          <div class="g-photos">
+            <img class="photo" src="band-red.jpg" alt="Stage">
+            <img class="photo" src="bar-lively.jpg" alt="Bar">
+            <img class="photo" src="burger-tots.jpg" alt="Burger">
+            <img class="photo" src="loaded-tots.jpg" alt="Pizza">
+          </div>
+          <p>Grill food, a full whiskey bar, and live music in Avon.</p>
+        </div>
+        <div class="pane" id="g-reviews">
+          <div class="review"><b>Roxanne B. · public review</b><p>“Delicious chicken nachos!!! Best on the planet!!!! Staff is friendly, attentive and top notch!!! … live music on Saturday nights.”</p></div>
+          <div class="review"><b>Wanda M.</b><p>“Good food, good service, live music, pool, darts, and card tournaments, plus lots of flat screen TVs for sporting events.”</p></div>
+          <div class="review"><b>Samantha G.</b><p>“Patrons are welcoming, almost like Cheers - everyone knows your name!”</p></div>
+        </div>
+        <div class="pane" id="g-updates">
+          <p><b>Suggested update</b></p>
+          <p>Saturday live music and weekly blind draw. Call (317) 386-8907 or <a href="events.html#calendar">view the event calendar</a>.</p>
+          <img class="photo" src="band-red.jpg" alt="Band on stage under red lights" style="width:100%;max-height:360px;object-fit:cover;border-radius:12px">
+          <span class="cap">Band on stage at Whiskey Bent</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="youtube">
+    <div class="yt">
+      <div class="yt-player">
+        <video id="yt-video" playsinline loop muted poster="tiktok-bar-poster.jpg" src="tiktok-bar.mp4"></video>
+        <div class="yt-meta">
+          <b id="yt-label">Short: live night</b>
+          <div class="tt-controls">
+            <button type="button" id="yt-play">Play</button>
+            <button type="button" class="sound" id="yt-sound">Sound OFF</button>
+          </div>
+        </div>
+      </div>
+      <div class="shorts">
+        <button class="short" type="button" data-yt="tiktok-bar.mp4" data-poster="tiktok-bar-poster.jpg" data-label="Short: live night">
+          <img class="photo" src="tiktok-bar-poster.jpg" alt="">
+          <span><b>Live night</b>Jethro on the Run · country-rock</span>
+        </button>
+        <button class="short" type="button" data-yt="tiktok-grill.mp4" data-poster="tiktok-grill-poster.jpg" data-label="Short: grill and pours">
+          <img class="photo" src="tiktok-grill-poster.jpg" alt="">
+          <span><b>Grill and pours</b>Funkeriffic · funk groove</span>
+        </button>
+        <button class="short" type="button" data-yt="tiktok-bar.mp4" data-poster="band-red.jpg" data-label="Short: band on stage">
+          <img class="photo" src="band-red.jpg" alt="">
+          <span><b>Band on stage</b>Live-night cut</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section class="view" id="nextdoor">
+    <div class="nd">
+      <div class="nd-cover"><img class="photo" src="hero-live-band.jpg" alt="Live-music night at the bar"></div>
+      <div class="nd-top">
+        <img class="av" src="logo.png" alt="Whiskey Bent Bar &amp; Grill">
+        <div><b>Whiskey Bent Bar &amp; Grill</b><div>Avon · Local business</div></div>
+      </div>
+      <article class="nd-post">
+        <b>Whiskey Bent Bar &amp; Grill</b>
+        <div>Avon · Suggested post</div>
+        <p>Neighbors, the grill is hot and Saturday live music is on at Whiskey Bent. Come grab a burger and stay for the band.</p>
+        <img class="photo" src="hero-live-band.jpg" alt="A night at the bar">
+        <div class="nd-actions"><span>Thank</span><span>Reply</span></div>
+      </article>
+      <article class="nd-post">
+        <b>Whiskey Bent Bar &amp; Grill</b>
+        <div>Avon · Suggested post</div>
+        <p>Blind Draw Tuesday is on the <a href="events.html#calendar">event calendar</a>. Sign up 7:30, start 8:00.</p>
+        <img class="photo" src="hero-live-band.jpg" alt="Live band night at Whiskey Bent">
+        <div class="nd-actions"><span>Thank</span><span>Reply</span></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<div class="story-view" id="story-view" role="dialog" aria-modal="true">
+  <div class="story-card">
+    <div class="story-top">
+      <span id="story-cap">Story highlight: Stage</span>
+      <button type="button" class="story-x" id="story-close-top" aria-label="Close story">✕ Close</button>
+    </div>
+    <img class="photo" id="story-img" src="band-red.jpg" alt="">
+    <div class="sc">
+      <b id="story-title">Stage nights</b>
+      <p id="story-text">Live bands on the Whiskey Bent stage.</p>
+    </div>
+    <button type="button" id="story-close">Back to Instagram</button>
+  </div>
+</div>
+
+<script>
+  const views = ['facebook','instagram','tiktok','google','youtube','nextdoor'];
+  function pauseAll(){
+    document.querySelectorAll('video').forEach(v=>{ v.pause(); });
+  }
+  document.querySelectorAll('.plats button').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.plats button').forEach(b=>b.setAttribute('aria-selected','false'));
+      btn.setAttribute('aria-selected','true');
+      const id=btn.dataset.view;
+      views.forEach(v=>document.getElementById(v).classList.toggle('on', v===id));
+      pauseAll();
+      if(id==='tiktok'){ document.getElementById('tt-video').play().catch(()=>{}); }
+    });
+  });
+
+  document.querySelectorAll('[data-fb]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('[data-fb]').forEach(b=>b.classList.remove('on'));
+      btn.classList.add('on');
+      ['posts','about','events','photos'].forEach(k=>{
+        document.getElementById('fb-'+k).classList.toggle('on', k===btn.dataset.fb);
+      });
+    });
+  });
+  const fbFollow=document.getElementById('fb-follow');
+  fbFollow.addEventListener('click', ()=>{ fbFollow.textContent = fbFollow.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  const stories={
+    stage:{img:'band-red.jpg', title:'Stage nights', text:'Live bands on the Whiskey Bent stage.', cap:'Story highlight: Stage'},
+    games:{img:'hero-live-band.jpg', title:'Blind Draw', text:'Tuesday, Wednesday, and Thursday blind draw nights.', cap:'Story highlight: Blind Draw'},
+    menu:{img:'burger-tots.jpg', title:'From the kitchen', text:'Burger and crispy tots from the grill.', cap:'Story highlight: Menu'},
+    bar:{img:'bar-lively.jpg', title:'At the bar', text:'Whiskey, beer, and a full bar.', cap:'Story highlight: Bar'}
+  };
+  const sv=document.getElementById('story-view');
+  document.querySelectorAll('.story').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const s=stories[btn.dataset.story];
+      document.getElementById('story-img').src=s.img;
+      document.getElementById('story-title').textContent=s.title;
+      document.getElementById('story-text').textContent=s.text;
+      document.getElementById('story-cap').textContent=s.cap;
+      sv.classList.add('on');
+    });
+  });
+  function closeStory(){ sv.classList.remove('on'); }
+  document.getElementById('story-close').addEventListener('click', closeStory);
+  document.getElementById('story-close-top').addEventListener('click', closeStory);
+  sv.addEventListener('click', (e)=>{ if(e.target===sv) closeStory(); });
+  document.addEventListener('keydown', (e)=>{ if(e.key==='Escape' && sv.classList.contains('on')) closeStory(); });
+  const igf=document.getElementById('ig-follow');
+  igf.addEventListener('click', ()=>{ igf.textContent = igf.textContent==='Follow' ? 'Following' : 'Follow'; });
+
+  const video=document.getElementById('tt-video');
+  const sound=document.getElementById('sound-btn');
+  const clips=[
+    {src:'tiktok-bar.mp4', poster:'tiktok-bar-poster.jpg', cap:'Live band night at Whiskey Bent. Flags up, stage lit, Avon. #AvonIN #LiveMusic', label:'Now playing: live night · distinct country-rock track', sound:'♪ Jethro on the Run · upbeat country-rock fiddle'},
+    {src:'tiktok-grill.mp4', poster:'tiktok-grill-poster.jpg', cap:'Burgers, tots, wings, and a whiskey pour. #AvonIN #BarAndGrill', label:'Now playing: grill night · distinct funky smokehouse groove', sound:'♪ Funkeriffic · upbeat funk groove'}
+  ];
+  let clipIndex=0;
+  function showClip(i){
+    clipIndex=(i+clips.length)%clips.length;
+    const c=clips[clipIndex];
+    const wasMuted=video.muted;
+    video.pause();
+    video.src=c.src;
+    video.poster=c.poster;
+    video.muted=wasMuted;
+    video.load();
+    document.getElementById('tt-caption').textContent=c.cap;
+    document.getElementById('clip-label').textContent=c.label;
+    document.getElementById('sound-title').textContent=c.sound;
+    document.querySelectorAll('[data-clip]').forEach(b=>b.classList.toggle('on', Number(b.dataset.clip)===clipIndex));
+    video.play().catch(()=>{});
+  }
+  document.getElementById('tt-next').addEventListener('click', ()=>showClip(clipIndex+1));
+  document.getElementById('tt-prev').addEventListener('click', ()=>showClip(clipIndex-1));
+  document.querySelectorAll('[data-clip]').forEach(btn=>{
+    btn.addEventListener('click', ()=>showClip(Number(btn.dataset.clip)));
+  });
+  sound.addEventListener('click', ()=>{
+    video.muted=!video.muted;
+    sound.textContent=video.muted ? 'Sound OFF' : 'Sound ON';
+    if(!video.muted) video.play().catch(()=>{});
+  });
+
+  document.querySelectorAll('[data-g]').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('[data-g]').forEach(b=>b.classList.remove('on'));
+      btn.classList.add('on');
+      ['overview','reviews','updates'].forEach(k=>{
+        document.getElementById('g-'+k).classList.toggle('on', k===btn.dataset.g);
+      });
+    });
+  });
+
+  const yt=document.getElementById('yt-video');
+  document.querySelectorAll('.short').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      const wasMuted=yt.muted;
+      yt.pause();
+      yt.src=btn.dataset.yt;
+      yt.poster=btn.dataset.poster;
+      yt.muted=wasMuted;
+      yt.load();
+      document.getElementById('yt-label').textContent=btn.dataset.label;
+      yt.play().catch(()=>{});
+    });
+  });
+  document.getElementById('yt-play').addEventListener('click', ()=>{
+    if(yt.paused) yt.play().catch(()=>{}); else yt.pause();
+  });
+  document.getElementById('yt-sound').addEventListener('click', function(){
+    yt.muted=!yt.muted;
+    this.textContent=yt.muted ? 'Sound OFF' : 'Sound ON';
+    if(!yt.muted) yt.play().catch(()=>{});
+  });
+</script>
+</body>
+</html>

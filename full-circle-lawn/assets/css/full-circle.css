@@ -1,0 +1,14 @@
+.brand img, .foot-brand img {
+  width: auto;
+  height: 64px;
+  max-width: 230px;
+  border-radius: 8px;
+  object-fit: contain;
+  background: #fff;
+}
+.brand > span { display: none; }
+.foot-brand img { height: 72px; max-width: 250px; padding: 6px 8px; }
+.foot-brand span { font-size: 0.95rem; }
+@media (max-width: 720px) {
+  .brand img { height: 48px; max-width: 170px; }
+}

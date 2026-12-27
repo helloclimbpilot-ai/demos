@@ -1,0 +1,15 @@
+/* Generated from config.json theme — do not edit by hand */
+:root{
+  --brand: #168a4c;
+  --brand-dark: #0f6b3a;
+  --brand-deep: #0c2954;
+  --accent: #8fd14f;
+  --accent-ink: #0c2954;
+  --ink: #122033;
+  --muted: #4d5d70;
+  --surface: #f3f8f1;
+  --line: #d7e6d4;
+  --hero-overlay: rgba(12,41,84,.72);
+  --font-head: "Poppins", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}

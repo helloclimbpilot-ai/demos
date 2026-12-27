@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live Music & Events | The Side Door Pub & Stage</title>
-<meta name="description" content="Live music, karaoke, and event nights at The Side Door Pub and Stage in Plainfield, Indiana.">
+<title>Live Music &amp; Events | The Side Door Pub &amp; Stage</title>
+<meta name="description" content="Live music, karaoke, and weekly nights at The Side Door Pub &amp; Stage in Plainfield, Indiana.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -16,8 +16,8 @@
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">
-      <img src="logo.png" alt="The Side Door Pub &amp; Stage">
-      <small>Plainfield, IN</small>
+      <img class="logo" src="logo-light.png" alt="The Side Door Pub &amp; Stage">
+      <small>Plainfield, Indiana</small>
     </a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="links" id="links" aria-label="Main">
@@ -30,146 +30,185 @@
   </div>
 </header>
 <div class="neon-line" aria-hidden="true"></div>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Showbill <b>◆</b></span><span>Live music <b>◆</b></span><span>Karaoke <b>◆</b></span><span>Open mic <b>◆</b></span><span>Thirsty Thursday <b>◆</b></span><span>Book the stage <b>◆</b></span>
+    <span>Showbill <b>◆</b></span><span>Live music <b>◆</b></span><span>Karaoke <b>◆</b></span><span>Open mic <b>◆</b></span><span>Thirsty Thursday <b>◆</b></span><span>Book the stage <b>◆</b></span>
+  </div>
+</div>
 
 <main>
   <section class="page-hero">
     <div class="wrap">
-      <div class="eyebrow"><i></i> Live Music &amp; Events</div>
-      <h1>The stage is the reason to come in</h1>
-      <p>Live bands, karaoke, open mic nights, and dancing — plus the seasonal parties the pub has posted, from Halloween to New Year’s Eve.</p>
+      <div class="eyebrow"><i></i> Showbill · Plainfield</div>
+      <h1>The Stage Wall</h1>
+      <p>Live bands, karaoke, open mic, and the weekly nights the pub is known for. These are recurring and previously posted nights, not a dated calendar. Current bills live on the pub’s Facebook page.</p>
     </div>
   </section>
 
-  <section>
+  <section class="block" style="padding-top:18px">
     <div class="wrap">
-      <div class="spot">
-        <div class="img">
-          <img src="stage-lit.jpg" alt="Stage with disco ball, string lights, and stools at The Side Door Pub">
-          <div class="cap">Stage and disco ball · photo from the pub’s public listings</div>
-        </div>
-        <div class="txt">
-          <span class="tag">Weekend stage spotlight</span>
-          <h2>Live music on the Side Door stage</h2>
-          <p>The pub bills live music nights on its chalkboards and flyers. Past bills include Shawn Pike, Kris Huntley on a Saturday at 9, and the Joe Johnson Band with Marvin Parish, Tommy Johnson, Brad Ray, Kyle Minor, Chrissy Sturm, Madi Brewer, and Ryan Wolfe.</p>
-          <ul>
-            <li>Live bands on the stage</li>
-            <li>Karaoke, with the neon sign in the room</li>
-            <li>Open mic nights, noted in public listings</li>
-            <li>Dancing, including DJ dance parties</li>
-          </ul>
-          <div class="cta-row">
-            <a class="btn btn-neon" href="#inquiry">Ask about booking the stage</a>
-            <a class="btn btn-ghost" href="https://www.facebook.com/TheSideDoorPub" target="_blank" rel="noopener">Check Facebook for the latest bill</a>
+      <div class="filters" role="tablist" aria-label="Event categories">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="live" aria-pressed="false">Live Music</button>
+        <button type="button" data-filter="karaoke" aria-pressed="false">Karaoke</button>
+        <button type="button" data-filter="specials" aria-pressed="false">Weekly Specials</button>
+      </div>
+
+      <div class="showbill" id="showbill">
+        <article class="poster" data-cat="live">
+          <div class="poster-media"><img class="photo" src="pub-crowd.jpg" alt="Crowd at the bar on a live music night"></div>
+          <div class="body">
+            <span class="datebadge">Bands</span>
+            <h3>Live band nights</h3>
+            <p>Local and regional acts on the stage. Guests mention catching live bands, including Penthouse Suite.</p>
+            <div class="showtime">Stage night · check the board</div>
           </div>
-        </div>
+        </article>
+        <article class="poster" data-cat="live">
+          <div class="poster-media"><img class="photo" src="chalkboard-shawn-pike.jpg" alt="Chalkboard billing Shawn Pike at 8 PM"></div>
+          <div class="body">
+            <span class="datebadge">8 PM</span>
+            <h3>Shawn Pike</h3>
+            <p>A chalkboard bill posted by the pub: Shawn Pike, 8 PM.</p>
+            <div class="showtime">Posted chalkboard bill</div>
+          </div>
+        </article>
+        <article class="poster gold" data-cat="live">
+          <div class="poster-media"><img class="photo" src="saturday-board.jpg" alt="Saturday board listing live music at 9 with Kris Huntley"></div>
+          <div class="body">
+            <span class="datebadge">Sat · 9</span>
+            <h3>Kris Huntley</h3>
+            <p>Saturday board: live music at 9 with Kris Huntley.</p>
+            <div class="showtime">Saturday · 9 PM</div>
+          </div>
+        </article>
+        <article class="poster" data-cat="live">
+          <div class="poster-media"><img class="photo" src="live-music-flyer.jpg" alt="Live music flyer for the Joe Johnson Band"></div>
+          <div class="body">
+            <span class="datebadge">Live</span>
+            <h3>Joe Johnson Band</h3>
+            <p>Flyer for a live music night with the Joe Johnson Band and friends.</p>
+            <div class="showtime">Live music night</div>
+          </div>
+        </article>
+        <article class="poster gold" data-cat="live">
+          <div class="poster-media"><img class="photo" src="musician.jpg" alt="Musician performing at The Side Door"></div>
+          <div class="body">
+            <span class="datebadge">Open</span>
+            <h3>Open mic nights</h3>
+            <p>Public listings describe live music, karaoke, and open mic nights at The Side Door.</p>
+            <div class="showtime">Ask the bar for the next mic night</div>
+          </div>
+        </article>
+        <article class="poster" data-cat="karaoke">
+          <div class="poster-media"><img class="photo" src="karaoke-neon.jpg" alt="Karaoke neon sign"></div>
+          <div class="body">
+            <span class="datebadge">Mic</span>
+            <h3>Karaoke nights</h3>
+            <p>Karaoke is part of the pub’s own description, and regulars call the karaoke nights fun.</p>
+            <div class="showtime">Karaoke · under the neon</div>
+          </div>
+        </article>
+        <article class="poster gold" data-cat="specials">
+          <div class="poster-media"><img class="photo" src="thirsty-thursday.jpg" alt="Thirsty Thursday chalkboard special"></div>
+          <div class="body">
+            <span class="datebadge">Thu</span>
+            <h3>Thirsty Thursday</h3>
+            <p>A chalkboard special listed tacos and domestic beer. Specials change, so confirm at the bar.</p>
+            <div class="showtime">Weekly special</div>
+          </div>
+        </article>
+        <article class="poster" data-cat="specials">
+          <div class="poster-media"><img class="photo" src="halloween-flyer.jpg" alt="Halloween dance party flyer"></div>
+          <div class="body">
+            <span class="datebadge">Party</span>
+            <h3>Holiday &amp; dance parties</h3>
+            <p>The pub has posted a Halloween dance party with a live DJ and costume contest, plus a New Year’s Eve party.</p>
+            <div class="showtime">Seasonal nights</div>
+          </div>
+        </article>
+        <article class="poster gold" data-cat="specials">
+          <div class="poster-media"><img class="photo" src="nye-flyer.jpg" alt="New Year's Eve party flyer"></div>
+          <div class="body">
+            <span class="datebadge">NYE</span>
+            <h3>New Year’s Eve</h3>
+            <p>A New Year’s Eve party flyer from the pub. Call ahead for this year’s plan.</p>
+            <div class="showtime">Seasonal party</div>
+          </div>
+        </article>
       </div>
-    </div>
-  </section>
 
-  <section style="padding-top:8px">
-    <div class="wrap">
-      <div class="sec-head">
-        <div>
-          <div class="kicker">Nights the pub is known for</div>
-          <h2>Stage nights &amp; pub traditions</h2>
-        </div>
-        <p class="sub">These are recurring or previously posted nights, not a dated calendar. Current dates live on the pub’s Facebook page.</p>
-      </div>
-      <div class="event-list">
-        <article class="event">
-          <div class="when"><b>Bands</b>Live music</div>
-          <div><h3>Live band nights</h3><p>Local and regional acts on the stage. Guests mention catching live bands, including Penthouse Suite, and stopping in before shows at Hendricks Live.</p></div>
-        </article>
-        <article class="event">
-          <div class="when"><b>Mic</b>Karaoke</div>
-          <div><h3>Karaoke nights</h3><p>Karaoke is part of the pub’s own description on Visit Hendricks County, and regulars call the karaoke nights fun.</p></div>
-        </article>
-        <article class="event">
-          <div class="when"><b>Open</b>Open mic</div>
-          <div><h3>Open mic nights</h3><p>Public listings describe live music, karaoke, and open mic nights at The Side Door Pub and Stage.</p></div>
-        </article>
-        <article class="event">
-          <div class="when"><b>Thu</b>Specials</div>
-          <div><h3>Thirsty Thursday</h3><p>A chalkboard special listed $1.50 tacos and $1.50 domestic beer. Specials change, so confirm at the bar.</p></div>
-        </article>
-        <article class="event">
-          <div class="when"><b>Party</b>Seasonal</div>
-          <div><h3>Holiday &amp; community parties</h3><p>The pub has posted a Halloween dance party with a live DJ and costume contest, a New Year’s Eve party, a chili cook-off, Friendsgiving, and customer appreciation days.</p></div>
-        </article>
-        <article class="event">
-          <div class="when"><b>Ask</b>Gatherings</div>
-          <div><h3>Band booking &amp; group nights</h3><p>Use the inquiry below to ask about playing the stage or bringing a group in. This demo form does not send a message by itself.</p></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section style="padding-top:0">
-    <div class="wrap">
-      <div class="gallery">
-        <figure><img src="chalkboard-shawn-pike.jpg" alt="Chalkboard advertising Shawn Pike at 8 PM"><figcaption>Chalkboard bill: Shawn Pike, 8 PM</figcaption></figure>
-        <figure><img src="live-music-flyer.jpg" alt="Live music flyer for the Joe Johnson Band"><figcaption>Flyer: Joe Johnson Band live music night</figcaption></figure>
-        <figure><img src="saturday-board.jpg" alt="Saturday chalkboard listing live music with Kris Huntley"><figcaption>Saturday board: live music at 9 with Kris Huntley</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section id="inquiry" style="padding-top:0">
-    <div class="wrap split">
-      <div>
-        <div class="kicker">Band booking / event inquiry</div>
-        <h2>Want the stage, or a night for your group?</h2>
-        <p>Reach the pub at <a href="mailto:andrewruckus@gmail.com">andrewruckus@gmail.com</a> or call <a href="tel:+13177425336">(317) 742-5336</a>. This preview form stays on the page so you can see how an inquiry could work.</p>
-        <figure class="hero-photo" style="margin-top:18px">
-          <img src="pub-crowd.jpg" alt="Guests gathered at the bar while a musician plays the stage">
-          <figcaption>A live-music night at the bar</figcaption>
+      <div class="flyer-row">
+        <figure>
+          <img class="photo" src="stage-performer.jpg" alt="Performer on stage under lights">
+          <figcaption>Lights up on the Side Door stage</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="live-set.jpg" alt="Live set at the pub">
+          <figcaption>Live set</figcaption>
+        </figure>
+        <figure>
+          <img class="photo" src="pub-crowd.jpg" alt="Packed bar during a live night">
+          <figcaption>The room on a live-music night</figcaption>
         </figure>
       </div>
-      <form class="form-card" id="inq">
-        <div class="form-grid">
-          <div><label for="name">Name</label><input id="name" name="name" required></div>
-          <div><label for="phone">Phone</label><input id="phone" name="phone" type="tel"></div>
-          <div class="full"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
-          <div class="full"><label for="kind">I’m asking about</label>
-            <select id="kind" name="kind">
-              <option>Playing the stage</option>
-              <option>Karaoke or open mic</option>
-              <option>A group night or celebration</option>
-              <option>Something else</option>
-            </select>
-          </div>
-          <div class="full"><label for="msg">Details</label><textarea id="msg" name="msg" placeholder="Date, band name, group size, or what you have in mind"></textarea></div>
-          <div class="full"><button class="btn btn-neon" type="submit">Send inquiry</button></div>
-        </div>
-        <div class="form-ok" id="ok">Thanks — this is a demo form, so nothing was sent. Call (317) 742-5336 or email andrewruckus@gmail.com to reach the pub.</div>
-      </form>
     </div>
   </section>
+
+  <div class="wrap">
+    <div class="band-cta">
+      <div>
+        <h2>Book your band. Host a party.</h2>
+        <p>Want the stage, or a night for your group? Call (317) 742-5336 or send an inquiry on the Visit page.</p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-hot" href="visit.html#inquiry">Band &amp; Party Inquiry</a>
+        <a class="btn btn-ghost" href="mailto:andrewruckus@gmail.com">Email the pub</a>
+      </div>
+    </div>
+  </div>
 </main>
-<script>
-document.getElementById('inq').addEventListener('submit', function(e){
-  e.preventDefault();
-  document.getElementById('ok').classList.add('show');
-});
-</script>
+
 <footer class="site">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <img src="logo-light.png" alt="The Side Door Pub &amp; Stage">
+  <div class="wrap foot">
+    <div>
+      <img class="foot-logo" src="logo-light.png" alt="The Side Door Pub &amp; Stage">
       <p>Neighborhood pub and stage at 115 N. Center St., Plainfield. Live music, karaoke, and a full bar.</p>
     </div>
-    <div><h4>Explore</h4><a href="index.html">Home</a><a href="events.html">Live Music &amp; Events</a><a href="menu.html">Drinks &amp; Menu</a><a href="visit.html">Visit</a></div>
-    <div><h4>Visit</h4><a href="visit.html">115 N. Center St.<br>Plainfield, IN 46168</a><a href="tel:+13177425336">(317) 742-5336</a><a href="mailto:andrewruckus@gmail.com">andrewruckus@gmail.com</a></div>
-    <div><h4>Hours</h4><div>Sun–Thu · 11 AM–1 AM</div><div>Fri–Sat · 11 AM–3 AM</div><a href="social-pitch.html" style="margin-top:10px;color:#f0b429">See the Social Media Mockups →</a></div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Live Music &amp; Events</a></li>
+        <li><a href="menu.html">Drinks &amp; Menu</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <p>115 N. Center St.<br>Plainfield, IN 46168<br>(317) 742-5336</p>
+    </div>
   </div>
-  <div class="wrap foot-bottom"><span>Demo website preview prepared by Justin Posey · Not affiliated as the official live site</span><span>$750 site live · $99/mo hosted &amp; updated · $179/mo with social media management</span></div>
+  <div class="wrap fine">Demo website preview prepared by Justin Posey · Not affiliated as the official live site</div>
 </footer>
-<div class="neon-line" aria-hidden="true"></div>
 <script>
-(function(){
-  var b=document.getElementById('burger'), n=document.getElementById('links');
-  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
-})();
+  const burger=document.getElementById('burger');
+  const links=document.getElementById('links');
+  burger.addEventListener('click',()=>{
+    const open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open?'true':'false');
+  });
+  document.querySelectorAll('.filters button').forEach(btn=>{
+    btn.addEventListener('click',()=>{
+      document.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed','false'));
+      btn.setAttribute('aria-pressed','true');
+      const f=btn.dataset.filter;
+      document.querySelectorAll('.poster').forEach(p=>{
+        p.classList.toggle('hide', f!=='all' && p.dataset.cat!==f);
+      });
+    });
+  });
 </script>
 </body>
 </html>

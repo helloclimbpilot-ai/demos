@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drinks & Pub Menu | The Side Door Pub & Stage</title>
-<meta name="description" content="Pub menu and drinks at The Side Door Pub and Stage in Plainfield, Indiana.">
+<title>Drinks &amp; Menu | The Side Door Pub &amp; Stage</title>
+<meta name="description" content="Pub menu and drinks at The Side Door Pub &amp; Stage in Plainfield, Indiana.">
 <link rel="icon" href="logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Source+Sans+3:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -16,8 +16,8 @@
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">
-      <img src="logo.png" alt="The Side Door Pub &amp; Stage">
-      <small>Plainfield, IN</small>
+      <img class="logo" src="logo-light.png" alt="The Side Door Pub &amp; Stage">
+      <small>Plainfield, Indiana</small>
     </a>
     <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav class="links" id="links" aria-label="Main">
@@ -35,146 +35,167 @@
   <section class="page-hero">
     <div class="wrap">
       <div class="eyebrow"><i></i> Drinks &amp; Pub Menu</div>
-      <h1>Burgers, tenderloins, pizza, and a full bar</h1>
-      <p>Menu items and prices below are transcribed from the menu posted inside the pub. Prices and specials can change.</p>
-    </div>
-  </section>
+      <h1>Pour it cold. Plate it hot.</h1>
+      <p>Items below are transcribed from the menu posted inside the pub. Prices and specials can change.</p>
 
-  <section>
-    <div class="wrap">
-      <div class="spot">
-        <div class="img">
-          <img src="burger-vhc.jpg" alt="Cheeseburger with tomato, pickles, and waffle fries">
-          <div class="cap">Cheeseburger and waffle fries · Visit Hendricks County listing photo</div>
+      <div class="spotlight">
+        <div class="spot-media">
+          <img class="photo" src="burger-vhc.jpg" alt="Double cheeseburger and waffle fries">
         </div>
-        <div class="txt">
-          <span class="tag">From the posted menu</span>
-          <h2>The double cheeseburger is the plate guests keep naming</h2>
-          <p>Sandwiches come with waffle fries, tater tots, or chips. The Hoosier tenderloin is an 8 oz hand-cut pork tenderloin, breaded or grilled. Hand-made pizzas come in 10-inch and 14-inch.</p>
+        <div class="spot-copy">
+          <span class="tag">Featured Pour &amp; Plate</span>
+          <h2>Double cheeseburger &amp; a cold pour</h2>
+          <p>The plate guests keep naming: a fresh-ground Angus double cheeseburger with waffle fries, next to a cold beer from the bar. Sandwiches come with waffle fries, tater tots, or chips.</p>
           <div class="cta-row">
-            <a class="btn btn-neon" href="#menu">Jump to the menu</a>
-            <a class="btn btn-ghost" href="visit.html">Hours &amp; directions</a>
+            <a class="btn btn-gold" href="#burgers">Burgers &amp; Sandwiches</a>
+            <a class="btn btn-ghost" href="#drinks">Cold Drafts</a>
           </div>
+        </div>
+      </div>
+
+      <nav class="menu-nav" aria-label="Menu sections">
+        <a href="#apps">Pub Favorites &amp; Wings</a>
+        <a href="#burgers">Burgers &amp; Sandwiches</a>
+        <a href="#pizza">Pizza</a>
+        <a href="#drinks">Cold Drafts &amp; Bar</a>
+        <a href="#cocktails">Signature Cocktails</a>
+      </nav>
+    </div>
+  </section>
+
+  <section class="menu-sec" id="apps">
+    <div class="wrap">
+      <div class="menu-head"><h2>Pub Favorites &amp; Wings</h2></div>
+      <div class="menu-layout">
+        <figure>
+          <img class="photo" src="loaded-fries.jpg" alt="Loaded pub fries">
+          <figcaption>Loaded pub plates</figcaption>
+        </figure>
+        <div class="items">
+          <div class="item"><div><b>Jumbo Wings</b><small>Tossed in your choice of sauce</small></div><div class="price">$6.95</div></div>
+          <div class="item"><div><b>Fried Ravioli</b><small>Stuffed with four cheeses, side of marinara</small></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Pickle Fries</b></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Tenderloin Strips</b><small>Hand-breaded pork tenderloin with choice of dip</small></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>Garlic Breadsticks</b><small>Nacho cheese or marinara</small></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Bavarian Soft Pretzel</b><small>Nacho cheese</small></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Spicy Cheese Curds</b></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Mozzarella Sticks</b></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Jalapeño Poppers</b><small>Raspberry melba sauce</small></div><div class="price">$5.95</div></div>
+          <div class="item"><div><b>Basket of waffle fries, tater tots, or onion rings</b></div><div class="price">$4.95</div></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="menu" style="padding-top:0">
+  <section class="menu-sec" id="burgers">
     <div class="wrap">
-      <div class="tabs" role="tablist" aria-label="Menu sections">
-        <button type="button" role="tab" aria-selected="true" data-tab="food">Pub food</button>
-        <button type="button" role="tab" aria-selected="false" data-tab="pizza">Pizza &amp; salads</button>
-        <button type="button" role="tab" aria-selected="false" data-tab="drinks">Drinks &amp; specials</button>
-      </div>
-
-      <div class="menu-group on" id="food">
-        <div class="menu-cols">
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#ff3b4a"></span>Appetizers</h3>
-            <div class="mi"><div><b>Fried Ravioli</b><small>Stuffed with four cheeses, side of marinara</small></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Pickle Fries</b></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Jumbo Wings</b><small>Tossed in your choice of sauce</small></div><span class="pr">$6.95</span></div>
-            <div class="mi"><div><b>Tenderloin Strips</b><small>Hand-breaded pork tenderloin with choice of dip</small></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>Garlic Breadsticks</b><small>Served with nacho cheese or marinara</small></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Bavarian Soft Pretzel</b><small>Nacho cheese</small></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Spicy Cheese Curds</b></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Mozzarella Sticks</b></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Jalapeño Poppers</b><small>Raspberry melba sauce</small></div><span class="pr">$5.95</span></div>
-            <div class="mi"><div><b>Basket of waffle fries, tater tots, or onion rings</b></div><span class="pr">$4.95</span></div>
-          </div>
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#6d2bd1"></span>Sandwiches</h3>
-            <p class="menu-note" style="margin-top:0">Served with waffle fries, tater tots, or chips.</p>
-            <div class="mi"><div><b>Double Cheeseburger</b><small>Fresh ground Angus chuck, choice of cheese</small></div><span class="pr">$8.95</span></div>
-            <div class="mi"><div><b>Single Cheeseburger</b></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>Hoosier Tenderloin</b><small>8 oz, hand cut, breaded or grilled</small></div><span class="pr">$9.95</span></div>
-            <div class="mi"><div><b>Stromboli</b><small>Mozzarella, sausage, pepperoni, onion, mushroom</small></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>B.L.T.</b><small>8 slices of bacon</small></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>Chicken Bacon Ranch</b><small>Toasted sub or quesadilla</small></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>Chicken Tenders</b></div><span class="pr">$7.95</span></div>
-            <h3 style="margin-top:22px"><span class="dot" style="--c:#f0b429"></span>Sauces</h3>
-            <p style="margin:0;color:var(--muted)">House-made ranch, blue cheese, honey mustard, BBQ, hot BBQ, Korean BBQ, buffalo hot, medium, and mild, plus nacho cheese.</p>
-          </div>
+      <div class="menu-head"><h2>Burgers &amp; Sandwiches</h2></div>
+      <div class="menu-layout">
+        <figure>
+          <img class="photo" src="sandwiches.jpg" alt="Pub sandwiches and sides">
+          <figcaption>Sandwiches with waffle fries, tots, or chips</figcaption>
+        </figure>
+        <div class="items">
+          <div class="item"><div><b>Double Cheeseburger</b><small>Fresh ground Angus chuck, choice of cheese</small></div><div class="price">$8.95</div></div>
+          <div class="item"><div><b>Single Cheeseburger</b></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>Hoosier Tenderloin</b><small>8 oz, hand cut, breaded or grilled</small></div><div class="price">$9.95</div></div>
+          <div class="item"><div><b>Stromboli</b><small>Mozzarella, sausage, pepperoni, onion, mushroom</small></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>B.L.T.</b><small>8 slices of bacon</small></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>Chicken Bacon Ranch</b><small>Toasted sub or quesadilla</small></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>Chicken Tenders</b></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>Sauces</b><small>House-made ranch, blue cheese, honey mustard, BBQ, hot BBQ, Korean BBQ, buffalo hot, medium, and mild, plus nacho cheese.</small></div><div class="price"></div></div>
         </div>
       </div>
-
-      <div class="menu-group" id="pizza">
-        <div class="menu-cols">
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#ff3b4a"></span>Hand-made pizzas</h3>
-            <div class="mi"><div><b>10" Cheese</b><small>Toppings $0.80</small></div><span class="pr">$7.95</span></div>
-            <div class="mi"><div><b>14" Cheese</b><small>Toppings $1.50</small></div><span class="pr">$10.95</span></div>
-            <p style="margin-top:12px;color:var(--muted)">Toppings: chopped pepperoni, sausage, bacon, ham, mushroom, onion, black olive, banana peppers, pineapple, jalapeño, and extra cheese.</p>
-          </div>
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#6d2bd1"></span>Greens</h3>
-            <div class="mi"><div><b>Chef Salad</b></div><span class="pr">$8.95</span></div>
-            <div class="mi"><div><b>Crispy Chicken Salad</b><small>Breaded or grilled</small></div><span class="pr">$8.95</span></div>
-            <div class="mi"><div><b>Taco Salad</b><small>Fresh-made tortilla shell</small></div><span class="pr">$8.95</span></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="menu-group" id="drinks">
-        <div class="menu-cols">
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#6d2bd1"></span>At the bar</h3>
-            <div class="mi"><div><b>Full bar</b><small>MapQuest lists a full bar. Reviewers mention standard beers, a good liquor selection, double bourbon, and Gray Whale gin.</small></div></div>
-            <div class="mi"><div><b>Beer seen in the pub</b><small>Bud Light, Modelo, and craft bottles including Three Floyds beers, photographed at the bar.</small></div></div>
-            <div class="mi"><div><b>Well-known pours on the menu footer</b><small>The printed menu shows Crown Royal, Russell’s Reserve, Angel’s Envy, Knob Creek, and Maker’s Mark.</small></div></div>
-          </div>
-          <div class="menu-box">
-            <h3><span class="dot" style="--c:#f0b429"></span>Board specials</h3>
-            <div class="mi"><div><b>Thirsty Thursday</b><small>$1.50 tacos and $1.50 domestic beer, from the pub’s chalkboard</small></div></div>
-            <div class="mi"><div><b>Lunch board</b><small>$6.00 double cheeseburger with chips, $5.95 Bavarian pretzel with cheese, and $5.95 jalapeño poppers</small></div></div>
-            <div class="mi"><div><b>Seasonal drinks</b><small>A Saint Pittie’s Day community flyer listed Side Door Pub’s “Lucky One Lemonades” and “Scooby Snacks.”</small></div></div>
-            <p class="menu-note">Drink prices are not printed as a full list on the posted food menu. Ask the bar for today’s pours.</p>
-          </div>
-        </div>
-      </div>
-      <p class="menu-note">Transcribed from photos of the menu and chalkboards at The Side Door Pub &amp; Stage. Confirm current prices with the pub.</p>
     </div>
   </section>
 
-  <section style="padding-top:0">
+  <section class="menu-sec" id="pizza">
     <div class="wrap">
-      <div class="gallery">
-        <figure><img src="pizza.jpg" alt="Pepperoni pizza"><figcaption>Hand-made pizza</figcaption></figure>
-        <figure><img src="loaded-fries.jpg" alt="Loaded fries and a topped appetizer"><figcaption>Loaded pub plates</figcaption></figure>
-        <figure><img src="bar-backbar.jpg" alt="Back bar with liquor bottles"><figcaption>The back bar</figcaption></figure>
+      <div class="menu-head"><h2>Hand-made Pizza &amp; Greens</h2></div>
+      <div class="menu-layout">
+        <figure>
+          <img class="photo" src="pizza.jpg" alt="Hand-made pizza">
+          <figcaption>Hand-made pizza</figcaption>
+        </figure>
+        <div class="items">
+          <div class="item"><div><b>10" Cheese</b><small>Toppings $0.80</small></div><div class="price">$7.95</div></div>
+          <div class="item"><div><b>14" Cheese</b><small>Toppings $1.50</small></div><div class="price">$10.95</div></div>
+          <div class="item"><div><b>Toppings</b><small>Pepperoni, sausage, bacon, ham, mushroom, onion, black olive, banana peppers, pineapple, jalapeño, extra cheese.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Chef Salad</b></div><div class="price">$8.95</div></div>
+          <div class="item"><div><b>Crispy Chicken Salad</b><small>Breaded or grilled</small></div><div class="price">$8.95</div></div>
+          <div class="item"><div><b>Taco Salad</b><small>Fresh-made tortilla shell</small></div><div class="price">$8.95</div></div>
+        </div>
       </div>
+    </div>
+  </section>
+
+  <section class="menu-sec" id="drinks">
+    <div class="wrap">
+      <div class="menu-head"><h2>Cold Drafts &amp; Bar</h2></div>
+      <div class="menu-layout">
+        <figure>
+          <img class="photo" src="beer-pour.jpg" alt="Beer at the bar">
+          <figcaption>Cold beer at the bar</figcaption>
+        </figure>
+        <div class="items">
+          <div class="item"><div><b>Full bar</b><small>Public listings describe a full bar. Reviewers mention standard beers, a good liquor selection, and double bourbon.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Beer seen in the pub</b><small>Bud Light, Modelo, and craft bottles including Three Floyds beers, photographed at the bar.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Pours on the menu footer</b><small>Crown Royal, Russell’s Reserve, Angel’s Envy, Knob Creek, and Maker’s Mark.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Thirsty Thursday</b><small>Chalkboard special with tacos and domestic beer. Specials change.</small></div><div class="price"></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu-sec" id="cocktails">
+    <div class="wrap">
+      <div class="menu-head"><h2>Signature Cocktails &amp; Pours</h2></div>
+      <div class="menu-layout">
+        <figure>
+          <img class="photo" src="cocktail.jpg" alt="Cocktail at The Side Door">
+          <figcaption>A pour from the bar</figcaption>
+        </figure>
+        <div class="items">
+          <div class="item"><div><b>Bourbon on the rocks</b><small>Guests mention double bourbon on the rocks with the live band.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Lucky One Lemonades</b><small>Named on a community flyer for Side Door Pub.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Scooby Snacks</b><small>Named on the same community flyer.</small></div><div class="price"></div></div>
+          <div class="item"><div><b>Ask the bar</b><small>Drink prices are not printed as a full list on the posted food menu. Ask the bar for today’s pours.</small></div><div class="price"></div></div>
+        </div>
+      </div>
+      <p class="note" style="margin-top:16px">Transcribed from photos of the menu and chalkboards at The Side Door Pub &amp; Stage. Confirm current prices with the pub.</p>
     </div>
   </section>
 </main>
-<script>
-document.querySelectorAll('.tabs button').forEach(function(btn){
-  btn.addEventListener('click', function(){
-    document.querySelectorAll('.tabs button').forEach(function(b){ b.setAttribute('aria-selected','false'); });
-    btn.setAttribute('aria-selected','true');
-    document.querySelectorAll('.menu-group').forEach(function(g){ g.classList.remove('on'); });
-    document.getElementById(btn.getAttribute('data-tab')).classList.add('on');
-  });
-});
-</script>
+
 <footer class="site">
-  <div class="wrap foot-grid">
-    <div class="foot-brand">
-      <img src="logo-light.png" alt="The Side Door Pub &amp; Stage">
-      <p>Neighborhood pub and stage at 115 N. Center St., Plainfield. Live music, karaoke, and a full bar.</p>
+  <div class="wrap foot">
+    <div>
+      <img class="foot-logo" src="logo-light.png" alt="The Side Door Pub &amp; Stage">
+      <p>Neighborhood pub and stage at 115 N. Center St., Plainfield.</p>
     </div>
-    <div><h4>Explore</h4><a href="index.html">Home</a><a href="events.html">Live Music &amp; Events</a><a href="menu.html">Drinks &amp; Menu</a><a href="visit.html">Visit</a></div>
-    <div><h4>Visit</h4><a href="visit.html">115 N. Center St.<br>Plainfield, IN 46168</a><a href="tel:+13177425336">(317) 742-5336</a><a href="mailto:andrewruckus@gmail.com">andrewruckus@gmail.com</a></div>
-    <div><h4>Hours</h4><div>Sun–Thu · 11 AM–1 AM</div><div>Fri–Sat · 11 AM–3 AM</div><a href="social-pitch.html" style="margin-top:10px;color:#f0b429">See the Social Media Mockups →</a></div>
+    <div>
+      <h3>Explore</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="events.html">Live Music &amp; Events</a></li>
+        <li><a href="menu.html">Drinks &amp; Menu</a></li>
+        <li><a href="visit.html">Visit</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <p>115 N. Center St.<br>Plainfield, IN 46168<br>(317) 742-5336</p>
+    </div>
   </div>
-  <div class="wrap foot-bottom"><span>Demo website preview prepared by Justin Posey · Not affiliated as the official live site</span><span>$750 site live · $99/mo hosted &amp; updated · $179/mo with social media management</span></div>
+  <div class="wrap fine">Demo website preview prepared by Justin Posey · Not affiliated as the official live site</div>
 </footer>
-<div class="neon-line" aria-hidden="true"></div>
 <script>
-(function(){
-  var b=document.getElementById('burger'), n=document.getElementById('links');
-  if(b&&n){b.addEventListener('click',function(){var o=n.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});}
-})();
+  const burger=document.getElementById('burger');
+  const links=document.getElementById('links');
+  burger.addEventListener('click',()=>{
+    const open=links.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open?'true':'false');
+  });
 </script>
 </body>
 </html>

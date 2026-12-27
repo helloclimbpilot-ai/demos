@@ -50,17 +50,6 @@
   <section class="cal-section" id="calendar">
     <div class="wrap">
       <div class="cal-shell">
-        <div class="cal-top">
-          <div>
-            <div class="section-kicker">Live Stage &amp; Events Calendar</div>
-            <h2 id="cal-month-label">December 2026</h2>
-          </div>
-          <div class="month-switch" role="group" aria-label="Month">
-            <button type="button" data-month="2026-12" aria-pressed="true">December 2026</button>
-            <button type="button" data-month="2027-01" aria-pressed="false">January 2027</button>
-          </div>
-        </div>
-        <p class="cal-note">Sample weekly schedule nights are shown as a preview, ready for the pub’s live monthly lineup. Open dates can be requested for a band or a party.</p>
         <div class="cal-filters" role="group" aria-label="Calendar categories">
           <button type="button" data-cal="all" aria-pressed="true">All</button>
           <button type="button" data-cal="live" aria-pressed="false">Live Bands</button>
@@ -69,13 +58,18 @@
           <button type="button" data-cal="open" aria-pressed="false">Open for Booking</button>
         </div>
         <div class="cal-layout">
-          <div>
+          <div class="cal-card">
+            <div class="cal-nav">
+              <button type="button" id="cal-prev" aria-label="Previous month">‹</button>
+              <h2 id="cal-month-label">December 2026</h2>
+              <button type="button" id="cal-next" aria-label="Next month">›</button>
+            </div>
             <div class="cal-grid" id="cal-grid" aria-label="Monthly events calendar"></div>
-            <div class="legend" aria-hidden="true">
-              <span class="badge-ev live">Live Bands</span>
-              <span class="badge-ev karaoke">Karaoke</span>
-              <span class="badge-ev specials">Thirsty Thursday</span>
-              <span class="badge-ev open">Open for Booking</span>
+            <div class="legend">
+              <span><i class="dot live"></i> Live Band</span>
+              <span><i class="dot karaoke"></i> Karaoke</span>
+              <span><i class="dot specials"></i> Thirsty Thursday</span>
+              <span><i class="dot open"></i> Open for Booking</span>
             </div>
           </div>
           <aside class="night-panel" id="night-panel" aria-live="polite">
@@ -84,6 +78,7 @@
             <div class="when" id="night-type"></div>
             <p id="night-time"></p>
             <p id="night-details"></p>
+            <p class="cal-note">Sample weekly schedule nights are shown as a preview, ready for the pub’s live monthly lineup.</p>
             <a class="btn btn-hot" id="night-book" href="visit.html#book">Book This Date / Inquire</a>
           </aside>
         </div>
@@ -255,16 +250,13 @@
     });
   });
 
-  const months = [
-    { key:'2026-12', label:'December 2026', year:2026, month:11 },
-    { key:'2027-01', label:'January 2027', year:2027, month:0 }
-  ];
-  let monthIndex = 0;
+  let viewYear = 2026;
+  let viewMonth = 11; // December
   let calFilter = 'all';
-  let selected = null;
+  let selected = { year: 2026, month: 11, day: 26 };
 
   function eventFor(year, month, day){
-    const dow = new Date(year, month, day).getDay(); // 0 Sun
+    const dow = new Date(year, month, day).getDay();
     if (dow === 4) return { cat:'specials', label:'Thirsty Thursday', time:'Thursday special', details:'Sample weekly special night. A chalkboard previously listed tacos and domestic beer. Specials change, so confirm with the pub.', book:false };
     if (dow === 5) return { cat:'live', label:'Live Bands', time:'Friday stage night', details:'Sample live-band night on the Side Door stage. Preview only, ready for the live monthly lineup.', book:false };
     if (dow === 6) return { cat:'live', label:'Live Bands', time:'Saturday · often 9 PM', details:'Sample Saturday live-music night. Past Saturday bills have included Kris Huntley at 9.', book:false };
@@ -272,43 +264,46 @@
     return { cat:'open', label:'Open for Booking', time:'Open date', details:'No sample show is placed on this night. Use it to ask about booking the stage or hosting a party.', book:true };
   }
 
+  function monthLabel(year, month){
+    return new Date(year, month, 1).toLocaleDateString('en-US', { month:'long', year:'numeric' });
+  }
+
   function renderCal(){
-    const m = months[monthIndex];
-    document.getElementById('cal-month-label').textContent = m.label;
+    document.getElementById('cal-month-label').textContent = monthLabel(viewYear, viewMonth);
     const grid = document.getElementById('cal-grid');
     grid.innerHTML = '';
-    ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'].forEach(d=>{
+    ['Su','Mo','Tu','We','Th','Fr','Sa'].forEach(d=>{
       const el = document.createElement('div');
       el.className = 'cal-dow';
       el.textContent = d;
       grid.appendChild(el);
     });
-    const first = new Date(m.year, m.month, 1).getDay();
-    const days = new Date(m.year, m.month + 1, 0).getDate();
+    const first = new Date(viewYear, viewMonth, 1).getDay();
+    const days = new Date(viewYear, viewMonth + 1, 0).getDate();
     for (let i=0;i<first;i++){
       const blank = document.createElement('div');
       blank.className = 'cal-day empty';
+      blank.setAttribute('aria-hidden','true');
       grid.appendChild(blank);
     }
-    if (!selected || selected.year !== m.year || selected.month !== m.month){
-      selected = { year:m.year, month:m.month, day:1 };
+    if (selected.year !== viewYear || selected.month !== viewMonth){
+      selected = { year:viewYear, month:viewMonth, day:1 };
     }
     for (let day=1; day<=days; day++){
-      const ev = eventFor(m.year, m.month, day);
+      const ev = eventFor(viewYear, viewMonth, day);
       const btn = document.createElement('button');
       btn.type = 'button';
       btn.className = 'cal-day';
       btn.dataset.day = String(day);
       btn.dataset.cat = ev.cat;
-      const match = calFilter === 'all' || calFilter === ev.cat;
-      if (!match) btn.classList.add('dim');
+      btn.setAttribute('aria-label', day + ' ' + monthLabel(viewYear, viewMonth) + ', ' + ev.label);
+      if (!(calFilter === 'all' || calFilter === ev.cat)) btn.classList.add('dim');
       if (selected.day === day) btn.classList.add('selected');
       btn.setAttribute('aria-pressed', selected.day === day ? 'true' : 'false');
-      btn.innerHTML = '<span class="num">' + day + '</span><span class="badge-ev ' + ev.cat + '">' + ev.label + '</span>';
+      btn.innerHTML = '<span class="num">' + day + '</span><i class="dot ' + ev.cat + '"></i>';
       btn.addEventListener('click', ()=>{
-        selected = { year:m.year, month:m.month, day };
+        selected = { year:viewYear, month:viewMonth, day };
         renderCal();
-        showNight();
       });
       grid.appendChild(btn);
     }
@@ -318,25 +313,27 @@
   function showNight(){
     const ev = eventFor(selected.year, selected.month, selected.day);
     const dt = new Date(selected.year, selected.month, selected.day);
-    const label = dt.toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric', year:'numeric' });
-    document.getElementById('night-date').textContent = label;
-    document.getElementById('night-type').textContent = ev.label;
+    document.getElementById('night-date').textContent = dt.toLocaleDateString('en-US', { weekday:'long', month:'long', day:'numeric', year:'numeric' });
+    const type = document.getElementById('night-type');
+    type.textContent = ev.label;
+    type.className = 'when badge-ev ' + ev.cat;
     document.getElementById('night-time').textContent = ev.time;
     document.getElementById('night-details').textContent = ev.details;
     const book = document.getElementById('night-book');
     book.href = 'visit.html#book';
-    book.textContent = ev.book ? 'Book This Date / Inquire' : 'Inquire About This Night';
+    book.textContent = 'Book This Date / Inquire';
+    book.hidden = false;
   }
 
-  document.querySelectorAll('.month-switch button').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      document.querySelectorAll('.month-switch button').forEach(b=>b.setAttribute('aria-pressed','false'));
-      btn.setAttribute('aria-pressed','true');
-      monthIndex = months.findIndex(m => m.key === btn.dataset.month);
-      selected = null;
-      renderCal();
-    });
-  });
+  function shiftMonth(delta){
+    const d = new Date(viewYear, viewMonth + delta, 1);
+    viewYear = d.getFullYear();
+    viewMonth = d.getMonth();
+    selected = { year:viewYear, month:viewMonth, day:1 };
+    renderCal();
+  }
+  document.getElementById('cal-prev').addEventListener('click', ()=>shiftMonth(-1));
+  document.getElementById('cal-next').addEventListener('click', ()=>shiftMonth(1));
   document.querySelectorAll('.cal-filters button').forEach(btn=>{
     btn.addEventListener('click', ()=>{
       document.querySelectorAll('.cal-filters button').forEach(b=>b.setAttribute('aria-pressed','false'));

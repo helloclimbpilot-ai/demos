@@ -54,7 +54,7 @@
 
   // Estimate form (demo: no backend, shows confirmation)
   var form = document.querySelector('#estimate-form');
-  if (form) {
+  if (form && !document.getElementById('estimate-tool')) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.checkValidity()) { form.reportValidity(); return; }

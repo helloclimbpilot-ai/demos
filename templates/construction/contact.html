@@ -9,6 +9,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
 <link rel="stylesheet" href="assets/css/theme.css">
+<link rel="preconnect" href="https://server.arcgisonline.com"><link rel="preconnect" href="https://nominatim.openstreetmap.org">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -22,18 +24,81 @@
 <main id="main">
 <section class="page-hero"><img class="hero-bg" src="assets/img/framing.jpg" alt="">
   <div class="wrap"><div class="crumbs"><a href="index.html">Home</a> / Free Estimate</div><span class="eyebrow">Free Estimate</span><h1>Get your free project estimate</h1><p>Tell us about your project and we&#x27;ll get back to you within one business day.</p></div></section>
-<section class="section"><div class="wrap"><div class="contact-grid">
-  <div class="form-card"><h2>Request your free estimate</h2><p class="lead">Fill out the form and we'll reach out to schedule your on-site walkthrough.</p>
+<section class="section est-section" id="instant-estimate"><div class="wrap">
+  <div class="center"><span class="eyebrow">Instant estimate tool</span><h2>Measure your project area from above, get a ballpark in seconds</h2><p class="lead">Search your address, tap the corners of your project area on the satellite view, and see an instant ballpark range. Talk through the details and add photos so we arrive prepared for your free on-site walkthrough.</p>
+    <ol class="est-steps"><li><span>1</span>Find your address</li><li><span>2</span>Trace your project area</li><li><span>3</span>See your ballpark</li><li><span>4</span>Send your request</li></ol></div>
+  <div class="est-tool" id="estimate-tool">
+    <div class="est-panel">
+      <div class="est-panel-head"><div><h3>Trace your project footprint</h3><p>Satellite view &middot; tap each corner, drag a numbered corner to fine-tune</p></div><span class="corner-count" id="corner-count">0 corners</span></div>
+      <form class="est-search" id="addr-form" role="search">
+        <input id="addr-input" type="text" placeholder="Enter your street address, e.g. 123 Main St, Plainfield, IN" aria-label="Property address" autocomplete="street-address">
+        <button class="btn btn-primary" type="submit">Find on map</button>
+      </form>
+      <div class="est-samples"><span>Just looking?</span><button type="button" class="sample-btn" data-sample="0">Try a sample Plainfield home</button><button type="button" class="sample-btn" data-sample="1">Try a sample Avon home</button></div>
+      <p class="addr-status" id="addr-status" aria-live="polite"></p>
+      <div class="sat-map-wrap"><div id="sat-map" role="application" aria-label="Satellite map. Click to add corners around your project area."></div>
+        <div class="map-hint" id="map-hint">Tap each corner of your project area on the satellite view</div>
+        <div class="map-fallback" id="map-fallback" hidden>The satellite map could not load. Enter your square footage below instead.</div></div>
+      <div class="est-toolbar">
+        <button type="button" class="tool-btn" id="undo-point" disabled>&#8630; Undo point</button>
+        <button type="button" class="tool-btn" id="clear-trace" disabled>&#10005; Clear trace</button>
+        <button type="button" class="tool-btn" id="toggle-labels" aria-pressed="false">Show street labels</button>
+        <span class="tool-tip">Tip: use + / &minus; to zoom in close</span>
+      </div>
+      <div class="manual-box">
+        <label for="manual-input">Already know your square footage? Enter it here instead</label>
+        <input type="range" id="manual-range" min="0" max="10000" step="50" value="0" aria-label="Square footage slider">
+        <input type="number" id="manual-input" min="0" step="10" placeholder="sq ft" aria-label="Square footage">
+      </div>
+    </div>
+    <div class="est-panel quote-panel">
+      <div class="est-panel-head"><div><h3>Your live ballpark</h3><p>Updates as you trace and choose options</p></div></div>
+      <div class="quote-body">
+        <div class="field"><label for="quote-service">Service</label><select id="quote-service"><option>New Framing &amp; Builds</option><option>Home Additions</option><option>Custom Decks</option><option>Kitchen &amp; Bath Remodels</option><option>Other</option></select></div>
+        <div class="field"><label for="quote-scope">Project scope</label><select id="quote-scope"><option>Deck / Patio</option><option>Interior Remodel</option><option>Home Addition</option></select></div>
+        <div class="field"><label for="quote-condition">Finish level</label><select id="quote-condition"><option>Standard finish</option><option>Custom finish</option></select></div>
+        <div class="measure-grid"><div class="measure"><span id="m-primary-label">Project footprint</span><b id="m-primary">&mdash;</b></div><div class="measure"><span>Scope</span><b id="m-secondary" style="font-size:1.05rem">&mdash;</b></div><p class="measure-source" id="m-source">Trace on the map or enter square footage</p></div>
+        <div class="quote-card" id="quote-card" aria-live="polite">
+          <span class="quote-kicker">Estimated Ballpark</span>
+          <div class="quote-range" id="quote-range">Trace your project area to see your range</div>
+          <p class="quote-basis" id="quote-basis">Your ballpark updates live as you trace, and changes with the service and condition you pick.</p>
+          <p class="quote-fine">Final price confirmed at your free on-site walkthrough.</p>
+          <a class="btn btn-accent" href="#estimate-form">Send this estimate request &darr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></section>
+<section class="section est-form-section"><div class="wrap"><div class="contact-grid">
+  <div class="form-card"><h2>Request your free estimate</h2><p class="lead">Your traced measurement and ballpark are attached automatically. Add details and photos, then send.</p>
     <form id="estimate-form">
       <div class="form-grid">
         <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" autocomplete="name" required placeholder="Your full name"></div>
         <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" autocomplete="tel" required placeholder="(317) 555-0100"></div>
-        <div class="field full"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
+        <div class="field"><label for="property-address">Property Address</label><input id="property-address" name="property_address" type="text" autocomplete="street-address" placeholder="Street, city"></div>
         <div class="field full"><label for="service">Service Needed</label><select id="service" name="service" required><option value="">Choose a service&hellip;</option><option>New Framing &amp; Builds</option><option>Home Additions</option><option>Custom Decks</option><option>Kitchen &amp; Bath Remodels</option><option>Other</option></select></div>
-        <div class="field full"><label for="details">Brief Project Details</label><textarea id="details" name="details" placeholder="Tell us about your property and what you'd like done."></textarea></div>
+        <div class="field full">
+          <div class="details-head"><label for="details">Talk Through Your Project</label>
+            <button type="button" class="mic-btn" id="mic-btn" aria-pressed="false"><span class="mic-dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0"/><path d="M12 18v3"/></svg></span><span class="mic-label">Tap to Speak</span></button></div>
+          <textarea id="details" name="details" placeholder="e.g. 16x20 composite deck off the back door, stairs down to the yard — or tap the mic and talk it through."></textarea>
+          <p class="voice-status" id="voice-status" aria-live="polite"></p>
+        </div>
+        <div class="field full">
+          <label>Add job photos <span style="font-weight:500;color:var(--muted)">(optional, up to 5)</span></label>
+          <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Add photos">
+            <input id="photos" name="photos" type="file" accept="image/*" multiple>
+            <div class="dz-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 16v3a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-3"/></svg></div><b>Drag photos here or tap to upload</b><span>Phone camera friendly &middot; JPG, PNG, HEIC</span>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+          <div class="photo-foot"><span id="photo-count">0 of 5 photos added</span><span id="photo-status" aria-live="polite"></span></div>
+          <p class="chip-label">Quick notes &mdash; tap any that apply:</p><div class="cond-chips" id="cond-chips"><button type="button" class="cond-chip" data-chip="Structural wall" aria-pressed="false">Structural wall</button><button type="button" class="cond-chip" data-chip="Permit needed" aria-pressed="false">Permit needed</button><button type="button" class="cond-chip" data-chip="Existing deck" aria-pressed="false">Existing deck</button><button type="button" class="cond-chip" data-chip="Electrical work" aria-pressed="false">Electrical work</button><button type="button" class="cond-chip" data-chip="Plumbing work" aria-pressed="false">Plumbing work</button></div>
+        </div>
+        <div class="field full"><p class="attach-summary" id="attach-summary" hidden></p></div>
+        <input type="hidden" id="measured_sqft" name="measured_sqft"><input type="hidden" id="ballpark_range" name="ballpark_range">
         <div class="field full"><button class="btn btn-primary" type="submit">Send Estimate Request</button></div>
       </div>
-      <p class="form-note">We respect your privacy. Your details are only used to respond to your request.</p>
+      <p class="form-note">We respect your privacy. Your details are only used to respond to your request. Ballpark ranges are estimates only.</p>
       <div class="form-success" role="status">Thanks! Your estimate request was received. We'll be in touch within one business day.</div>
     </form></div>
   <aside>
@@ -42,6 +107,7 @@
     <div class="why-card"><h3>Why homeowners choose us</h3><ul class="checks"><li>Licensed &amp; insured builder</li><li>Free written quotes &amp; timelines</li><li>One point of contact start to finish</li><li>Permits &amp; inspections handled</li><li>Daily job-site clean-up</li></ul><a class="btn btn-outline btn-sm" href="projects.html">See Our Work</a></div>
   </aside>
 </div></div></section>
+<script type="application/json" id="quote-config">{"kind": "construction", "subject": "project area", "services": [{"label": "New Framing & Builds", "scope": "Home Addition"}, {"label": "Home Additions", "scope": "Home Addition"}, {"label": "Custom Decks", "scope": "Deck / Patio"}, {"label": "Kitchen & Bath Remodels", "scope": "Interior Remodel"}, {"label": "Other", "scope": "Deck / Patio"}], "scopes": [{"label": "Deck / Patio", "low": 30, "high": 60}, {"label": "Interior Remodel", "low": 95, "high": 210}, {"label": "Home Addition", "low": 170, "high": 320}], "conditions": [{"label": "Standard finish", "mult": 1}, {"label": "Custom finish", "mult": 1.3}], "chips": ["Structural wall", "Permit needed", "Existing deck", "Electrical work", "Plumbing work"], "conditionLabel": "Finish level", "detailsPlaceholder": "e.g. 16x20 composite deck off the back door, stairs down to the yard \u2014 or tap the mic and talk it through.", "samples": [{"label": "Try a sample Plainfield home", "place": "Plainfield", "lat": 39.707236, "lng": -86.426225, "zoom": 19}, {"label": "Try a sample Avon home", "place": "Avon", "lat": 39.774044, "lng": -86.396549, "zoom": 19}], "center": [39.7042, -86.3994], "zoom": 13, "maxPhotos": 5}</script>
 </main>
 <footer class="site-footer"><div class="wrap">
   <div class="foot-grid">
@@ -53,5 +119,7 @@
   <div class="foot-bottom"><span>&copy; <span data-year>2026</span> Crossroads General Construction. All rights reserved.</span><span>Licensed &amp; Insured &middot; Brownsburg, IN</span></div>
 </div></footer>
 <script src="assets/js/site.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="assets/js/estimate.js"></script>
 </body>
 </html>

@@ -1,0 +1,20 @@
+.brand img{width:auto;height:58px;border-radius:0}
+.foot-brand img{width:auto;height:74px;border-radius:10px;background:#fff;padding:6px 10px}
+.fineprint{border-top:1px solid rgba(255,255,255,.14);padding:14px 0 4px;font-size:.8rem;color:rgba(255,255,255,.65)}
+.callbar{position:fixed;left:0;right:0;bottom:0;z-index:90;display:none;gap:0;box-shadow:0 -6px 20px rgba(0,0,0,.18)}
+.callbar a{flex:1;text-align:center;padding:14px 10px;background:var(--brand);color:#fff;font-weight:800;font-family:var(--font-head);text-decoration:none}
+.callbar a.alt{background:var(--brand-deep)}
+@media (max-width:640px){
+  body{padding-bottom:52px}
+  .callbar{display:flex}
+  .nav{flex-wrap:wrap}
+  .nav-links{display:flex !important;flex-wrap:wrap;order:5;width:100%;gap:2px;margin:4px 0}
+  .nav-links a{padding:8px 10px;font-size:.92rem}
+  .menu-btn{display:none !important}
+  .brand img{height:46px}
+}
+@media (max-width:900px){
+  .nav{flex-wrap:wrap}
+  .nav-links{display:flex !important;flex-wrap:wrap;order:5;width:100%;gap:2px;margin:4px 0;background:transparent;border:0;padding:0}
+  .menu-btn{display:none !important}
+}

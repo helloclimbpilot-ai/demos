@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rent a Boat — Rental Request | Two Herons Marina</title>
+<meta name="description" content="Build your Two Herons Marina rental request: pick a boat, a date, and your party size, and the marina confirms the rate and holds your boat.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>Lake Monroe</b> &middot; 5505 S State Rd 446, Bloomington, IN 47401</span><span>Rentals 9 AM&ndash;6 PM in season &middot; (812) 837-9394</span></div></div>
+<header class="site"><div class="hbar">
+<a class="brandlock" href="index.html"><img src="assets/img/logo.png" alt="Two Herons Marina logo — two herons in a circle"><span class="bt">Two Herons Marina<small>Lake Monroe &middot; Bloomington, Indiana</small></span></a>
+<nav class="main"><a href="index.html">Home</a><a href="rentals.html">Rentals</a><a href="slips-fuel.html">Slips &amp; Fuel</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a class="callbtn" href="tel:+18128379394">(812) 837-9394</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehero"><img class="bgimg" src="assets/img/asset-2022.jpg" alt="A pontoon ready at the Two Herons dock"><div class="wrap"><h1>Rent a Boat</h1><p>Build your rental request below — pick the boat, the date, and how many are coming. The marina confirms your exact rate (weekday and weekend rates differ) and holds your boat.</p></div></section>
+
+<section><div class="wrap" style="max-width:860px">
+<div class="sec-head"><span class="kick">Rental quote builder</span><h2 class="sec">Build your <em>lake day</em></h2><p class="sub">Rates aren&rsquo;t one-size-fits-all — they change by boat and by weekday vs. weekend — so this builder assembles your request and the marina confirms the price. No surprises: the rate is confirmed before anything is charged.</p></div>
+<div class="builder">
+<form class="demo" id="qb">
+<div class="bgrid">
+<div><label for="boat">Boat</label><select id="boat" required>
+<option value="20-foot Standard Pontoon (up to 8)">20&prime; Standard Pontoon — up to 8</option>
+<option value="Doubletoon double-decker (up to 15)">Doubletoon — up to 15, sun deck &amp; slide</option>
+<option value="Super Pontoon (up to 25)">Super Pontoon — up to 25, slide, bathroom &amp; grill</option>
+<option value="Megatoon (up to 35)">Megatoon — up to 35, slide, bathroom &amp; grill</option>
+<option value="Not sure yet — help us choose">Not sure yet — help us choose</option></select></div>
+<div><label for="rdate">Rental date</label><input id="rdate" type="date" required></div>
+<div><label for="daytype">Day type</label><select id="daytype"><option value="Weekday (Mon–Thu)">Weekday (Mon&ndash;Thu)</option><option value="Weekend (Fri–Sun)">Weekend (Fri&ndash;Sun)</option></select></div>
+<div><label for="party">Party size</label><input id="party" type="number" min="1" max="35" value="8" required></div>
+<div><label for="name">Your name</label><input id="name" type="text" autocomplete="name" required></div>
+<div><label for="phone2">Phone</label><input id="phone2" type="tel" autocomplete="tel" required></div>
+</div>
+<label for="notes">Anything else? (kids&rsquo; life jackets, a grill plan, a celebration…)</label>
+<textarea id="notes" rows="3"></textarea>
+<div class="bsummary" id="bsum">Your request so far: <b>20-foot Standard Pontoon</b> &middot; pick a date &middot; <b>8 people</b>. Rentals run 9 AM&ndash;6 PM. <b>The marina confirms your rate</b> when they reply — weekday and weekend rates differ, and nothing is charged until you book.</div>
+<button class="btn btn-accent" type="submit" style="width:100%">Send My Rental Request</button>
+<div class="thanks">Thank you — your rental request is in. The marina will confirm your rate and your boat shortly. Need us sooner? Call (812) 837-9394.</div>
+</form>
+</div>
+<div style="margin-top:30px" class="duo">
+<div><h3 style="font-family:var(--disp);margin-bottom:8px">Visit the marina</h3><p class="sub">5505 S State Rd 446, Bloomington, IN 47401<br>Inside Cutright State Recreation Area — no entrance fee.<br>From Bloomington: SR 46 east to SR 446, right, 7.9 miles south across the causeway, left into Cutright SRA, then about a mile to the end of the road.</p></div>
+<div><h3 style="font-family:var(--disp);margin-bottom:8px">Reach us directly</h3><p class="sub">Phone: <a href="tel:+18128379394">(812) 837-9394</a><br>Email: <a href="mailto:contact@twoheronsmarina.com">contact@twoheronsmarina.com</a><br>Marina store in season: 9 AM&ndash;6 PM daily.<br>Rentals are not taken by phone — the request form above is the fastest way in.</p></div>
+</div>
+</div></section>
+<script>
+(function(){
+var boat=document.getElementById('boat'),date=document.getElementById('rdate'),dt=document.getElementById('daytype'),party=document.getElementById('party'),sum=document.getElementById('bsum');
+function upd(){var d=date.value?new Date(date.value+'T12:00:00').toLocaleDateString('en-US',{weekday:'long',month:'long',day:'numeric',year:'numeric'}):'pick a date';
+sum.innerHTML='Your request so far: <b>'+boat.value+'</b> &middot; '+d+' ('+dt.value+') &middot; <b>'+party.value+' people</b>. Rentals run 9 AM&ndash;6 PM. <b>The marina confirms your rate</b> when they reply — weekday and weekend rates differ, and nothing is charged until you book.';}
+[boat,date,dt,party].forEach(function(el){el.addEventListener('input',upd);el.addEventListener('change',upd);});upd();
+})();
+</script>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><div class="foot-brand"><img src="assets/img/logo.png" alt="Two Herons Marina logo — two herons in a circle" style="height:74px;width:auto;background:#fff;border-radius:50%;padding:4px"></div><p>A family-run marina in Cutright State Recreation Area on Lake Monroe — double-decker pontoon rentals, over 350 slips, an ethanol-free fuel dock, and a store and grill right on the water.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="rentals.html">Boat Rentals</a></li><li><a href="slips-fuel.html">Slips &amp; Fuel</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="social-pitch.html">Social Media</a></li><li><a href="contact.html">Rent a Boat</a></li></ul></div>
+<div><h4>Good to know</h4><ul><li>Rentals run 9 AM&ndash;6 PM, one full lake day</li><li>Double-deckers carry a sun deck &amp; waterslide</li><li>Ethanol-free fuel at the dock</li><li>Well-behaved leashed dogs welcome aboard</li></ul></div>
+<div><h4>Contact</h4><ul><li>5505 S State Rd 446, Bloomington, IN 47401</li><li><a href="tel:+18128379394">(812) 837-9394</a></li><li><a href="mailto:contact@twoheronsmarina.com">contact@twoheronsmarina.com</a></li><li>Cutright State Recreation Area &middot; no entrance fee</li></ul></div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Two Herons Marina — a demonstration of a proposed website, not the business's live site. Facts and photos shown come from the business's own public pages and listings. &copy; 2026 ClimbPilot.</div>
+<div class="foot-bottom"><span>&copy; 2026 Two Herons Marina</span><span>Lake Monroe &middot; Bloomington, Indiana</span></div>
+</div></footer>
+<div class="callbar"><a href="tel:+18128379394">&#128222; Call (812) 837-9394</a><a class="alt" href="contact.html">Rent a Boat</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+</script>
+</body>
+</html>

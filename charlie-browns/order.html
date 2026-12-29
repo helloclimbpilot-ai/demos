@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Order Online | Charlie Brown&#x27;s</title>
-<meta name="description" content="Order Charlie Brown&#x27;s online for pickup — real items, real prices, live total.">
+<meta name="description" content="Order Charlie Brown&#x27;s online for pickup — real items, real menu prices, live running total, and the Build-Your-Own Omelet calculator.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Playball&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo.png">
@@ -15,24 +15,35 @@
 <div class="topbar"><div class="wrap"><span><b>&#9733; Breakfast &amp; Lunch Daily</b> &middot; 1038 N Main St, Speedway — two blocks from the IMS</span><span>Open 7 AM &ndash; 2 PM &middot; (317) 243-2502</span></div></div>
 <header class="site"><div class="hbar">
 <a class="brandlock" href="index.html"><img src="assets/img/logo.png" alt="Charlie Brown&#x27;s logo — black script with gold shadow, Pancake &amp; Steakhouse"><span class="bt">Charlie Brown&rsquo;s<small>Pancake &amp; Steak House &middot; Speedway</small></span></a>
-<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="callbtn" href="tel:+13172432502">(317) 243-2502</a></nav>
+<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Order Online</a><a href="about.html">About</a><a href="race-season.html">Race Season</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Visit Us</a><a class="callbtn" href="tel:+13172432502">(317) 243-2502</a></nav>
 </div></header>
 <main id="main">
-<section class="pagehero" style="padding-top:52px"><img class="bgimg" src="assets/img/tenders.jpg" alt=""><div class="wrap"><h1>Order Online</h1><p>Ordering on the restaurant's own site — pick your items, watch the real total add up, and breakfast is working when you arrive.</p></div></section>
-<section class=""><div class="wrap"><div class="split" style="align-items:start"><div><form class="demo"><h3 style="font-family:var(--disp);font-size:1.3rem;margin-bottom:4px">Start your order</h3>
-<p style="color:var(--muted);font-size:.93rem">Real items, real menu prices — the total adds up as you go.</p>
+<section class="pagehero" style="padding-top:52px"><img class="bgimg" src="assets/img/tenders.jpg" alt=""><div class="wrap"><h1>Order Online</h1><p>Ordering on the restaurant's own site — pick your items, watch the real total add up, build your omelet below, and breakfast is working when you arrive.</p></div></section>
+<div class="checker"></div><section class=""><div class="wrap"><div class="split" style="align-items:start"><div><form class="demo"><h3 style="font-family:var(--disp);font-size:1.3rem;margin-bottom:4px">Start your order</h3>
+<p style="color:var(--muted);font-size:.93rem">Real items, real menu prices — tap + to add, and the total keeps up.</p>
+<div class="ogroup">Breakfast favorites</div>
 <div class="orow" data-price="4.69"><div class="nm"><b>Country Pancakes (2 pc)</b><span>Malt &amp; vanilla buttermilk batter</span></div><span class="op">$4.69</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
-<div class="orow" data-price="8.39"><div class="nm"><b>Basic Breakfast</b><span>Meat, 2 eggs, hashbrowns, toast/pancakes/waffle</span></div><span class="op">$8.39</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="8.39"><div class="nm"><b>Basic Breakfast</b><span>Choice of meat, 2 eggs, hashbrowns, toast/pancakes/waffle</span></div><span class="op">$8.39</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
 <div class="orow" data-price="14.69"><div class="nm"><b>Kiss the Bricks Omelet</b><span>Steak, peppers, onions, cheddar jack</span></div><span class="op">$14.69</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="12.99"><div class="nm"><b>Snake Pit Omelet</b><span>Sausage, ham, bacon, onions, cheddar jack, sausage gravy</span></div><span class="op">$12.99</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
 <div class="orow" data-price="10.99"><div class="nm"><b>Larry's Haystack</b><span>Sausage, eggs, hashbrowns, sourdough, gravy</span></div><span class="op">$10.99</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="7.49"><div class="nm"><b>Biscuits &amp; Gravy (full)</b><span>Made from scratch daily</span></div><span class="op">$7.49</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="11.39"><div class="nm"><b>Gasoline Alley Burrito</b><span>Chorizo, eggs, onions, pepper jack, hashbrowns</span></div><span class="op">$11.39</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="ogroup">Lunch favorites</div>
 <div class="orow" data-price="10.99"><div class="nm"><b>Charlie's Chicken Tenders</b><span>4 hand-breaded tenders, fries, slaw</span></div><span class="op">$10.99</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
 <div class="orow" data-price="10.49"><div class="nm"><b>Charlie Brown Burger</b><span>Half-pound, chopped onions, grilled bun</span></div><span class="op">$10.49</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="10.29"><div class="nm"><b>Turkey Manhattan</b><span>Mashed potatoes, turkey gravy, green beans</span></div><span class="op">$10.29</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="9.49"><div class="nm"><b>Pork Tenderloin Sandwich (hand breaded)</b><span>Lettuce, tomato, onion, pickle, mayo</span></div><span class="op">$9.49</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="7.29"><div class="nm"><b>BLT Sandwich</b><span>On white toast, with fries &amp; slaw</span></div><span class="op">$7.29</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="ogroup">Sweet &amp; drinks</div>
+<div class="orow" data-price="6.59"><div class="nm"><b>Milk Shake</b><span>Hand-dipped, your fruit or mix-in, whipped cream</span></div><span class="op">$6.59</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
 <div class="orow" data-price="4.59"><div class="nm"><b>Root Beer Float</b><span>For the ride home</span></div><span class="op">$4.59</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="1.49"><div class="nm"><b>Soft Drink</b><span></span></div><span class="op">$1.49</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
 <p style="margin-top:16px"><b>Items: <span id="tally">0</span> &middot; Total: <span id="sumTotal">$0.00</span></b></p>
 <label>Your name</label><input type="text" required>
 <label>Phone</label><input type="text" required>
 <label>Pickup time</label><input type="text">
-<label>Notes</label><textarea rows="3"></textarea>
+<label>Notes for the kitchen</label><textarea rows="3"></textarea>
 <button class="btn btn-brand" type="submit" style="margin-top:18px;width:100%">Send Order</button>
 <div class="thanks"><b>Order sent.</b> On the live site this lands at the counter — no third-party app taking a cut, no DM thread to lose it in.</div></form></div><div><div class="fact"><h3>The essentials</h3><ul>
 <li><b>Hours:</b> 7 AM – 2 PM, daily</li>
@@ -40,12 +51,41 @@
 <li><b>Phone:</b> (317) 243-2502</li>
 <li><b>Email:</b> charliebrownspancake@aol.com</li>
 <li><b>Rating:</b> 4.6&#9733; from 475 reviews</li>
-<li><b>Also:</b> catering &amp; parties — ask us</li></ul></div><div style="height:18px"></div><div class="widget"><h3>Race-morning rule</h3><p style="color:var(--muted)">In May, the line is out the door by 9. Order ahead here, walk in, and your plate is already on the pass. That's what this page is for.</p></div></div></div></div></section>
+<li><b>Also:</b> catering &amp; parties — ask us</li></ul></div><div style="height:18px"></div><div class="widget"><h3>Race-morning rule</h3><p style="color:var(--muted)">In May, the line is out the door by 9. Order ahead here, walk in, and your plate is already on the pass. That's what this page is for.</p><p style="color:var(--muted);margin-top:10px">Feeding a crew instead? We cater — call <b>(317) 243-2502</b> and we'll build the spread.</p></div></div></div></div></section>
+<section class="tint"><div class="wrap"><div class="sec-head"><span class="kick">One more tool</span><h2 class="sec">Build your omelet, <em>then order it</em></h2><p class="sub">Price it out here first — every add-on at its real menu price — then add a Build Your Own to your order notes above, or just tell the counter what you built.</p></div><div class="widget"><h3>Build Your Own Omelet — priced live</h3>
+<p style="color:var(--muted)">Straight off our menu: the base is <b>$8.19</b> with hashbrowns and your choice of toast, pancakes, or a waffle. Cheese choice included — shredded cheddar jack, pepper jack, Swiss, feta, or American. Add the rest and watch the price:</p>
+<p style="margin-top:14px"><b>Meats — $1.99 each</b></p>
+<div class="checks">
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Marinated Chicken"> Marinated Chicken</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Chorizo Sausage"> Chorizo Sausage</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Pork Sausage"> Pork Sausage</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Turkey Sausage"> Turkey Sausage</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Bacon"> Bacon</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Ham"> Ham</label>
+<label><input type="checkbox" class="om-opt" data-price="1.99" data-name="Diced Smoked Sausage"> Diced Smoked Sausage</label>
+</div>
+<p><b>Veggies — $1.49 each</b></p>
+<div class="checks">
+<label><input type="checkbox" class="om-opt" data-price="1.49" data-name="Mushrooms"> Mushrooms</label>
+<label><input type="checkbox" class="om-opt" data-price="1.49" data-name="Spinach"> Spinach</label>
+<label><input type="checkbox" class="om-opt" data-price="1.49" data-name="Diced Tomatoes"> Diced Tomatoes</label>
+<label><input type="checkbox" class="om-opt" data-price="1.49" data-name="Avocado"> Avocado</label>
+</div>
+<p><b>Veggies — $0.99 each</b></p>
+<div class="checks">
+<label><input type="checkbox" class="om-opt" data-price="0.99" data-name="Peppers"> Peppers</label>
+<label><input type="checkbox" class="om-opt" data-price="0.99" data-name="Onions"> Onions</label>
+<label><input type="checkbox" class="om-opt" data-price="0.99" data-name="Jalapeños"> Jalapeños</label>
+</div>
+<p style="margin-top:16px">Your omelet: <span class="big-total" id="omTotal">$8.19</span></p>
+<p id="omSummary" style="color:var(--muted);font-size:.93rem"></p>
+<p style="margin-top:12px"><a class="btn btn-brand" href="order.html">Order it for pickup</a></p></div></div></section>
+<section class=""><div class="wrap"><div class="sec-head"><span class="kick">How it works</span><h2 class="sec">From this page <em>to the pass</em></h2></div><div class="steps"><div class="step"><div class="n">1</div><h3>You order here</h3><p>Real menu items at real prices, total calculated as you tap. Pay at pickup, the way the diner already runs.</p></div><div class="step"><div class="n">2</div><h3>The counter gets it</h3><p>Your name, phone, pickup time, and notes land with the kitchen — nothing re-typed, nothing lost in a message thread.</p></div><div class="step"><div class="n">3</div><h3>You walk in</h3><p>Food's on the pass at your time. Eat in the mural room or take it to the track — you're two blocks away either way.</p></div></div></div></section>
 </main>
 <footer class="site"><div class="wrap">
 <div class="foot-grid">
 <div><div class="foot-brand"><img src="assets/img/logo.png" alt="Charlie Brown&#x27;s logo — black script with gold shadow, Pancake &amp; Steakhouse"></div><p>Speedway's racing-memorabilia diner — scratch-cooked breakfast and lunch two blocks from the Indianapolis Motor Speedway, in a room that's part restaurant, part museum.</p></div>
-<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a href="about.html">About</a></li><li><a href="race-season.html">Race Season</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Visit Us</a></li></ul></div>
 <div><h4>Good to know</h4><ul><li><li>Open daily 7 AM – 2 PM</li></li><li><li>Two blocks from the IMS</li></li><li><li>Catering &amp; parties</li></li><li><li>Scratch cooking, locally sourced</li></li></ul></div>
 <div><h4>Contact</h4><ul><li>1038 N Main St<br>Speedway, IN 46224</li><li><a href="tel:+13172432502">(317) 243-2502</a></li><li><a href="mailto:charliebrownspancake@aol.com">charliebrownspancake@aol.com</a></li></ul></div>
 </div>
@@ -63,8 +103,8 @@ function tally(){var n=0,t=0;document.querySelectorAll('.orow').forEach(function
 var BASE=8.19;
 function omeletCalc(){var t=BASE;var parts=['Build-Your-Own Omelet — $8.19 base (hashbrowns + toast, pancakes, or a waffle)'];
 document.querySelectorAll('.om-opt:checked').forEach(function(c){t+=parseFloat(c.dataset.price);parts.push(c.dataset.name+' +$'+parseFloat(c.dataset.price).toFixed(2));});
-document.getElementById('omTotal').textContent='$'+t.toFixed(2);
-document.getElementById('omSummary').innerHTML=parts.join('<br>');}
+var ot=document.getElementById('omTotal');if(ot){ot.textContent='$'+t.toFixed(2);}
+var os=document.getElementById('omSummary');if(os){os.innerHTML=parts.join('<br>');}}
 document.querySelectorAll('.om-opt').forEach(function(c){c.addEventListener('change',omeletCalc);});
 if(document.getElementById('omTotal')){omeletCalc();}
 

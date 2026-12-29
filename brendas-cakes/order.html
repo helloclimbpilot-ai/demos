@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order | Brenda's Cakes and Catering — Plainfield, IN</title>
+<meta name="description" content="Build your cake or catering order: servings, tiers, flavors, inspiration photo, and a live ballpark from Brenda's published prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.jpg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>Custom Cakes &amp; Catering</b> &middot; 1702 E Main St Ste 1, Plainfield, IN 46168 (inside Toy Buzz &amp; Fizz)</span><span>Call or text (317) 244-1241</span></div></div>
+<header class="site"><div class="hbar">
+<a class="brandlock" href="index.html"><img src="assets/img/logo.jpg" alt="Brenda's Cakes and Catering logo — pink tiered cake with zebra and diamond tiers, from the bakery's own site"><span class="bt">Brenda&rsquo;s Cakes<small>Cakes &amp; Catering &middot; Plainfield, Indiana</small></span></a>
+<nav class="main"><a href="index.html">Home</a><a href="cakes.html">Cakes</a><a href="catering.html">Catering</a><a href="order.html" class="active">Order</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="socbtn" href="social-pitch.html">See your social media</a><a class="callbtn" href="tel:+13172441241">(317) 244-1241</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehero"><img class="bgimg" src="assets/img/shop-case.jpg" alt="Cakes in the case at Brenda's"><div class="wrap"><h1>Order a Cake or Catering</h1><p>Build your order below — servings, tiers, flavors, and your inspiration photo. Cake ballparks come from Brenda&rsquo;s own published brochures; catering ballparks are market ranges, since menus are quoted per event.</p></div></section>
+
+<section><div class="wrap">
+<div class="mode-tabs" role="tablist">
+<button class="on" data-mode="cake" type="button">Cake Order<small>Wedding &middot; decorated &middot; dessert &middot; cupcakes</small></button>
+<button data-mode="catering" type="button">Catering<small>Full-service or drop-off, by headcount</small></button>
+</div>
+<div class="tool-grid">
+<div class="tool-panel">
+<div class="modepane on" id="pane-cake">
+<h3>Your cake</h3>
+<div class="field"><label for="cake-type">Cake type</label><select id="cake-type"><option value="decorated" selected>Decorated cake (birthday / occasion)</option><option value="wedding">Wedding cake</option><option value="dessert">Dessert cake (simple d&eacute;cor, lower price)</option><option value="cupcakes">Cupcakes</option></select></div>
+<div class="field" id="row-servings"><label for="servings">Servings needed</label>
+<div class="stepper"><button type="button" id="serv-minus" aria-label="Fewer servings">&minus;</button><input id="servings" type="number" value="24" min="4" max="300" style="width:90px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;font:inherit"><button type="button" id="serv-plus" aria-label="More servings">+</button></div>
+<input type="range" id="servings-range" min="4" max="300" value="24" aria-label="Servings slider"></div>
+<div class="field" id="row-qty" style="display:none"><label for="qty">Cupcakes</label>
+<div class="stepper"><button type="button" id="qty-minus" aria-label="Fewer cupcakes">&minus;</button><input id="qty" type="number" value="24" min="6" max="500" style="width:90px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;font:inherit"><button type="button" id="qty-plus" aria-label="More cupcakes">+</button></div>
+<input type="range" id="qty-range" min="6" max="500" value="24" aria-label="Cupcake quantity slider"></div>
+<div class="field"><label for="tiers">Tiers</label><select id="tiers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5+</option></select></div>
+<div class="field" id="row-finish" style="display:none"><label for="finish">Finish</label><select id="finish"><option value="buttercream">Buttercream — $5.00 / serving</option><option value="fondant">White-chocolate fondant — $5.50 / serving</option></select></div>
+<div class="field"><label for="flavor">Cake flavor</label><select id="flavor"><option>Yellow</option><option>White</option><option>Chocolate</option><option>Marble</option><option>Carrot</option><option>Red Velvet</option><option>Lemon</option><option>Almond Poppyseed</option><option>Pumpkin</option><option>Coconut</option><option>Butter Pecan</option><option>Orange Supreme</option><option>Raspberry Swirl</option><option>Funfetti</option><option>Italian Cream</option><option>Lemon Poppyseed</option><option>Banana</option><option>Spice</option><option>Almond</option><option>Mint Chocolate Chip</option><option>Caramel</option><option>Strawberry</option><option>Cherry Chip</option><option>Chocolate Chip</option></select></div>
+<div class="field"><label for="filling">Filling</label><select id="filling"><option>Buttercream (classic)</option><option>Chocolate Truffle</option><option>Pineapple</option><option>Mocha</option><option>Caramel Cream</option><option>Apple Cinnamon</option><option>Coconut</option><option>Mint Cream</option><option>Seedless Red Raspberry</option><option>Fresh Strawberry</option><option>Cherry</option><option>Apricot</option><option>Peanut Butter Cream</option><option>Lemon Curd</option><option>Bavarian Cream</option><option>Mango</option><option>Chocolate Mousse</option></select></div>
+<p class="quote-fine" id="spec-note"></p>
+<div class="field" id="row-delivery" style="display:none"><label style="display:flex;gap:9px;align-items:center;font-weight:600"><input type="checkbox" id="delivery" style="width:18px;height:18px;accent-color:var(--brand)"> Add delivery &amp; setup (within area) — $75</label></div>
+<div class="field" id="row-topper" style="display:none"><label style="display:flex;gap:9px;align-items:center;font-weight:600"><input type="checkbox" id="topper" style="width:18px;height:18px;accent-color:var(--brand)"> Add fun toppers / rings — +$0.50 each</label></div>
+</div>
+<div class="modepane" id="pane-catering">
+<h3>Your event</h3>
+<div class="field"><label for="guests">Guests (headcount)</label>
+<div class="stepper"><button type="button" id="guest-minus" aria-label="Fewer guests">&minus;</button><input id="guests" type="number" value="50" min="10" max="500" style="width:90px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;font:inherit"><button type="button" id="guest-plus" aria-label="More guests">+</button></div>
+<input type="range" id="guests-range" min="10" max="500" value="50" aria-label="Guests slider"></div>
+<div class="field"><label for="cat-style">Service style</label><select id="cat-style"><option value="dropoff">Drop-off / pick-up — we set up wire chafing dishes</option><option value="full">Full service — chafing dishes plus staff to keep the buffet stocked</option></select></div>
+<p class="quote-fine">Menus are built with you, event by event — Brenda&rsquo;s does not publish catering prices, so catering ballparks use 2026 central-Indiana market ranges. On-site catering at Martha&rsquo;s Orchard in Clayton is available.</p>
+</div>
+</div>
+<div class="tool-panel">
+<h3>Your live ballpark</h3>
+<div class="measure-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px"><div class="measure"><span style="font-size:.85rem;color:var(--muted)">Size</span><b id="m-primary" style="display:block;font-size:1.15rem">&mdash;</b></div><div class="measure"><span style="font-size:.85rem;color:var(--muted)">Style</span><b id="m-secondary" style="display:block;font-size:1.15rem">&mdash;</b></div></div>
+<div class="quote-card" aria-live="polite"><span class="quote-kicker" id="quote-kicker">Ballpark</span><div class="quote-range" id="quote-range">&mdash;</div><p class="quote-basis" id="quote-basis"></p><p class="quote-fine">Cake figures come from Brenda&rsquo;s published brochures (cake pricing &amp; wedding brochure). Catering figures are a market-range ballpark — exact quote after your consultation. Some cake designs are additional based on difficulty.</p></div>
+<div class="fact" style="margin-top:16px"><h3>How the cake ballpark works</h3><ul>
+<li>Wedding: servings &times; $5.00 (buttercream) or $5.50 (fondant), +$0.40/serving specialty, +$75 delivery &amp; setup</li>
+<li>Decorated &amp; dessert: the published price of the smallest size that covers your servings</li>
+<li>Cupcakes: $2 each (+$0.50 topper, +$0.50 specialty)</li>
+<li>Catering: headcount &times; $14&ndash;$19 (drop-off) or $22&ndash;$30 (full service) per person</li></ul></div>
+</div>
+</div>
+</div></section>
+<section class="tint"><div class="wrap"><div class="revwrap" style="grid-template-columns:1.2fr .8fr">
+<form class="demo" id="order-form" style="background:#fff">
+<h2 style="font-family:var(--disp);margin-bottom:8px">Send your order request</h2>
+<p style="color:var(--muted);margin-bottom:6px">Your selections and ballpark attach automatically. Add your inspiration photo — that is exactly how orders start here.</p>
+<div class="form-grid">
+<div class="field"><label for="name">Name</label><input id="name" type="text" required placeholder="Your full name"></div>
+<div class="field"><label for="phone">Phone</label><input id="phone" type="tel" required placeholder="(317) 555-0100"></div>
+<div class="field"><label for="email">Email</label><input id="email" type="email" placeholder="you@example.com"></div>
+<div class="field"><label for="date">Event / pickup date</label><input id="date" type="date"></div>
+<div class="field full"><label for="fulfill">Pickup or delivery?</label><select id="fulfill"><option>Pickup at the Plainfield shop</option><option>Delivery &amp; setup (weddings, within area)</option><option>Catering delivery to my venue</option><option>On-site at Martha&rsquo;s Orchard, Clayton</option><option>Not sure yet</option></select></div>
+<div class="field full"><label>Inspiration photo <span style="font-weight:500;color:var(--muted)">(optional, up to 5 — a picture of a cake you like)</span></label>
+<div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="Add inspiration photos"><input id="photos" type="file" accept="image/*" multiple><b>Tap to add your inspiration photo</b><span>Brenda&rsquo;s has always started orders from a picture you love — now it attaches right here</span></div>
+<div class="thumbs" id="thumbs"></div><p class="quote-fine"><span id="photo-count">0 of 5 photos added</span></p></div>
+<div class="field full"><label for="details">Tell us about it</label><textarea id="details" rows="4" placeholder="Colors, writing on the cake, theme, venue, anything else"></textarea>
+<p style="font-weight:600;font-size:.92rem;margin:10px 0 2px">Quick notes — tap any that apply:</p>
+<div class="cond-chips"><button type="button" class="cond-chip" data-chip="Wedding" aria-pressed="false">Wedding</button><button type="button" class="cond-chip" data-chip="Birthday" aria-pressed="false">Birthday</button><button type="button" class="cond-chip" data-chip="Baby shower" aria-pressed="false">Baby shower</button><button type="button" class="cond-chip" data-chip="Graduation" aria-pressed="false">Graduation</button><button type="button" class="cond-chip" data-chip="Gluten-free question" aria-pressed="false">Gluten-free question</button><button type="button" class="cond-chip" data-chip="Need it this week" aria-pressed="false">Need it this week</button><button type="button" class="cond-chip" data-chip="Delivery question" aria-pressed="false">Delivery question</button><button type="button" class="cond-chip" data-chip="Martha's Orchard event" aria-pressed="false">Martha's Orchard event</button></div></div>
+<div class="field full"><p class="attach-summary" id="attach-summary" hidden></p></div>
+<input type="hidden" id="measured_detail"><input type="hidden" id="ballpark_range">
+<div class="field full"><button class="btn btn-brand" type="submit">Send Order Request</button></div>
+</div>
+<p class="quote-fine">We respect your privacy. Your details are only used to respond to your request.</p>
+<div class="thanks" id="order-success">Thanks! Your order request was received. Brenda or Sarah will be in touch to confirm your exact quote — for anything urgent, call or text (317) 244-1241.</div>
+</form>
+<aside>
+<div class="fact"><h3>Prefer to talk?</h3><p style="font-size:1.25rem;font-weight:800;margin-bottom:8px"><a href="tel:+13172441241" style="color:var(--brand)">(317) 244-1241</a></p><ul>
+<li><b>Email</b> — <a href="mailto:brendascakes@aol.com">brendascakes@aol.com</a></li>
+<li><b>Shop</b> — 1702 E Main St Ste 1, Plainfield (inside Toy Buzz &amp; Fizz)</li>
+<li><b>Hours</b> — Mon&ndash;Sat 11&ndash;8 &middot; Sun 11&ndash;6</li>
+<li>Orders also by phone, email, or appointment in person</li>
+<li>Free quote from an emailed inspiration picture</li></ul></div>
+<div class="fact" style="margin-top:18px"><h3>Good to know</h3><ul>
+<li>No Sunday deliveries or pickups for wedding cakes</li>
+<li>Cake pickups can be scheduled before 11 AM</li>
+<li>Your cake can be half and half — two flavors</li>
+<li>Cheesecake Lovers: layers of cheesecake with your cake and filling</li></ul></div>
+</aside>
+</div></div></section>
+<script type="application/json" id="quote-config">{"wedding": {"buttercream": 5.0, "fondant": 5.5, "specialtyPer": 0.4, "delivery": 75}, "decoratedSizes": [{"max": 5, "price": 65, "label": "Smash cake (single 6\u2033)"}, {"max": 10, "price": 105, "label": "6\u2033 round (8\u201310 servings)"}, {"max": 20, "price": 135, "label": "8\u2033 round (15\u201320 servings)"}, {"max": 35, "price": 165, "label": "10\u2033 round (25\u201335 servings)"}, {"max": 55, "price": 210, "label": "12\u2033 round (40\u201355 servings)"}, {"max": 75, "price": 280, "label": "14\u2033 round (60\u201375 servings)"}, {"max": 95, "price": 310, "label": "14\u2033 square (70\u201395 servings)"}], "dessertSizes": [{"max": 5, "price": 25, "label": "Dessert smash cake (single 6\u2033)"}, {"max": 10, "price": 40, "label": "Dessert 6\u2033 round (8\u201310 servings)"}, {"max": 20, "price": 60, "label": "Dessert 8\u2033 round (15\u201320 servings)"}, {"max": 35, "price": 75, "label": "Dessert 10\u2033 round (25\u201335 servings)"}, {"max": 55, "price": 115, "label": "Dessert 12\u2033 round (40\u201355 servings)"}, {"max": 80, "price": 150, "label": "Dessert full sheet (60\u201380 servings)"}], "specialtyAdd": {"small": 5, "mid": 10, "large": 15}, "cupcakes": {"each": 2.0, "topper": 0.5, "specialty": 0.5}, "catering": {"dropoff": {"low": 14, "high": 19}, "full": {"low": 22, "high": 30}}, "specialtyFlavors": ["Carrot", "Red Velvet", "Lemon", "Almond Poppyseed", "Pumpkin", "Coconut", "Butter Pecan", "Orange Supreme", "Raspberry Swirl", "Funfetti", "Italian Cream", "Lemon Poppyseed", "Banana", "Spice", "Almond", "Mint Chocolate Chip", "Caramel", "Strawberry", "Cherry Chip", "Chocolate Chip"], "specialtyFillings": ["Chocolate Truffle", "Pineapple", "Mocha", "Caramel Cream", "Apple Cinnamon", "Coconut", "Mint Cream", "Seedless Red Raspberry", "Fresh Strawberry", "Cherry", "Apricot", "Peanut Butter Cream", "Lemon Curd", "Bavarian Cream", "Mango", "Chocolate Mousse"], "chips": ["Wedding", "Birthday", "Baby shower", "Graduation", "Gluten-free question", "Need it this week", "Delivery question", "Martha's Orchard event"]}</script>
+<script src="order.js"></script>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><div class="foot-brand"><img src="assets/img/logo.jpg" alt="Brenda's Cakes and Catering logo"></div><p>Brenda has been baking, decorating cakes, and making delicious meals for thousands of people over the last 40 years — now with her daughter Sarah, serving custom cakes and catered meals all over central Indiana.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="cakes.html">Cakes</a></li><li><a href="wedding-cakes.html">Wedding Cakes</a></li><li><a href="birthday-cakes.html">Birthday &amp; Occasion Cakes</a></li><li><a href="treats.html">Dessert Cakes &amp; Treats</a></li><li><a href="catering.html">Catering</a></li><li><a href="order.html">Order</a></li><li><a href="social-pitch.html">Social Media</a></li></ul></div>
+<div><h4>Good to know</h4><ul><li>Inside Toy Buzz &amp; Fizz, Plainfield</li><li>Mon&ndash;Sat 11 AM&ndash;8 PM &middot; Sun 11 AM&ndash;6 PM</li><li>Cake orders by appointment</li><li>Pickups can be scheduled before 11 AM</li><li>Ready-made treats daily in the shop</li><li>Full-service &amp; drop-off catering</li></ul></div>
+<div><h4>Contact</h4><ul><li>1702 E Main St Ste 1<br>Plainfield, IN 46168</li><li><a href="tel:+13172441241">(317) 244-1241</a> (call or text)</li><li><a href="mailto:brendascakes@aol.com">brendascakes@aol.com</a></li></ul></div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Brenda's Cakes and Catering — a demonstration of a proposed website, not the business's live site. Facts, photos, and menu details shown come from the business's own public listings and pages. &copy; 2026 ClimbPilot.</div>
+<div class="foot-bottom"><span>&copy; 2026 Brenda's Cakes and Catering</span><span>Custom Cakes &middot; Catering &middot; Plainfield, Indiana</span></div>
+</div></footer>
+<div class="callbar"><a href="tel:+13172441241">&#128222; Call (317) 244-1241</a><a class="alt" href="order.html">Order</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+</script>
+</body>
+</html>

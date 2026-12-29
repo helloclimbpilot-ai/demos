@@ -1,0 +1,7 @@
+:root{
+  --brand:#177245; --brand-dark:#0e5230; --brand-deep:#08351f;
+  --accent:#d9a514; --accent-ink:#241a00;
+  --ink:#1b241e; --muted:#52605a; --surface:#eef5ee; --line:#d9e4da;
+  --hero-overlay:rgba(6,42,22,.80);
+  --font-head:"Poppins",system-ui,sans-serif; --font-body:"Inter",system-ui,sans-serif;
+}

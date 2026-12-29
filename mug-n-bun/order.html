@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Online | Mug-N-Bun</title>
+<meta name="description" content="Order Mug-N-Bun online — tenderloins, root beer, and rings, ready at your car.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hbar">
+<a class="logo" href="index.html">Mug-N-Bun<small>Carhop Drive-In &amp;middot; Indianapolis</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="callbtn" href="tel:+13172445669">(317) 244-5669</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Online ordering</div>
+<h1>Order ahead. <em>Roll in. Eat.</em></h1>
+<p class="lede">Your current site rents the menu from a template company. This ordering runs on Mug-N-Bun's own website — pick your items, send it in, and we'll take it from there.</p>
+<div class="cta-row"><a class="btn btn-accent" href="tel:+13172445669">Call Instead: (317) 244-5669</a><a class="btn btn-ghost" href="menu.html">See the Menu</a></div>
+<div class="chips"><span class="chip">Own-site ordering</span><span class="chip">No app middleman</span><span class="chip">Carhop pickup</span></div>
+</div></div><section><div class="wrap"><h2 class="sec">Start <em>your order</em></h2><div id="orderbox"><div class="orow"><div><div class="nm">Breaded Tenderloin Sandwich</div><div class="ds">The huge one — wider than the bun</div></div>
+<div class="qty"><button type="button" onclick="chQty(0,-1)">&minus;</button><span class="qv" id="q0">0</span><button type="button" onclick="chQty(0,1)">+</button></div></div><div class="orow"><div><div class="nm">Homemade Root Beer</div><div class="ds">Made here, served frosty</div></div>
+<div class="qty"><button type="button" onclick="chQty(1,-1)">&minus;</button><span class="qv" id="q1">0</span><button type="button" onclick="chQty(1,1)">+</button></div></div><div class="orow"><div><div class="nm">Hand-Dipped Onion Rings</div><div class="ds">Done the slow way</div></div>
+<div class="qty"><button type="button" onclick="chQty(2,-1)">&minus;</button><span class="qv" id="q2">0</span><button type="button" onclick="chQty(2,1)">+</button></div></div><div class="orow"><div><div class="nm">Drive-In Classics</div><div class="ds">The rest of the board — tell us in the notes</div></div>
+<div class="qty"><button type="button" onclick="chQty(3,-1)">&minus;</button><span class="qv" id="q3">0</span><button type="button" onclick="chQty(3,1)">+</button></div></div>
+<p style="font-family:Arial,sans-serif;margin:16px 0"><b>Items in your order: <span id="ocount">0</span></b></p>
+<form class="demo">
+<label>Your name</label><input required type="text" placeholder="Name for the order">
+<label>Phone</label><input required type="tel" placeholder="We'll call to confirm">
+<label>Pickup time</label><input type="text" placeholder="e.g. Tonight at 6:30">
+<label>Notes</label><textarea rows="3" placeholder="Allergies, extra napkins, it's in the notes — not in a Facebook thread."></textarea>
+<button type="submit">Send Order</button>
+<div class="thanks"><b>Order sent.</b> On the live site this lands at the counter — no third-party app taking a cut, no DM thread to lose it in.</div>
+<p class="formnote">Prices confirmed at the window. On the live site, the full menu with prices loads here.</p>
+</form></div>
+<script>
+function chQty(id, d){var el=document.getElementById('q'+id);var v=parseInt(el.textContent)+d;if(v<0)v=0;el.textContent=v;tally();}
+function tally(){var n=0;document.querySelectorAll('.qv').forEach(function(e){n+=parseInt(e.textContent);});document.getElementById('ocount').textContent=n;}
+</script></div></section><section class="alt"><div class="wrap"><h2 class="sec">Clip it. <em>Show it.</em></h2>
+<p class="sub">A coupon that lives on the restaurant's own website — screenshot it or tap to copy the code.</p>
+<div class="coupon"><div class="off">Free root beer</div>
+<div style="flex:1;min-width:220px">A homemade root beer on us with any tenderloin sandwich when you order online and show this coupon. One per car.</div>
+<div><span class="code">MUGN-ROOTBEER</span><br><br><button class="clipbtn" onclick="clipCoupon(this,'MUGN-ROOTBEER')">Clip Coupon</button></div></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div><b>Mug-N-Bun</b><br>5211 W 10th St, Indianapolis, IN 46224<br>(317) 244-5669</div>
+<div>Carhop service — park &amp; flip on your lights<br>Homemade root beer, made here</div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Mug-N-Bun — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
+</footer>
+<div class="callbar"><a href="tel:+13172445669">&#128222; Call (317) 244-5669</a><a class="alt" href="order.html">Order Online</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+</script>
+</body>
+</html>

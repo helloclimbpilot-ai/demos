@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Cowan Drugs — Lebanon, IN</title>
+<meta name="description" content="Photos of Cowan Drugs and The Cubbard lunch counter in Lebanon, Indiana — the storefront, the counter, and the food.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>Family-owned pharmacy</b> &middot; Downtown Lebanon, on the square</span><span>Pharmacy (765) 482-0180 &middot; The Cubbard (765) 859-3267</span></div></div>
+<header class="site"><div class="hbar">
+<a class="brandlock" href="index.html"><img src="assets/img/logo.svg" alt="Cowan Drugs logo — burgundy wordmark with gold cross"><span class="bt">Cowan Drugs<small>Lebanon, Indiana</small></span></a>
+<nav class="main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="the-cubbard.html">The Cubbard</a><a href="about.html">About</a><a href="gallery.html" class=active>Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="callbtn" href="tel:+17654820180">(765) 482-0180</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehero"><div class="wrap"><h1>The store, the counter, the food</h1><p>Real photos of Cowan Drugs and The Cubbard — the way Lebanon sees them every day.</p></div></section>
+<section><div class="wrap">
+<div class="gslider"><img id="gsImg" src="assets/img/storefront-front.jpg" alt="Gallery photo"><button class="gsbtn prev" id="gsPrev" aria-label="Previous photo">&#8249;</button><button class="gsbtn next" id="gsNext" aria-label="Next photo">&#8250;</button><div class="gsbar"><div><b id="gsB">The storefront</b><br><span id="gsC">Cowan Drugs on North Lebanon Street.</span></div><span class="gscount" id="gsN">1 / 6</span></div></div>
+<div class="gal"><figure><img src="assets/img/storefront-front.jpg" alt="The storefront — Cowan Drugs on North Lebanon Street — the red awning reads Gifts · Hallmark Cards · Restaurant · Prescriptions." loading="lazy"><figcaption><b>The storefront</b><span>Cowan Drugs on North Lebanon Street — the red awning reads Gifts · Hallmark Cards · Restaurant · Prescriptions.</span></figcaption></figure><figure><img src="assets/img/storefront-wall-sign.jpg" alt="The painted wall sign — "Cowans Cubbard — Breakfast · Lunch — A Good Place to Eat," painted on the building itself." loading="lazy"><figcaption><b>The painted wall sign</b><span>"Cowans Cubbard — Breakfast · Lunch — A Good Place to Eat," painted on the building itself.</span></figcaption></figure><figure><img src="assets/img/cubbard-counter.jpg" alt="The Cubbard counter — Stools, wood paneling, and the Boiler Up sign — lunch in the back of the drugstore." loading="lazy"><figcaption><b>The Cubbard counter</b><span>Stools, wood paneling, and the Boiler Up sign — lunch in the back of the drugstore.</span></figcaption></figure><figure><img src="assets/img/cubbard-tenderloin-gravy.jpg" alt="Tenderloin & gravy — The hand-breaded tenderloin, smothered in sausage gravy." loading="lazy"><figcaption><b>Tenderloin & gravy</b><span>The hand-breaded tenderloin, smothered in sausage gravy.</span></figcaption></figure><figure><img src="assets/img/cubbard-plate-1.jpg" alt="A lunch plate — One of the daily plates at The Cubbard." loading="lazy"><figcaption><b>A lunch plate</b><span>One of the daily plates at The Cubbard.</span></figcaption></figure><figure><img src="assets/img/cubbard-sandwich.jpg" alt="From the grill — A Cubbard sandwich, stacked and ready." loading="lazy"><figcaption><b>From the grill</b><span>A Cubbard sandwich, stacked and ready.</span></figcaption></figure><figure><img src="assets/img/cubbard-chef-salad.jpg" alt="Chef salad — Fresh from The Cubbard kitchen." loading="lazy"><figcaption><b>Chef salad</b><span>Fresh from The Cubbard kitchen.</span></figcaption></figure><figure><img src="assets/img/cubbard-specials.jpg" alt="Daily specials — The board changes — the specials are why regulars call ahead." loading="lazy"><figcaption><b>Daily specials</b><span>The board changes — the specials are why regulars call ahead.</span></figcaption></figure><figure><img src="assets/img/cubbard-bakery-case.jpg" alt="The bakery case — Cinnamon rolls, cheesecake, and pie." loading="lazy"><figcaption><b>The bakery case</b><span>Cinnamon rolls, cheesecake, and pie.</span></figcaption></figure><figure><img src="assets/img/cubbard-desserts.jpg" alt="S'mores cups — Save room. Seriously." loading="lazy"><figcaption><b>S'mores cups</b><span>Save room. Seriously.</span></figcaption></figure></div>
+</div></section>
+<script>
+var GS=[{s:'assets/img/storefront-front.jpg',b:'The storefront',c:'Cowan Drugs on North Lebanon Street — the red awning reads Gifts · Hallmark Cards · Restaurant · Prescriptions.'},{s:'assets/img/storefront-wall-sign.jpg',b:'The painted wall sign',c:'"Cowans Cubbard — Breakfast · Lunch — A Good Place to Eat," painted on the building itself.'},{s:'assets/img/cubbard-counter.jpg',b:'The Cubbard counter',c:'Stools, wood paneling, and the Boiler Up sign — lunch in the back of the drugstore.'},{s:'assets/img/cubbard-tenderloin-gravy.jpg',b:'Tenderloin & gravy',c:'The hand-breaded tenderloin, smothered in sausage gravy.'},{s:'assets/img/cubbard-plate-1.jpg',b:'A lunch plate',c:'One of the daily plates at The Cubbard.'},{s:'assets/img/cubbard-sandwich.jpg',b:'From the grill',c:'A Cubbard sandwich, stacked and ready.'}];var gi=0;
+function gsShow(n){gi=(n+GS.length)%GS.length;document.getElementById('gsImg').src=GS[gi].s;document.getElementById('gsB').textContent=GS[gi].b;document.getElementById('gsC').textContent=GS[gi].c;document.getElementById('gsN').textContent=(gi+1)+' / '+GS.length;}
+document.getElementById('gsPrev').addEventListener('click',function(){gsShow(gi-1);});
+document.getElementById('gsNext').addEventListener('click',function(){gsShow(gi+1);});
+setInterval(function(){gsShow(gi+1);},6000);
+</script>
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><div class="foot-brand"><img src="assets/img/logo.svg" alt="Cowan Drugs logo"></div><p>Lebanon's family-owned pharmacy on the downtown square — prescriptions filled by people who know your name, and The Cubbard lunch counter in the back, serving since 1969.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="the-cubbard.html">The Cubbard</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Good to know</h4><ul><li>Drive-up window</li><li>Local delivery</li><li>Immunizations in store</li><li>Second store: Parkside Pharmacy, 1639 N Lebanon St</li></ul></div>
+<div><h4>Contact</h4><ul><li><a href="tel:+17654820180">(765) 482-0180</a> (Pharmacy)</li><li><a href="tel:+17658593267">(765) 859-3267</a> (The Cubbard)</li><li>112 N Lebanon St, Lebanon, IN 46052</li><li>Mon–Fri 8 AM–7 PM &middot; Sat 8 AM–2 PM &middot; Sun Closed</li></ul></div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Cowan Drugs — a demonstration of a proposed website, not the business's live site. Facts and photos shown come from the business's own public listings and pages. &copy; 2026 ClimbPilot.</div>
+<div class="foot-bottom"><span>&copy; 2026 Cowan Drugs</span><span>Pharmacy &middot; The Cubbard &middot; Lebanon, Indiana</span></div>
+</div></footer>
+<div class="callbar"><a href="tel:+17654820180">&#128222; Call (765) 482-0180</a><a class="alt" href="refills.html">Request a Refill</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+</script>
+</body>
+</html>

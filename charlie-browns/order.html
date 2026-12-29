@@ -3,50 +3,71 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Order Online | Charlie Brown&#x27;s Pancake &amp; Steak House</title>
-<meta name="description" content="Order Charlie Brown&#x27;s online — breakfast and lunch pickup in Speedway, IN.">
+<title>Order Online | Charlie Brown&#x27;s</title>
+<meta name="description" content="Order Charlie Brown&#x27;s online for pickup — real items, real prices, live total.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Playball&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>&#9733; Breakfast &amp; Lunch Daily</b> &middot; 1038 N Main St, Speedway — two blocks from the IMS</span><span>Open 7 AM &ndash; 2 PM &middot; (317) 243-2502</span></div></div>
 <header class="site"><div class="hbar">
-<a class="logo" href="index.html">Charlie Brown&#x27;s Pancake &amp; Steak House<small>Speedway, Indiana</small></a>
+<a class="brandlock" href="index.html"><img src="assets/img/logo.png" alt="Charlie Brown&#x27;s logo — black script with gold shadow, Pancake &amp; Steakhouse"><span class="bt">Charlie Brown&rsquo;s<small>Pancake &amp; Steak House &middot; Speedway</small></span></a>
 <nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="callbtn" href="tel:+13172432502">(317) 243-2502</a></nav>
 </div></header>
-<div class="hero"><div class="wrap">
-<div class="kicker">Online ordering</div>
-<h1>Skip the race-morning <em>line.</em></h1>
-<p class="lede">On a normal morning, walk in. On a race morning, you'll be glad ordering lives on the restaurant's own site — pick your items, send it in, and breakfast is working when you arrive.</p>
-<div class="cta-row"><a class="btn btn-accent" href="tel:+13172432502">Call Instead: (317) 243-2502</a><a class="btn btn-ghost" href="menu.html">See the Menu</a></div>
-<div class="chips"><span class="chip">Own-site ordering</span><span class="chip">Breakfast rush ready</span><span class="chip">Open 7–2 daily</span></div>
-</div></div><section><div class="wrap"><h2 class="sec">Start <em>your order</em></h2><div id="orderbox"><div class="orow"><div><div class="nm">Pancakes</div><div class="ds">The name on the sign — the plate to start with</div></div>
-<div class="qty"><button type="button" onclick="chQty(0,-1)">&minus;</button><span class="qv" id="q0">0</span><button type="button" onclick="chQty(0,1)">+</button></div></div><div class="orow"><div><div class="nm">Full Breakfast</div><div class="ds">The morning board, your way — details in the notes</div></div>
-<div class="qty"><button type="button" onclick="chQty(1,-1)">&minus;</button><span class="qv" id="q1">0</span><button type="button" onclick="chQty(1,1)">+</button></div></div><div class="orow"><div><div class="nm">Steak & Lunch Plates</div><div class="ds">The steak-house half of the menu</div></div>
-<div class="qty"><button type="button" onclick="chQty(2,-1)">&minus;</button><span class="qv" id="q2">0</span><button type="button" onclick="chQty(2,1)">+</button></div></div><div class="orow"><div><div class="nm">Coffee & Drinks</div><div class="ds">Fuel for a day at the track</div></div>
-<div class="qty"><button type="button" onclick="chQty(3,-1)">&minus;</button><span class="qv" id="q3">0</span><button type="button" onclick="chQty(3,1)">+</button></div></div>
-<p style="font-family:Arial,sans-serif;margin:16px 0"><b>Items in your order: <span id="ocount">0</span></b></p>
-<form class="demo">
-<label>Your name</label><input required type="text" placeholder="Name for the order">
-<label>Phone</label><input required type="tel" placeholder="We'll call to confirm">
-<label>Pickup time</label><input type="text" placeholder="e.g. Tonight at 6:30">
-<label>Notes</label><textarea rows="3" placeholder="Allergies, extra napkins, it's in the notes — not in a Facebook thread."></textarea>
-<button type="submit">Send Order</button>
-<div class="thanks"><b>Order sent.</b> On the live site this lands at the counter — no third-party app taking a cut, no DM thread to lose it in.</div>
-<p class="formnote">Prices confirmed at pickup. On the live site, the full menu with prices loads here.</p>
-</form></div>
-<script>
-function chQty(id, d){var el=document.getElementById('q'+id);var v=parseInt(el.textContent)+d;if(v<0)v=0;el.textContent=v;tally();}
-function tally(){var n=0;document.querySelectorAll('.qv').forEach(function(e){n+=parseInt(e.textContent);});document.getElementById('ocount').textContent=n;}
-</script></div></section>
+<main id="main">
+<section class="pagehero" style="padding-top:52px"><img class="bgimg" src="assets/img/tenders.jpg" alt=""><div class="wrap"><h1>Order Online</h1><p>Ordering on the restaurant's own site — pick your items, watch the real total add up, and breakfast is working when you arrive.</p></div></section>
+<section class=""><div class="wrap"><div class="split" style="align-items:start"><div><form class="demo"><h3 style="font-family:var(--disp);font-size:1.3rem;margin-bottom:4px">Start your order</h3>
+<p style="color:var(--muted);font-size:.93rem">Real items, real menu prices — the total adds up as you go.</p>
+<div class="orow" data-price="4.69"><div class="nm"><b>Country Pancakes (2 pc)</b><span>Malt &amp; vanilla buttermilk batter</span></div><span class="op">$4.69</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="8.39"><div class="nm"><b>Basic Breakfast</b><span>Meat, 2 eggs, hashbrowns, toast/pancakes/waffle</span></div><span class="op">$8.39</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="14.69"><div class="nm"><b>Kiss the Bricks Omelet</b><span>Steak, peppers, onions, cheddar jack</span></div><span class="op">$14.69</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="10.99"><div class="nm"><b>Larry's Haystack</b><span>Sausage, eggs, hashbrowns, sourdough, gravy</span></div><span class="op">$10.99</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="10.99"><div class="nm"><b>Charlie's Chicken Tenders</b><span>4 hand-breaded tenders, fries, slaw</span></div><span class="op">$10.99</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="10.49"><div class="nm"><b>Charlie Brown Burger</b><span>Half-pound, chopped onions, grilled bun</span></div><span class="op">$10.49</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<div class="orow" data-price="4.59"><div class="nm"><b>Root Beer Float</b><span>For the ride home</span></div><span class="op">$4.59</span><div class="qty"><button type="button" onclick="chQty(this,-1)" aria-label="Remove one">&minus;</button><span class="qv">0</span><button type="button" onclick="chQty(this,1)" aria-label="Add one">+</button></div></div>
+<p style="margin-top:16px"><b>Items: <span id="tally">0</span> &middot; Total: <span id="sumTotal">$0.00</span></b></p>
+<label>Your name</label><input type="text" required>
+<label>Phone</label><input type="text" required>
+<label>Pickup time</label><input type="text">
+<label>Notes</label><textarea rows="3"></textarea>
+<button class="btn btn-brand" type="submit" style="margin-top:18px;width:100%">Send Order</button>
+<div class="thanks"><b>Order sent.</b> On the live site this lands at the counter — no third-party app taking a cut, no DM thread to lose it in.</div></form></div><div><div class="fact"><h3>The essentials</h3><ul>
+<li><b>Hours:</b> 7 AM – 2 PM, daily</li>
+<li><b>Where:</b> 1038 N Main St, Speedway, IN 46224 — two blocks from the IMS</li>
+<li><b>Phone:</b> (317) 243-2502</li>
+<li><b>Email:</b> charliebrownspancake@aol.com</li>
+<li><b>Rating:</b> 4.6&#9733; from 475 reviews</li>
+<li><b>Also:</b> catering &amp; parties — ask us</li></ul></div><div style="height:18px"></div><div class="widget"><h3>Race-morning rule</h3><p style="color:var(--muted)">In May, the line is out the door by 9. Order ahead here, walk in, and your plate is already on the pass. That's what this page is for.</p></div></div></div></div></section>
+</main>
 <footer class="site"><div class="wrap">
-<div><b>Charlie Brown&#x27;s Pancake &amp; Steak House</b><br>1038 N Main St, Speedway, IN 46224<br>(317) 243-2502</div>
-<div>Open daily 7 AM&ndash;2 PM<br>Two blocks from the Indianapolis Motor Speedway</div>
+<div class="foot-grid">
+<div><div class="foot-brand"><img src="assets/img/logo.png" alt="Charlie Brown&#x27;s logo — black script with gold shadow, Pancake &amp; Steakhouse"></div><p>Speedway's racing-memorabilia diner — scratch-cooked breakfast and lunch two blocks from the Indianapolis Motor Speedway, in a room that's part restaurant, part museum.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html">Order Online</a></li><li><a href="about.html">About</a></li><li><a href="gallery.html">Gallery</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Good to know</h4><ul><li><li>Open daily 7 AM – 2 PM</li></li><li><li>Two blocks from the IMS</li></li><li><li>Catering &amp; parties</li></li><li><li>Scratch cooking, locally sourced</li></li></ul></div>
+<div><h4>Contact</h4><ul><li>1038 N Main St<br>Speedway, IN 46224</li><li><a href="tel:+13172432502">(317) 243-2502</a></li><li><a href="mailto:charliebrownspancake@aol.com">charliebrownspancake@aol.com</a></li></ul></div>
 </div>
-<div class="fineprint">Demo preview built by ClimbPilot for Charlie Brown&#x27;s Pancake &amp; Steak House — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
-</footer>
+<div class="fineprint">Demo preview built by ClimbPilot for Charlie Brown's Pancake &amp; Steak House — a demonstration of a proposed website, not the business's live site. Facts, photos, and menu details shown come from the business's own public listings and pages. &copy; 2026 ClimbPilot.</div>
+<div class="foot-bottom"><span>&copy; 2026 Charlie Brown's Pancake &amp; Steak House</span><span>Pancakes &middot; Steaks &middot; Speedway, Indiana</span></div>
+</div></footer>
 <div class="callbar"><a href="tel:+13172432502">&#128222; Call (317) 243-2502</a><a class="alt" href="order.html">Order Online</a></div>
 <script>
 document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
 function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+
+function chQty(btn,d){var row=btn.closest('.orow');var q=row.querySelector('.qv');var v=Math.max(0,parseInt(q.textContent)+d);q.textContent=v;tally();}
+function tally(){var n=0,t=0;document.querySelectorAll('.orow').forEach(function(r){var q=parseInt(r.querySelector('.qv').textContent);n+=q;t+=q*parseFloat(r.dataset.price||0);});var e=document.getElementById('tally');if(e){e.textContent=n;}var s=document.getElementById('sumTotal');if(s){s.textContent='$'+t.toFixed(2);}}
+
+var BASE=8.19;
+function omeletCalc(){var t=BASE;var parts=['Build-Your-Own Omelet — $8.19 base (hashbrowns + toast, pancakes, or a waffle)'];
+document.querySelectorAll('.om-opt:checked').forEach(function(c){t+=parseFloat(c.dataset.price);parts.push(c.dataset.name+' +$'+parseFloat(c.dataset.price).toFixed(2));});
+document.getElementById('omTotal').textContent='$'+t.toFixed(2);
+document.getElementById('omSummary').innerHTML=parts.join('<br>');}
+document.querySelectorAll('.om-opt').forEach(function(c){c.addEventListener('change',omeletCalc);});
+if(document.getElementById('omTotal')){omeletCalc();}
+
 </script>
 </body>
 </html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule Service Online | Dutton Plumbing, Inc.</title>
+<meta name="description" content="Schedule Dutton Plumbing online — real intake that reaches the crew, or call Northside (317) 938-8969 / South Side (812) 447-7881.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hbar">
+<a class="logo" href="index.html">Dutton Plumbing, Inc.<small>Central &amp; Southern Indiana</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="services.html">Services</a><a href="about.html">About</a><a href="gallery.html">Our Work</a><a href="reviews.html">Reviews</a><a href="contact.html" class="active">Schedule</a><a class="callbtn" href="tel:+13179388969">(317) 938-8969</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Schedule service</div>
+<h1>Book it online. <em>We take it from there.</em></h1>
+<p class="lede">The old site's form went nowhere in particular. This intake captures the job, the town, and the urgency — and routes it to the right dispatch line. Prefer to talk? Both numbers are one tap away.</p>
+<div class="cta-row"><a class="btn btn-accent" href="tel:+13179388969">Call Northside</a><a class="btn btn-ghost" href="tel:+18124477881">Call South Side</a></div>
+<div class="chips"><span class="chip"><b>24/7</b> emergency</span><span class="chip">Northside (317) 938-8969</span><span class="chip">South Side (812) 447-7881</span></div>
+</div></div><section><div class="wrap"><div class="split">
+<div><h2 class="sec">Request <em>service</em></h2>
+<form class="demo" id="sched">
+<label>Your name</label><input required type="text" placeholder="Full name">
+<label>Phone</label><input required type="tel" placeholder="Best number to reach you">
+<label>Town / city</label><input type="text" placeholder="e.g. Greenwood, Avon, Bloomington">
+<label>What do you need?</label>
+<select><option>Emergency — water running / no water</option><option>Water heater</option><option>Kitchen or bathroom plumbing</option><option>Faucet or fixture</option><option>Slab leak</option><option>Inspection / maintenance</option><option>Well pump or pressure tank</option><option>Something else</option></select>
+<label>Preferred day &amp; time</label><input type="text" placeholder="e.g. Tomorrow morning, or ASAP">
+<label>Anything we should know?</label><textarea rows="4" placeholder="Where's the problem, how long has it been going on, anything the crew should bring?"></textarea>
+<button type="submit">Send Scheduling Request</button>
+<div class="thanks"><b>Request received.</b> On the live site this goes straight to the Dutton Plumbing dispatch line for your territory — expect a call back to confirm your slot.</div>
+<p class="formnote">Emergency right now? Skip the form — call (317) 938-8969 (Northside) or (812) 447-7881 (South Side).</p>
+</form></div>
+<div class="fact"><h3>Reach us directly</h3><ul>
+<li><b>Northside:</b> (317) 938-8969</li>
+<li><b>South Side:</b> (812) 447-7881</li>
+<li><b>Email:</b> duttonplumbinginc@outlook.com</li>
+<li><b>Based:</b> Whiteland, IN 46184</li>
+<li><b>Hours:</b> 24/7 emergency service</li>
+<li><b>Area:</b> Indianapolis, Carmel, Zionsville, Westfield, Avon, Greenwood, Franklin &amp; ~28 Central/Southern Indiana towns</li></ul></div>
+</div></div></section>
+<footer class="site"><div class="wrap">
+<div><b>Dutton Plumbing, Inc.</b><br>Whiteland, IN 46184<br>(317) 938-8969<br>South Side: (812) 447-7881</div>
+<div>24/7 emergency plumbing<br>Northside (317) 938-8969 &middot; South Side (812) 447-7881<br>duttonplumbinginc@outlook.com</div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Dutton Plumbing, Inc. — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
+</footer>
+<div class="callbar"><a href="tel:+13179388969">&#128222; Call (317) 938-8969</a><a class="alt" href="contact.html">Schedule Online</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+</script>
+</body>
+</html>

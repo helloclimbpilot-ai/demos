@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Directions | Mug-N-Bun</title>
+<meta name="description" content="Contact Mug-N-Bun — 5211 W 10th St, Indianapolis. Call (317) 244-5669 or email jaywatson10@yahoo.com.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hbar">
+<a class="logo" href="index.html">Mug-N-Bun<small>Carhop Drive-In &amp;middot; Indianapolis</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html" class="active">Contact</a><a class="callbtn" href="tel:+13172445669">(317) 244-5669</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Contact</div>
+<h1>On W 10th, <em>where it's always been.</em></h1>
+<p class="lede">5211 W 10th Street, Indianapolis — pull in, park, and flip your lights. Questions first? Call or send a message.</p>
+<div class="cta-row"><a class="btn btn-accent" href="order.html">Order Online</a><a class="btn btn-ghost" href="tel:+13172445669">Call (317) 244-5669</a></div>
+<div class="chips"><span class="chip">(317) 244-5669</span><span class="chip">jaywatson10@yahoo.com</span><span class="chip">5211 W 10th St</span></div>
+</div></div><section><div class="wrap"><div class="split">
+<div><h2 class="sec">Send a <em>message</em></h2>
+<form class="demo">
+<label>Your name</label><input required type="text" placeholder="Full name">
+<label>Phone or email</label><input required type="text" placeholder="How do we reach you?">
+<label>Message</label><textarea rows="4" placeholder="Big group rolling in, a question about the menu, a memory from the lot — send it."></textarea>
+<button type="submit">Send Message</button>
+<div class="thanks"><b>Message sent.</b> On the live site this reaches Mug-N-Bun directly.</div>
+</form></div>
+<div class="fact"><h3>The details</h3><ul>
+<li><b>Address:</b> 5211 W 10th St, Indianapolis, IN 46224</li>
+<li><b>Phone:</b> (317) 244-5669</li>
+<li><b>Email:</b> jaywatson10@yahoo.com</li>
+<li><b>Service:</b> Carhop drive-in — park &amp; flip on your lights</li>
+<li><b>Rating:</b> 4.5&#9733; from 3,523 reviews</li></ul></div>
+</div></div></section>
+<footer class="site"><div class="wrap">
+<div><b>Mug-N-Bun</b><br>5211 W 10th St, Indianapolis, IN 46224<br>(317) 244-5669</div>
+<div>Carhop service — park &amp; flip on your lights<br>Homemade root beer, made here</div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Mug-N-Bun — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
+</footer>
+<div class="callbar"><a href="tel:+13172445669">&#128222; Call (317) 244-5669</a><a class="alt" href="order.html">Order Online</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+</script>
+</body>
+</html>

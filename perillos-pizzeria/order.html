@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Order Online | Perillo&#x27;s Pizzeria</title>
+<meta name="description" content="Order Perillo&#x27;s Pizzeria online for pickup — no app, no Facebook messages, no phone tag.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hbar">
+<a class="logo" href="index.html">Perillo&#x27;s Pizzeria<small>North Salem, Indiana</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html" class="active">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="callbtn" href="tel:+17656764171">(765) 676-4171</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Online ordering</div>
+<h1>Order here. <em>Not in a DM thread.</em></h1>
+<p class="lede">Until now, ordering ahead meant a phone call or a Facebook message that might get seen. Pick your items, send the order, and we'll have it working — pay at pickup, cash or check, same as always.</p>
+<div class="cta-row"><a class="btn btn-accent" href="tel:+17656764171">Call Instead: (765) 676-4171</a><a class="btn btn-ghost" href="menu.html">See the Menu</a></div>
+<div class="chips"><span class="chip">No third-party app cut</span><span class="chip">Pay at pickup</span><span class="chip">Cash & check</span></div>
+</div></div><section><div class="wrap"><h2 class="sec">Start <em>your order</em></h2><div id="orderbox"><div class="orow"><div><div class="nm">18-Inch NY-Style Pizza</div><div class="ds">The house pie — build it how you like it in the notes</div></div>
+<div class="qty"><button type="button" onclick="chQty(0,-1)">&minus;</button><span class="qv" id="q0">0</span><button type="button" onclick="chQty(0,1)">+</button></div></div><div class="orow"><div><div class="nm">Stromboli</div><div class="ds">Folded and stuffed to order</div></div>
+<div class="qty"><button type="button" onclick="chQty(1,-1)">&minus;</button><span class="qv" id="q1">0</span><button type="button" onclick="chQty(1,1)">+</button></div></div><div class="orow"><div><div class="nm">Calzone</div><div class="ds">The other folded classic</div></div>
+<div class="qty"><button type="button" onclick="chQty(2,-1)">&minus;</button><span class="qv" id="q2">0</span><button type="button" onclick="chQty(2,1)">+</button></div></div><div class="orow"><div><div class="nm">Garlic Rolls</div><div class="ds">The review-famous side — add them</div></div>
+<div class="qty"><button type="button" onclick="chQty(3,-1)">&minus;</button><span class="qv" id="q3">0</span><button type="button" onclick="chQty(3,1)">+</button></div></div>
+<p style="font-family:Arial,sans-serif;margin:16px 0"><b>Items in your order: <span id="ocount">0</span></b></p>
+<form class="demo">
+<label>Your name</label><input required type="text" placeholder="Name for the order">
+<label>Phone</label><input required type="tel" placeholder="We'll call to confirm">
+<label>Pickup time</label><input type="text" placeholder="e.g. Tonight at 6:30">
+<label>Notes</label><textarea rows="3" placeholder="Allergies, extra napkins, it's in the notes — not in a Facebook thread."></textarea>
+<button type="submit">Send Order</button>
+<div class="thanks"><b>Order sent.</b> On the live site this lands at the counter — no third-party app taking a cut, no DM thread to lose it in.</div>
+<p class="formnote">Prices confirmed at pickup — Perillo's is cash &amp; check only. On the live site, the full menu with prices loads here.</p>
+</form></div>
+<script>
+function chQty(id, d){var el=document.getElementById('q'+id);var v=parseInt(el.textContent)+d;if(v<0)v=0;el.textContent=v;tally();}
+function tally(){var n=0;document.querySelectorAll('.qv').forEach(function(e){n+=parseInt(e.textContent);});document.getElementById('ocount').textContent=n;}
+</script></div></section><section class="alt"><div class="wrap"><h2 class="sec">Clip it. <em>Show it.</em></h2>
+<p class="sub">A coupon that lives on the restaurant's own website — screenshot it or tap to copy the code.</p>
+<div class="coupon"><div class="off">Free garlic rolls</div>
+<div style="flex:1;min-width:220px">With any 18-inch pie when you order online and show this coupon at pickup. One per order.</div>
+<div><span class="code">PERILLOS-ROLLS</span><br><br><button class="clipbtn" onclick="clipCoupon(this,'PERILLOS-ROLLS')">Clip Coupon</button></div></div>
+</div></section>
+<footer class="site"><div class="wrap">
+<div><b>Perillo&#x27;s Pizzeria</b><br>5 S Broadway St, North Salem, IN 46165<br>(765) 676-4171</div>
+<div>Cash &amp; check only &middot; No reservations<br>Find us on Facebook — nearly 14,000 followers strong</div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Perillo&#x27;s Pizzeria — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
+</footer>
+<div class="callbar"><a href="tel:+17656764171">&#128222; Call (765) 676-4171</a><a class="alt" href="order.html">Order Online</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+</script>
+</body>
+</html>

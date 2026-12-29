@@ -475,3 +475,7 @@ nav.main a.socbtn:hover{filter:brightness(1.07)}
   
 
 .bb .finished-rock{animation-name:bb-rock;}
+
+/* Phone usability override (site-level, appended last): builder inputs at 16px so iOS Safari does not auto-zoom on focus; canvas scales to its column. Math core untouched. */
+.bb input[type=number], .bb input[type=text], .bb input[type=email], .bb input[type=tel], .bb select, .bb textarea{font-size:16px;}
+.bb canvas{max-width:100%;height:auto;}

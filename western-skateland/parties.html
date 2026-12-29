@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Parties & Private Rentals | Western Skateland, Bloomington IN</title>
+<meta name="description" content="Build your Western Skateland party: reserved party tables from $20, or rent the whole rink for up to 100 guests for $500. Real published prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/img/logo.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar"><div class="wrap"><span><b>Western Skateland</b> &middot; 930 W 17th St, Bloomington, IN 47404</span><span>(812) 327-4474 &middot; westernskateland@gmail.com</span></div></div>
+<header class="site"><div class="hbar">
+<a class="brandlock" href="index.html"><img src="assets/img/logo.png" alt="Western Skateland logo — the rink's own retro sign logo from westernskateland.com"><span class="bt">Western Skateland<small>Roller Skating &middot; Bloomington, Indiana</small></span></a>
+<nav class="main"><a href="index.html">Home</a><a href="sessions.html">Skate Sessions</a><a href="parties.html" class="active">Parties</a><a href="groups.html">Groups & Fundraisers</a><a href="memberships.html">Memberships</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a><a class="socbtn" href="social-pitch.html">See your social media</a><a class="callbtn" href="tel:+18123274474">(812) 327-4474</a></nav>
+</div></header>
+<main id="main">
+<section class="pagehero"><img class="bgimg" src="assets/img/iu-2.jpg" alt="" aria-hidden="true"><div class="wrap"><h1>Parties & Private Rentals</h1><p>Reserved party tables at open skate — or the whole rink to yourselves. Build yours below with our real, published prices.</p></div></section>
+<section><div class="wrap"><div class="split" style="align-items:start"><div>
+<span class="kick">Party builder</span><h2 class="sec">Count your skaters. <em>See your price.</em></h2>
+<p class="sub" style="margin-bottom:16px">Every package includes a reserved party area with seating for 12&ndash;15, plus admission and skate rental for the skaters in the package. Bring a guest list — you're only charged for the people who attend. Off-skates supervising parents and babies/toddlers are free. Outside food, drinks, and decorations are welcome, and the snack bar is open too.</p>
+<div class="widget"><h3>Build your party</h3>
+<label for="pkg" style="font-weight:600;font-size:.92rem;display:block;margin:12px 0 6px">1 &middot; Pick your package</label>
+<select id="pkg">
+<option value="tue">Tuesday Party Package — $20 (10 skaters included, extra skaters $2)</option>
+<option value="thufri">Thursday or Friday Party Package — $50 (10 skaters included, extra skaters $5)</option>
+<option value="sat">Saturday Party Package — $50 (5 skaters included, extra skaters $10)</option>
+<option value="private">Private Rink Rental — $500 flat (up to 100 guests)</option>
+</select>
+<label for="skaters" style="font-weight:600;font-size:.92rem;display:block;margin:14px 0 6px">2 &middot; How many skaters?</label>
+<input type="number" id="skaters" min="1" max="300" value="12">
+<label for="plen" style="font-weight:600;font-size:.92rem;display:block;margin:14px 0 6px">3 &middot; Party length</label>
+<select id="plen"><option>Standard session (2 hours)</option><option>Longer — we'll confirm timing with you</option></select>
+<p style="font-weight:600;font-size:.92rem;margin:14px 0 6px">4 &middot; Add-ons</p>
+<div class="checks">
+<label><input type="checkbox" class="addon" value="Snack bar tab for the party"> Snack bar tab <span class="addon-note">(we'll quote it)</span></label>
+<label><input type="checkbox" class="addon" value="Extra reserved seating area"> Extra reserved seating <span class="addon-note">(we'll quote it)</span></label>
+</div>
+<p class="addon-note" id="privnote" style="display:none">Private rentals include admission &amp; skate rental, unlimited ice and soft drinks, Skate Mates, the bouncy house, and your choice of music and games — Sundays 1&ndash;3 PM or 7&ndash;9 PM. Planning for over 200 guests? Text (812) 327-4474 to talk it through.</p>
+<div style="margin-top:16px"><span class="big-total" id="total">$24</span><div id="breakdown" style="color:var(--muted);font-size:.95rem"></div></div>
+</div>
+</div>
+<div>
+<span class="kick">Request your date</span><h2 class="sec">Send it <em>to the rink</em></h2>
+<p class="sub" style="margin-bottom:16px">Your party selections attach to the request automatically. Prefer to talk? Call or text (812) 327-4474, or email westernskateland@gmail.com.</p>
+<form class="demo" id="partyform">
+<label for="pname">Your name</label><input id="pname" type="text" required>
+<label for="pphone">Phone</label><input id="pphone" type="text" required>
+<label for="pemail">Email</label><input id="pemail" type="text">
+<label for="pdate">Party date</label><input id="pdate" type="text" placeholder="e.g. Saturday, January 17">
+<label for="pdetails">Your party (filled in by the builder)</label><textarea id="pdetails" rows="5" readonly></textarea>
+<label for="pnotes">Anything else?</label><textarea id="pnotes" rows="3" placeholder="Birthday kid's name and age, theme, questions…"></textarea>
+<button class="btn btn-brand" type="submit" style="margin-top:16px">Request This Party</button>
+<div class="thanks">Thanks! Your party request is in — we'll confirm your date and price by phone or email. Need it faster? Call (812) 327-4474.</div>
+</form>
+<div class="fact" style="margin-top:22px"><h3>The packages, in plain print</h3><ul>
+<li><b>Tuesday:</b> $20 — reserved area, admission + rental for 10 kids; extra skaters $2</li>
+<li><b>Thursday / Friday:</b> $50 — reserved area, admission + rental for 10 kids; extra skaters $5</li>
+<li><b>Saturday:</b> $50 — reserved area, admission + rental for 5 kids; extra skaters $10</li>
+<li><b>Private rental:</b> $500 — the whole rink, up to 100 guests, drinks, Skate Mates &amp; bouncy house included</li>
+</ul></div>
+</div></div></div></section>
+<script src="party.js"></script>
+
+</main>
+<footer class="site"><div class="wrap">
+<div class="foot-grid">
+<div><div class="foot-brand"><img src="assets/img/logo.png" alt="Western Skateland logo"></div><p>Bloomington's roller rink on West 17th Street — all-ages open skate, adult skate nights, Saturday lessons, birthday parties, private rink rentals, and Skate &amp; Donate fundraisers.</p></div>
+<div><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="sessions.html">Skate Sessions</a></li><li><a href="parties.html">Parties</a></li><li><a href="groups.html">Groups &amp; Fundraisers</a></li><li><a href="memberships.html">Memberships</a></li><li><a href="social-pitch.html">Social Media</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+<div><h4>Good to know</h4><ul><li>All-ages skate Tue, Thu &amp; Fri 6&ndash;8 PM</li><li>Saturdays 1&ndash;9 PM, lessons 12&ndash;1 PM</li><li>Adult nights Thu &amp; Fri 9&ndash;11 PM, Sat 10 PM&ndash;1 AM</li><li>Outside food &amp; drinks welcome</li><li>Off-skates supervising parents free</li></ul></div>
+<div><h4>Contact</h4><ul><li>930 W 17th St<br>Bloomington, IN 47404</li><li><a href="tel:+18123274474">(812) 327-4474</a></li><li><a href="mailto:westernskateland@gmail.com">westernskateland@gmail.com</a></li><li>Instagram: @rollerskatebloomington</li></ul></div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Western Skateland — a demonstration of a proposed website, not the business's live site. Facts, photos, and menu details shown come from the business's own public listings and pages. &copy; 2026 ClimbPilot.</div>
+<div class="foot-bottom"><span>&copy; 2026 Western Skateland</span><span>Roller Skating &middot; Bloomington, Indiana</span></div>
+</div></footer>
+<div class="callbar"><a href="tel:+18123274474">&#128222; Call (812) 327-4474</a><a class="alt" href="parties.html">Plan a Party</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();if(window.partyReset)partyReset();});});
+</script>
+</body>
+</html>

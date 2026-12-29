@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact &amp; Directions | Perillo&#x27;s Pizzeria</title>
+<meta name="description" content="Contact Perillo&#x27;s Pizzeria — 5 S Broadway St, North Salem, IN. Call (765) 676-4171 or order online.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="hbar">
+<a class="logo" href="index.html">Perillo&#x27;s Pizzeria<small>North Salem, Indiana</small></a>
+<nav class="main"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="order.html">Order Online</a><a href="about.html">About</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="contact.html" class="active">Contact</a><a class="callbtn" href="tel:+17656764171">(765) 676-4171</a></nav>
+</div></header>
+<div class="hero"><div class="wrap">
+<div class="kicker">Contact</div>
+<h1>Find us on <em>Broadway.</em></h1>
+<p class="lede">5 S Broadway Street, North Salem — or skip the drive-thinking and order ahead online.</p>
+<div class="cta-row"><a class="btn btn-accent" href="order.html">Order Online</a><a class="btn btn-ghost" href="tel:+17656764171">Call (765) 676-4171</a></div>
+<div class="chips"><span class="chip">(765) 676-4171</span><span class="chip">5 S Broadway St</span><span class="chip">Cash & check only</span></div>
+</div></div><section><div class="wrap"><div class="split">
+<div><h2 class="sec">Send a <em>message</em></h2>
+<form class="demo">
+<label>Your name</label><input required type="text" placeholder="Full name">
+<label>Phone or email</label><input required type="text" placeholder="How do we reach you?">
+<label>Message</label><textarea rows="4" placeholder="Big order coming up, a question, a catering-size pie run — ask here."></textarea>
+<button type="submit">Send Message</button>
+<div class="thanks"><b>Message sent.</b> On the live site this reaches Perillo's directly — no Facebook thread required.</div>
+</form></div>
+<div class="fact"><h3>The details</h3><ul>
+<li><b>Address:</b> 5 S Broadway St, North Salem, IN 46165</li>
+<li><b>Phone:</b> (765) 676-4171</li>
+<li><b>Payment:</b> Cash &amp; check only</li>
+<li><b>Reservations:</b> None — order ahead online instead</li>
+<li><b>Facebook:</b> facebook.com/perillospizzeria (~14K followers)</li></ul></div>
+</div></div></section>
+<footer class="site"><div class="wrap">
+<div><b>Perillo&#x27;s Pizzeria</b><br>5 S Broadway St, North Salem, IN 46165<br>(765) 676-4171</div>
+<div>Cash &amp; check only &middot; No reservations<br>Find us on Facebook — nearly 14,000 followers strong</div>
+</div>
+<div class="fineprint">Demo preview built by ClimbPilot for Perillo&#x27;s Pizzeria — a demonstration of a proposed website, not the business's live site. Facts shown come from the business's own public listings. &copy; 2026 ClimbPilot.</div>
+</footer>
+<div class="callbar"><a href="tel:+17656764171">&#128222; Call (765) 676-4171</a><a class="alt" href="order.html">Order Online</a></div>
+<script>
+document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
+function clipCoupon(btn,code){if(navigator.clipboard){navigator.clipboard.writeText(code);}btn.textContent='Copied: '+code;}
+</script>
+</body>
+</html>

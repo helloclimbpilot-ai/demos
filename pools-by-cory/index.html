@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo.png">
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,7 +21,7 @@
 
 <section class="hero">
 <img class="posterimg" src="assets/img/hero-poster.jpg" alt="A Pools by Cory backyard in Indianapolis — raised spa water feature pouring into a custom inground pool">
-<video class="bgvid" autoplay muted loop playsinline preload="metadata" poster="assets/img/hero-poster.jpg" aria-hidden="true"><source src="assets/hero-water.mp4" type="video/mp4"></video>
+<video class="bgvid" autoplay muted loop playsinline preload="auto" poster="assets/img/hero-poster.jpg" aria-hidden="true"><source src="assets/hero-water.mp4" type="video/mp4"></video>
 <div class="shade"></div>
 <div class="wrap"><div class="hero-inner">
 <span class="eyebrow">Inground pools &middot; Central Indiana &amp; Nashville, TN</span>
@@ -100,5 +100,6 @@
 <script>
 document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
 </script>
+<script>var v=document.querySelector("video.bgvid");if(v){var p=v.play();if(p&&p.catch){p.catch(function(){});}}</script>
 </body>
 </html>

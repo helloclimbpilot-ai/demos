@@ -153,7 +153,7 @@ footer.site a:hover{color:var(--sun)}
 
 /* --- social pitch (Grok-pattern switcher) --- */
 .pswitch{display:flex;gap:8px;flex-wrap:wrap;max-width:760px;margin:0 auto 22px}
-.pswitch button{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;font:inherit;font-weight:800;font-size:1rem;color:var(--ink);cursor:pointer}
+.pswitch button{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;font:inherit;font-weight:800;font-size:1rem;color:var(--ink);cursor:pointer;touch-action:manipulation}
 .pswitch button small{display:block;font-weight:600;font-size:.78rem;color:var(--muted);margin-top:2px}
 .pswitch button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .pswitch button.on small{color:rgba(255,255,255,.85)}
@@ -285,7 +285,8 @@ nav.main a.socbtn:hover{filter:brightness(1.07)}
 .why-card ul.checks{list-style:none}
 .why-card ul.checks li{padding:6px 0;border-bottom:1px dashed var(--line);font-size:.94rem}
 .why-card ul.checks li:last-child{border-bottom:none}
-.mode-btn{flex:1;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 10px;font:inherit;font-weight:800;cursor:pointer}
+.mode-btn{flex:1;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px 10px;font:inherit;font-weight:800;cursor:pointer;touch-action:manipulation}
+.seg button,.qty button,.cond-chip{touch-action:manipulation}
 .mode-btn small{display:block;font-weight:600;font-size:.78rem;color:var(--muted);margin-top:2px}
 .mode-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
 .mode-btn.on small{color:rgba(255,255,255,.85)}
@@ -297,26 +298,27 @@ select.roomct,select.roomsz{padding:10px;border:1.5px solid var(--line);border-r
 @media (max-width:640px){.form-grid{grid-template-columns:1fr}.quote-range{font-size:1.45rem}}
 
 /* --- Living hero: the roller-pass wipe (adopted 2026-12-29) --- */
-.wipe-stage{position:absolute;inset:0;z-index:1}
+.wipe-stage{position:absolute;inset:0;z-index:1;background-image:url(assets/img/hero-before.jpg);background-size:cover;background-position:center}
 .wipe-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.wipe-top{position:absolute;inset:0;z-index:2;clip-path:inset(0 100% 0 0);animation:wipeReveal 10s ease-in-out infinite}
+.wipe-top{position:absolute;inset:0;z-index:2;clip-path:inset(0 45% 0 0);animation:wipeReveal 10s ease-in-out infinite}
 .wipe-top img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(1.14) contrast(1.03)}
 .wipe-base{filter:saturate(.92)}
-.wipe-roller{position:absolute;top:6%;height:62%;width:56px;z-index:3;left:0;opacity:0;animation:rollerMove 10s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
+.wipe-roller{position:absolute;top:6%;height:62%;width:56px;z-index:3;left:calc(55% - 28px);opacity:1;animation:rollerMove 10s ease-in-out infinite;pointer-events:none;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45))}
 .wipe-roller svg{width:100%;height:100%}
 @keyframes wipeReveal{
-  0%{clip-path:inset(0 100% 0 0)}
-  16%{clip-path:inset(0 0% 0 0)}
+  0%{clip-path:inset(0 45% 0 0)}
+  12%{clip-path:inset(0 0% 0 0)}
   78%{clip-path:inset(0 0% 0 0)}
-  94%,100%{clip-path:inset(0 100% 0 0)}
+  90%,100%{clip-path:inset(0 45% 0 0)}
 }
 @keyframes rollerMove{
-  0%{left:-8px;opacity:0;transform:translateY(0)}
-  3%{opacity:1}
-  16%{left:calc(100% - 48px);transform:translateY(10px)}
+  0%{left:calc(55% - 28px);opacity:1;transform:translateY(4px)}
+  12%{left:calc(100% - 48px);opacity:1;transform:translateY(10px)}
   78%{left:calc(100% - 48px);opacity:1;transform:translateY(10px)}
-  84%{opacity:0}
-  94%,100%{left:-8px;opacity:0;transform:translateY(0)}
+  82%{opacity:0}
+  88%{left:calc(55% - 28px);opacity:0;transform:translateY(4px)}
+  94%{opacity:1}
+  100%{left:calc(55% - 28px);opacity:1;transform:translateY(4px)}
 }
 .wipe-tag{position:absolute;bottom:16px;z-index:3;font-family:var(--disp);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:rgba(10,16,24,.72);color:#fff}
 .wipe-tag.before-tag{left:16px}

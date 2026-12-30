@@ -183,8 +183,8 @@ footer.site a:hover{color:var(--accent)}
 .pswitch{display:flex;gap:8px;flex-wrap:wrap;max-width:760px;margin:0 auto 22px}
 .pswitch button{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 10px;font:inherit;font-weight:800;font-size:1rem;color:var(--ink);cursor:pointer}
 .pswitch button small{display:block;font-weight:600;font-size:.78rem;color:var(--muted);margin-top:2px}
-.pswitch button.pon{background:var(--brand);color:#fff;border-color:var(--brand)}
-.pswitch button.pon small{color:rgba(255,255,255,.85)}
+.pswitch button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.pswitch button.on small{color:rgba(255,255,255,.85)}
 .pview{display:none}
 .pview.on{display:block}
 .ppanel{display:none}
@@ -230,6 +230,14 @@ footer.site a:hover{color:var(--accent)}
 .ttphone{width:300px;max-width:100%;margin:0 auto;background:#000;border-radius:34px;padding:10px;box-shadow:0 22px 50px rgba(0,0,0,.4)}
 .ttphone video{width:100%;border-radius:26px;display:block;aspect-ratio:9/16;object-fit:cover;background:#000}
 @media (max-width:820px){.ttwrap{grid-template-columns:1fr}}
+/* --- social rebuild 2026-12-29: mockup bar, button logo marks, LinkedIn/YouTube bits --- */
+.mockbar{background:var(--brand-dark);color:#DDEEE2;text-align:center;font-size:.86rem;font-weight:600;letter-spacing:.02em;padding:9px 16px}
+.pswitch button .plogo{width:21px;height:21px;vertical-align:-5px;margin-right:7px}
+.mock .mbtn.li{background:#0A66C2;color:#fff;border-color:#0A66C2}
+.mock .mbtn.yt{background:#FF0033;color:#fff;border-color:#FF0033}
+.mock .gstars{color:#E8A33D;font-size:1.25rem;letter-spacing:2px}
+.ytgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding:2px 22px 22px}
+@media (max-width:640px){.ytgrid{grid-template-columns:1fr}}
 .sampletag{display:inline-block;background:var(--brand-dark);color:var(--accent);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:8px}
 
 /* --- gallery slider + hero rotator + live badge --- */

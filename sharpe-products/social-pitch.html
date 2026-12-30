@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Social Media Preview | Sharpe Products</title>
-<meta name="description" content="A preview of how Sharpe Products could look across LinkedIn, Facebook, Instagram, YouTube, TikTok and Google.">
+<title>Social Media | Sharpe Products, New Berlin WI</title>
+<meta name="description" content="Sharpe Products on LinkedIn, Facebook, Instagram, YouTube, TikTok, and Google — sample posts and a sample video built from the shop's real work and photos.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&family=Open+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/img/logo.png">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -19,74 +19,107 @@
 </div></header>
 <main id="main">
 <div class="mockbar">Social mockup preview &mdash; sample posts in Sharpe Products&rsquo; voice, built from the shop&rsquo;s real work and photos.</div>
-<section><div class="wrap"><div class="sec-head"><span class="kick">Social preview</span><h2 class="sec">Sharpe, <em>platform by platform</em></h2><p class="sub">Tap a platform to see the feed as a customer or a hire would. LinkedIn leads &mdash; that&rsquo;s where the manufacturers and the next operators are.</p></div>
-<div class="pswitch" role="tablist" aria-label="Choose a platform">
-<button class="pon" data-p="linkedin" role="tab">LinkedIn</button>
-<button data-p="facebook" role="tab">Facebook</button>
-<button data-p="instagram" role="tab">Instagram</button>
-<button data-p="youtube" role="tab">YouTube</button>
-<button data-p="tiktok" role="tab">TikTok</button>
-<button data-p="google" role="tab">Google</button>
+<section class="pagehero"><div class="wrap"><h1>Find Sharpe Products Online</h1><p>The lasers, the benders, and the finished parts &mdash; on LinkedIn, Facebook, Instagram, YouTube, TikTok, and Google. Tap a platform and look around.</p></div></section>
+<section><div class="wrap">
+<div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center"><span class="kick">One page, six platforms</span><h2 class="sec">Tap a platform &mdash; <em>take a look around</em></h2><p class="sub" style="margin-left:auto;margin-right:auto">What follows is a suggestion: each platform as it <em>could</em> look with a steady hand on it &mdash; sample posts built from Sharpe&rsquo;s real work and real photos. LinkedIn leads &mdash; that&rsquo;s where the manufacturers and the next operators are.</p></div>
+<div class="pswitch" role="tablist">
+<button class="on" data-v="linkedin" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><rect width="24" height="24" rx="4" fill="#0A66C2"/><text x="12" y="17.5" font-size="11.5" font-weight="800" fill="#fff" text-anchor="middle" font-family="Arial, sans-serif">in</text></svg>LinkedIn<small>Where the manufacturers are</small></button>
+<button data-v="facebook" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#1877F2"/><path d="M13.4 20.5v-6.6h2.2l.35-2.6h-2.55V9.6c0-.75.22-1.26 1.3-1.26h1.4V6.05c-.25-.03-1.08-.1-2.05-.1-2.03 0-3.42 1.24-3.42 3.51v1.84H8.4v2.6h2.23v6.6a10 10 0 0 0 2.77 0z" fill="#fff"/></svg>Facebook<small>1.8K followers</small></button>
+<button data-v="instagram" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#E8A33D"/><stop offset=".5" stop-color="#E0513F"/><stop offset="1" stop-color="#B83A8C"/></linearGradient></defs><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="url(#igg)"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="#fff" stroke-width="1.9"/><circle cx="17.6" cy="6.4" r="1.5" fill="#fff"/></svg>Instagram<small>Grid + stories</small></button>
+<button data-v="youtube" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="#FF0033"/><path d="M10.2 9.4v5.2L14.8 12z" fill="#fff"/></svg>YouTube<small>Process films from the floor</small></button>
+<button data-v="tiktok" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.8 3c.35 2.1 1.8 3.75 3.95 4.05v3.05c-1.5 0-2.9-.46-3.95-1.3v6.35a6.05 6.05 0 1 1-6.05-6.05c.32 0 .64.03.95.08v3.15a2.9 2.9 0 1 0 2 2.82V3h3.1z" fill="#111"/></svg>TikTok<small>Video + sound</small></button>
+<button data-v="google" onclick="pshow(this)"><svg class="plogo" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fff"/><text x="12" y="17.5" font-size="13" font-weight="800" fill="#4285F4" text-anchor="middle" font-family="Arial, sans-serif">G</text></svg>Google<small>Hours &middot; services &middot; directions</small></button>
 </div>
-
-<div class="ppanel on" id="p-linkedin"><div class="mock">
-<div class="mock-hd"><img class="mock-av" src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>Metal Fabrication &middot; New Berlin, Wisconsin &middot; 1,300+ followers</span></div><span class="li-badge" style="margin-left:auto">in</span></div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>It&rsquo;s What&rsquo;s in the Shop Friday</span></div></div>
-<p class="post-tx">What&rsquo;s in the Shop Friday: a freeform spiral with no straight sections and no bend dies &mdash; the kind of part that used to take three fabricated pieces and two welds. One tube now. #TubeBending #Manufacturing #FreeformBending</p>
-<img class="post-img" src="assets/img/parts-spiral.jpg" alt="A freeform spiral bent tube"><div class="post-ft"><span>&#128077; Like</span><span>&#128172; Comment</span><span>&#128260; Repost</span><span>&#9993; Send</span></div></div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>Capacity note</span></div></div>
-<p class="post-tx">Three BLM LT7 fiber tube lasers, one robotic LT-FREE, and features cut on or near the bend &mdash; so your part skips the secondary machining queue entirely. Round, square and rectangular tube to 6&Prime;.</p>
-<img class="post-img" src="assets/img/hero-laser.jpg" alt="Tube laser cutting with sparks"><div class="post-ft"><span>&#128077; Like</span><span>&#128172; Comment</span><span>&#128260; Repost</span><span>&#9993; Send</span></div></div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>We&rsquo;re hiring</span></div></div>
-<p class="post-tx">Now hiring: 2nd shift tube laser operator in New Berlin. All-electric equipment, optical inspection on the floor, and a shop that&rsquo;s been bending tube since 1990. Apply through our site.</p>
-<img class="post-img" src="assets/img/bending.jpg" alt="A CNC bender on the Sharpe floor"><div class="post-ft"><span>&#128077; Like</span><span>&#128172; Comment</span><span>&#128260; Repost</span><span>&#9993; Send</span></div></div>
+<div class="pview on" data-pv="linkedin"><div class="mock">
+<div class="cov"><img src="assets/img/hero-bends.jpg" alt="Racks of bent tubes at Sharpe Products"></div>
+<div class="prow"><img class="ava" src="assets/img/logo.png" alt="Sharpe Products logo"><div style="padding-bottom:6px"><span class="sampletag">LinkedIn &middot; Mockup</span></div></div>
+<div class="pinfo"><h3>Sharpe Products</h3><p class="meta">Custom Tube Bending, Tube Laser Cutting &amp; End Forming | 2,400+ Stock Handrail Fittings<br><b>Metal Fabrication &middot; New Berlin, Wisconsin &middot; 1,300+ followers</b> &middot; Est. 1990 &middot; ISO 9001:2015</p></div>
+<div class="actions"><span class="mbtn li">+ Follow</span><span class="mbtn">Visit website</span><span class="mbtn">More</span></div>
+<div class="mtabs"><button class="on" data-t="posts" onclick="mtab(this)">Posts</button><button data-t="about" onclick="mtab(this)">About</button></div>
+<div class="mpanel on" data-p="posts"><article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>What&rsquo;s in the Shop Friday &middot; Sample post</span></div></div><p>What&rsquo;s in the Shop Friday: a freeform spiral with no straight sections and no bend dies &mdash; the kind of part that used to take three fabricated pieces and two welds. One tube now. #TubeBending #Manufacturing #FreeformBending</p><div class="pimg"><img src="assets/img/parts-spiral.jpg" alt="A freeform spiral bent tube" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Repost</span><span>Send</span></div></article>
+<article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>Capacity note &middot; Sample post</span></div></div><p>Three BLM LT7 fiber tube lasers, one robotic LT-FREE, and features cut on or near the bend &mdash; so your part skips the secondary machining queue entirely. Round, square and rectangular tube to 6&Prime;.</p><div class="pimg"><img src="assets/img/hero-laser.jpg" alt="Tube laser cutting with sparks" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Repost</span><span>Send</span></div></article>
+<article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>We&rsquo;re hiring &middot; Sample post</span></div></div><p>Now hiring: 2nd shift tube laser operator in New Berlin. All-electric equipment, optical inspection on the floor, and a shop that&rsquo;s been bending tube since 1990. Apply through our site.</p><div class="pimg"><img src="assets/img/bending.jpg" alt="A CNC bender on the Sharpe floor" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Repost</span><span>Send</span></div></article></div>
+<div class="mpanel" data-p="about"><p class="sub" style="margin-bottom:12px">Sharpe Products is a custom tube bending and fabrication shop in New Berlin, Wisconsin &mdash; family-owned since 1990, with two plants and about 86,700 square feet of bending, laser cutting, end forming and inspection under one standard: ISO 9001:2015.</p>
+<p class="sub" style="margin-bottom:12px"><b>Specialties:</b> Custom tube &amp; pipe bending (&#188;&Prime;&ndash;6&Prime; OD) &middot; Tube laser cutting &middot; End forming &middot; Freeform bending &middot; 800+ bend dies in-house &middot; 2,400+ stock architectural handrail fittings</p>
+<p class="sub"><b>Headquarters:</b> 2550 S. 170th Street, New Berlin, WI 53151 &middot; <b>Phone:</b> 800-879-4418 &middot; <b>Estimating:</b> estimating@sharpeproducts.com</p></div>
 </div></div>
-
-<div class="ppanel" id="p-facebook"><div class="mock">
-<img class="mock-cover" src="assets/img/hero-bends.jpg" alt="Racks of bent tubes at Sharpe Products">
-<div class="mock-hd"><img class="mock-av" src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>facebook.com/sharpeproducts &middot; Manufacturer &middot; New Berlin, WI</span></div></div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>Stock line update</span></div></div>
-<p class="post-tx">The fittings wall is full: 2,400+ architectural handrail fittings on the shelf &mdash; elbows, connectors, flanges, brackets, caps and rail ends. Quantity discounts kick in at 100+ pieces of one part.</p>
-<img class="post-img" src="assets/img/handrail.jpg" alt="Architectural handrail fittings"><div class="post-ft"><span>&#128077; Like</span><span>&#128172; Comment</span><span>&#8599; Share</span></div></div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>Since 1990</span></div></div>
-<p class="post-tx">Thirty-five years of bending tube in Wisconsin &mdash; from a handrail shop in Delafield to two New Berlin plants and 86,700 square feet. Thanks to every customer who trusted us with a part.</p>
-<img class="post-img" src="assets/img/parts-uprofiles.jpg" alt="A rack of finished tube profiles"><div class="post-ft"><span>&#128077; Like</span><span>&#128172; Comment</span><span>&#8599; Share</span></div></div>
+<div class="pview" data-pv="facebook"><div class="mock">
+<div class="cov"><img src="assets/img/hero-bends.jpg" alt="Racks of bent tubes at Sharpe Products"></div>
+<div class="prow"><img class="ava" src="assets/img/logo.png" alt="Sharpe Products logo"><div style="padding-bottom:6px"><span class="sampletag">Facebook &middot; Mockup</span></div></div>
+<div class="pinfo"><h3>Sharpe Products</h3><p class="meta">Manufacturer &middot; New Berlin, Wisconsin<br><b>1.8K followers</b> &middot; facebook.com/sharpeproducts &middot; Custom tube bending since 1990</p></div>
+<div class="actions"><span class="mbtn primary">Follow</span><span class="mbtn">Message</span><span class="mbtn">Call</span></div>
+<div class="mtabs"><button class="on" data-t="posts" onclick="mtab(this)">Posts</button><button data-t="about" onclick="mtab(this)">About</button><button data-t="photos" onclick="mtab(this)">Photos</button></div>
+<div class="mpanel on" data-p="posts"><article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>What&rsquo;s in the Shop Friday &middot; Sample post</span></div></div><p>What&rsquo;s in the Shop Friday: a freeform spiral with no straight sections and no bend dies &mdash; the kind of part that used to take three fabricated pieces and two welds. One tube now.</p><div class="pimg"><img src="assets/img/parts-spiral.jpg" alt="A freeform spiral bent tube" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Share</span></div></article>
+<article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>Stock line update &middot; Sample post</span></div></div><p>The fittings wall is full: 2,400+ architectural handrail fittings on the shelf &mdash; elbows, connectors, flanges, brackets, caps and rail ends. Quantity discounts kick in at 100+ pieces of one part.</p><div class="pimg"><img src="assets/img/handrail.jpg" alt="Architectural handrail fittings" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Share</span></div></article>
+<article class="post"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>Since 1990 &middot; Sample post</span></div></div><p>Thirty-five years of bending tube in Wisconsin &mdash; from a handrail shop in Delafield to two New Berlin plants and 86,700 square feet. Thanks to every customer who trusted us with a part.</p><div class="pimg"><img src="assets/img/parts-uprofiles.jpg" alt="A rack of finished tube profiles" loading="lazy"></div><div class="plike"><span>Like</span><span>Comment</span><span>Share</span></div></article></div>
+<div class="mpanel" data-p="about"><p class="sub" style="margin-bottom:12px">Custom tube and pipe bending, tube laser cutting, end forming and fabrication &mdash; plus a stock line of 2,400+ architectural handrail fittings. Family-owned in New Berlin, Wisconsin since 1990.</p>
+<p class="sub" style="margin-bottom:12px"><b>Hours:</b> Monday&ndash;Friday 8:00 AM &ndash; 4:30 PM CT</p>
+<p class="sub" style="margin-bottom:12px"><b>Address:</b> 2550 S. 170th Street, New Berlin, WI 53151 &middot; <b>Phone:</b> 800-879-4418 &middot; <b>Email:</b> estimating@sharpeproducts.com</p>
+<p class="sub">Send the print &mdash; or design the part in our Bend Builder &mdash; and the estimating desk will take it from there.</p></div>
+<div class="mpanel" data-p="photos"><div class="iggrid">
+<figure><img src="assets/img/hero-laser.jpg" alt="Tube laser cutting with sparks" loading="lazy"><figcaption>Tube laser</figcaption></figure>
+<figure><img src="assets/img/parts-ubends.jpg" alt="U-bends racked for shipment" loading="lazy"><figcaption>U-bends, racked</figcaption></figure>
+<figure><img src="assets/img/parts-spiral.jpg" alt="A freeform spiral bent tube" loading="lazy"><figcaption>Freeform spiral</figcaption></figure>
+<figure><img src="assets/img/handrail.jpg" alt="Architectural handrail fittings" loading="lazy"><figcaption>The fittings wall</figcaption></figure>
+<figure><img src="assets/img/tubeinspect.jpg" alt="TubeInspect optical measurement" loading="lazy"><figcaption>TubeInspect</figcaption></figure>
+<figure><img src="assets/img/hero-robot.jpg" alt="Robotic laser cutting a bent tube" loading="lazy"><figcaption>Robotic laser</figcaption></figure>
+<figure><img src="assets/img/parts-serpentine.jpg" alt="Serpentine bent tubes" loading="lazy"><figcaption>Serpentine runs</figcaption></figure>
+<figure><img src="assets/img/parts-zigzag.jpg" alt="A multi-bend zigzag tube" loading="lazy"><figcaption>Zigzag part</figcaption></figure>
+<figure><img src="assets/img/hero-bends.jpg" alt="Racks of finished bent tubes" loading="lazy"><figcaption>Ready to ship</figcaption></figure>
+</div><p class="sub" style="margin-top:12px">Shot on the floor in New Berlin &mdash; the parts Wisconsin already runs on every day.</p></div>
 </div></div>
-
-<div class="ppanel" id="p-instagram"><div class="mock">
-<div class="mock-hd"><img class="mock-av" src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>sharpe_products</b><span>Custom tube bending &middot; New Berlin, WI &middot; Est. 1990</span></div></div>
-<div class="ig-grid">
-<img src="assets/img/hero-laser.jpg" alt="Tube laser sparks"><img src="assets/img/parts-spiral.jpg" alt="Freeform spiral"><img src="assets/img/parts-ubends.jpg" alt="U-bends racked"><img src="assets/img/parts-laserslots.jpg" alt="Laser-cut slots"><img src="assets/img/tubeinspect.jpg" alt="TubeInspect measurement"><img src="assets/img/parts-serpentine.jpg" alt="Serpentine tubes"><img src="assets/img/endforming-tall.jpg" alt="End-formed part"><img src="assets/img/parts-zigzag.jpg" alt="Zigzag tube"><img src="assets/img/hero-robot.jpg" alt="Robotic laser cutting">
-</div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>sharpe_products</b><span>New Berlin, Wisconsin</span></div></div>
-<p class="post-tx">No straights. No dies. One tube. Freeform Friday on the NISSIN cell. &#127981; #tubebending #metalwork #wisconsinmade</p>
-<div class="post-ft"><span>&#10084; Like</span><span>&#128172; Comment</span><span>&#9993; Share</span></div></div>
+<div class="pview" data-pv="instagram"><div class="mock">
+<div class="prow" style="margin-top:0;padding-top:20px"><img class="ava" src="assets/img/logo.png" alt="Sharpe Products logo" style="width:76px;height:76px"><div style="padding-bottom:4px"><span class="sampletag">Instagram &middot; Mockup</span><h3 style="font-family:var(--disp);font-size:1.3rem;line-height:1.15">sharpe_products</h3><p class="meta" style="color:var(--muted);font-size:.92rem">Custom tube bending &middot; New Berlin, WI &middot; Est. 1990<br>800+ dies &middot; 2,400+ stock fittings<br>Design your part in the Bend Builder &darr;</p></div></div>
+<div class="actions"><span class="mbtn ig">Follow</span><span class="mbtn">Message</span></div>
+<div style="padding:4px 22px 22px"><div class="iggrid">
+<figure><img src="assets/img/hero-laser.jpg" alt="Tube laser sparks" loading="lazy"><figcaption>Laser, up close</figcaption></figure>
+<figure><div class="tile"><b>Since 1990</b><span>New Berlin, Wisconsin</span></div><figcaption>The hook</figcaption></figure>
+<figure><img src="assets/img/parts-spiral.jpg" alt="Freeform spiral" loading="lazy"><figcaption>Freeform Friday</figcaption></figure>
+<figure><div class="tile"><b>800+</b><span>Bend dies in-house</span></div><figcaption>The tooling wall</figcaption></figure>
+<figure><img src="assets/img/parts-ubends.jpg" alt="U-bends racked" loading="lazy"><figcaption>U-bends</figcaption></figure>
+<figure><img src="assets/img/parts-laserslots.jpg" alt="Laser-cut slots" loading="lazy"><figcaption>Laser-cut slots</figcaption></figure>
+<figure><img src="assets/img/tubeinspect.jpg" alt="TubeInspect measurement" loading="lazy"><figcaption>Measured, not guessed</figcaption></figure>
+<figure><img src="assets/img/parts-serpentine.jpg" alt="Serpentine tubes" loading="lazy"><figcaption>Serpentine</figcaption></figure>
+<figure><div class="tile"><b>2,400+</b><span>Stock fittings</span></div><figcaption>On the shelf</figcaption></figure>
 </div></div>
-
-<div class="ppanel" id="p-youtube"><div class="mock">
-<div class="mock-hd"><img class="mock-av" src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>youtube.com/sharpebending &middot; Process videos from the floor</span></div></div>
-<div class="grid" style="grid-template-columns:repeat(3,1fr);gap:16px">
+<div style="padding:0 22px 22px"><article class="post" style="margin-bottom:0"><div class="ph-row"><img src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>sharpe_products</b><span>New Berlin, Wisconsin</span></div></div><p>No straights. No dies. One tube. Freeform Friday on the NISSIN cell. &#127981; #tubebending #metalwork #wisconsinmade</p><div class="plike"><span>Like</span><span>Comment</span><span>Share</span></div></article></div>
+</div></div>
+<div class="pview" data-pv="youtube"><div class="mock">
+<div class="cov"><img src="assets/img/hero-robot.jpg" alt="Robotic multi-axis laser cutting a bent tube"></div>
+<div class="prow"><img class="ava" src="assets/img/logo.png" alt="Sharpe Products logo"><div style="padding-bottom:6px"><span class="sampletag">YouTube &middot; Mockup</span></div></div>
+<div class="pinfo"><h3>Sharpe Products</h3><p class="meta">@SharpeProductsTube &middot; <b>2.3K subscribers</b><br>Short process films from the floor &mdash; bending, laser cutting, end forming and inspection &mdash; the same views a customer gets on a plant tour.</p></div>
+<div class="actions"><span class="mbtn yt">Subscribe</span><span class="mbtn">Visit website</span></div>
+<div class="ytgrid">
 <div class="yt-tile"><img src="assets/img/hero-robot.jpg" alt="Robotic tube laser cutting a bent tube"><div class="cb"><h4>Robotic laser cutting &mdash; features on a bent tube</h4><span>Sharpe Products</span></div></div>
 <div class="yt-tile"><img src="assets/img/tubeinspect.jpg" alt="TubeInspect measuring a bent tube"><div class="cb"><h4>TubeInspect: measuring a bend in seconds</h4><span>Sharpe Products</span></div></div>
 <div class="yt-tile"><img src="assets/img/freeform.jpg" alt="Freeform bending demonstration"><div class="cb"><h4>Freeform bending &mdash; no dies, no straights</h4><span>Sharpe Products</span></div></div>
+<div class="yt-tile"><img src="assets/img/hero-laser.jpg" alt="Tube laser cutting with sparks"><div class="cb"><h4>Tube laser, up close</h4><span>Sharpe Products</span></div></div>
+<div class="yt-tile"><img src="assets/img/parts-spiral.jpg" alt="A freeform spiral bent tube"><div class="cb"><h4>What&rsquo;s in the Shop Friday: the spiral</h4><span>Sharpe Products</span></div></div>
+<div class="yt-tile"><img src="assets/img/bending.jpg" alt="A CNC bender on the Sharpe floor"><div class="cb"><h4>CNC bender in the shop</h4><span>Sharpe Products</span></div></div>
 </div>
-<div class="post"><div class="post-hd"><img class="mock-av" src="assets/img/logo.png" alt=""><div><b>Sharpe Products</b><span>Channel note</span></div></div>
-<p class="post-tx">Short process films from the floor &mdash; bending, laser cutting, end forming and inspection &mdash; the same views a customer gets on a plant tour.</p></div>
 </div></div>
-
-<div class="ppanel" id="p-tiktok"><div class="phoneframe">
-<video controls playsinline preload="metadata" poster="tiktok-shop-poster.jpg" src="tiktok-shop.mp4"></video>
-<div class="tt-cap"><b>@sharpeproducts</b> &middot; Around the shop in 30 seconds: laser, bender, freeform spiral, inspection. New Berlin, WI &#127981;<br><span style="font-size:.8rem;color:#B9C9BC">Music: &ldquo;Mechanolith&rdquo; by Kevin MacLeod (incompetech.com) &mdash; CC BY 4.0</span></div>
-</div></div>
-
-<div class="ppanel" id="p-google"><div class="mock">
-<div class="mock-hd"><img class="mock-av" src="assets/img/logo.png" alt="Sharpe Products logo"><div><b>Sharpe Products</b><span>Manufacturer &middot; New Berlin, WI</span></div></div>
-<div style="padding:6px 18px 4px"><span class="gstars" aria-label="Rated 3.7 out of 5">&#9733;&#9733;&#9733;&#9733;&#9734;</span> <b>3.7</b> <span style="color:var(--muted)">(3 reviews)</span></div>
-<div class="post"><p class="post-tx"><b>2550 S. 170th Street, New Berlin, WI 53151</b><br>800-879-4418 &middot; Open Mon&ndash;Fri 8:00 AM&ndash;4:30 PM CT<br>Custom tube bending &middot; Tube laser cutting &middot; End forming &middot; Handrail fittings</p>
-<img class="post-img" src="assets/img/hero-bends.jpg" alt="The Sharpe Products plant floor"><div class="post-ft"><span>&#128222; Call</span><span>&#10138; Directions</span><span>&#127760; Website</span></div></div>
-</div></div>
-
+<div class="pview" data-pv="tiktok"><div class="ttwrap"><div class="ttphone"><video src="tiktok-shop.mp4" poster="tiktok-shop-poster.jpg" controls loop playsinline preload="metadata"></video></div>
+<div><span class="sampletag">TikTok &middot; Sample video</span><h2 class="sec">Around the shop in <em>30 seconds</em></h2>
+<p class="sub" style="margin-bottom:14px">This 30-second sample was produced from the shop&rsquo;s real work &mdash; laser, bender, freeform spiral, inspection &mdash; cut the way TikTok rewards: the best shot first, the floor fast, the name at the end. Press play &mdash; it has sound on. <b>@sharpeproducts</b></p>
+<p class="sub" style="margin-bottom:14px"><b>Caption draft:</b> &ldquo;Around the shop in 30 seconds: laser, bender, freeform spiral, inspection. New Berlin, WI &#127981; #TubeBending #Manufacturing #WisconsinMade&rdquo;</p>
+<p class="sub">&#9834; The bed is &ldquo;Mechanolith&rdquo; by Kevin MacLeod (incompetech.com), CC BY 4.0 &mdash; a stand-in with the right feel; on the real post, the sound is swapped inside TikTok at posting time from its commercial library. One video a week, shot on a phone on the real floor, is the whole program.</p></div></div></div>
+<div class="pview" data-pv="google"><div class="mock"><div style="padding:22px">
+<span class="sampletag">Google &middot; Listing</span>
+<h3 style="font-family:var(--disp);font-size:1.45rem;line-height:1.15;margin-bottom:6px">Sharpe Products</h3>
+<p style="margin-bottom:4px"><span class="gstars">&#9733;&#9733;&#9733;&#9733;&#9734;</span> <b>3.7</b> &middot; 3 reviews</p>
+<p class="meta" style="color:var(--muted);font-size:.93rem;margin-bottom:12px">Manufacturer &middot; New Berlin, Wisconsin</p>
+<p style="font-size:.96rem;margin-bottom:6px"><b>Address:</b> 2550 S. 170th Street, New Berlin, WI 53151</p>
+<p style="font-size:.96rem;margin-bottom:6px"><b>Hours:</b> Mon&ndash;Fri 8:00 AM &ndash; 4:30 PM CT</p>
+<p style="font-size:.96rem;margin-bottom:16px"><b>Phone:</b> 800-879-4418</p>
+<div class="actions" style="padding:0"><a class="mbtn primary" href="index.html" style="text-decoration:none">Website</a><a class="mbtn" href="capabilities.html" style="text-decoration:none">Capabilities</a><a class="mbtn" href="bend-builder.html" style="text-decoration:none">Bend Builder</a><a class="mbtn" href="contact.html" style="text-decoration:none">Directions</a></div>
+<p style="color:var(--muted);font-size:.9rem;margin-top:14px">The listing leads with the work, the real hours, and the Bend Builder &mdash; so a first-timer finds a 35-year Wisconsin shop, not a guessing game.</p>
+</div></div></div>
 </div></section>
+<section class="tint"><div class="wrap"><div class="cta-band"><div><h2>See a part like yours?</h2><p>Send the print &mdash; or design it in the Bend Builder &mdash; and the estimating desk will take it from there.</p></div><div class="actions"><a class="btn btn-accent" href="index.html">Back to the Website</a><a class="btn btn-ghost" href="bend-builder.html">Design a Part</a></div></div></div></section>
+<script>
+function pshow(btn){document.querySelectorAll('.pswitch button').forEach(function(b){b.classList.remove('on');});btn.classList.add('on');var v=btn.getAttribute('data-v');document.querySelectorAll('.pview').forEach(function(p){var show=p.getAttribute('data-pv')===v;p.classList.toggle('on',show);if(!show){p.querySelectorAll('video').forEach(function(vid){vid.pause();});}});}
+function mtab(btn){var mock=btn.closest('.mock');mock.querySelectorAll('.mtabs button').forEach(function(b){b.classList.remove('on');});btn.classList.add('on');var t=btn.getAttribute('data-t');mock.querySelectorAll('.mpanel').forEach(function(p){p.classList.toggle('on',p.getAttribute('data-p')===t);});}
+</script>
 </main>
 <footer class="site"><div class="wrap">
 <div class="foot-grid">
@@ -101,9 +134,6 @@
 <div class="callbar"><a href="tel:+18008794418">&#128222; Call 800-879-4418</a><a class="alt" href="bend-builder.html">Bend Builder</a></div>
 <script>
 document.querySelectorAll('form.demo').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();var t=f.querySelector('.thanks');if(t){t.style.display='block';t.scrollIntoView({behavior:'smooth',block:'center'});}f.reset();});});
-</script>
-<script>
-document.querySelectorAll('.pswitch button').forEach(function(b){b.addEventListener('click',function(){document.querySelectorAll('.pswitch button').forEach(function(x){x.classList.remove('pon');});b.classList.add('pon');document.querySelectorAll('.ppanel').forEach(function(p){p.classList.remove('on');});document.getElementById('p-'+b.dataset.p).classList.add('on');var v=document.querySelector('#p-tiktok video');if(v&&b.dataset.p!=='tiktok'){v.pause();}});});
 </script>
 </body>
 </html>

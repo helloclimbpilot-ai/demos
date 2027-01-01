@@ -111,3 +111,5 @@ dialog{position:fixed}
 .igtile span{font-size:17px;min-height:0}
 .top a{white-space:nowrap}
 @media(max-width:600px){.brand img{width:190px;height:auto}}
+
+.comparison img.current{aspect-ratio:1366/900;object-fit:contain;object-position:top;background:#111}
